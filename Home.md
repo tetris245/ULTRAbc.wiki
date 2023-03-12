@@ -24,26 +24,26 @@ Note: Be sure to interact with the target before using the command. It can be a 
 
 This wiki will guide you in the exploration and using of these commands and features. It is structured in the same way as the uhelp command.
 
-* [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands) - info by using **/help bondage**
+* [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands) - info by using **/uhelp bondage**
 
-* [BC character commands](https://github.com/tetris245/ULTRAbc/wiki/BC-character-commands) - info by using **/help character**
+* [BC character commands](https://github.com/tetris245/ULTRAbc/wiki/BC-character-commands) - info by using **/uhelp character**
 
-* [BC chat commands](https://github.com/tetris245/ULTRAbc/wiki/BC-chat-commands) - info by using **/help chat**
+* [BC chat commands](https://github.com/tetris245/ULTRAbc/wiki/BC-chat-commands) - info by using **/uhelp chat**
 
-* [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands) - info by using **/help clothing**
+* [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands) - info by using **/uhelp clothing**
 
-* [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands) - info by using **/help escape**
+* [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands) - info by using **/uhelp escape**
 
-* [BC features (automatic)](https://github.com/tetris245/ULTRAbc/wiki/BC-features-(automatic)) - info by using **/help features**
+* [BC features (automatic)](https://github.com/tetris245/ULTRAbc/wiki/BC-features-(automatic)) - info by using **/uhelp features**
 
-* [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands) - info by using **/help fun**
+* [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands) - info by using **/uhelp fun**
 
-* [BC kd command](https://github.com/tetris245/ULTRAbc/wiki/BC-kd-command) - info by using **/help kd**
+* [BC kd command](https://github.com/tetris245/ULTRAbc/wiki/BC-kd-command) - info by using **/uhelp kd**
 
-* [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands) - info by using **/help misc**
+* [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands) - info by using **/uhelp misc**
 
-* [BC talking commands](https://github.com/tetris245/ULTRAbc/wiki/BC-talking-commands) - info by using **/help talking**
+* [BC talking commands](https://github.com/tetris245/ULTRAbc/wiki/BC-talking-commands) - info by using **/uhelp talking**
 
-* [BC visual commands](https://github.com/tetris245/ULTRAbc/wiki/BC-visual-commands) - info by using **/help visual**
+* [BC visual commands](https://github.com/tetris245/ULTRAbc/wiki/BC-visual-commands) - info by using **/uhelp visual**
 
-* [BC zones commands](https://github.com/tetris245/ULTRAbc/wiki/BC-zones-commands) - info by using **/help zones**
+* [BC zones commands](https://github.com/tetris245/ULTRAbc/wiki/BC-zones-commands) - info by using **/uhelp zones**
