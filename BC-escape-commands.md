@@ -52,4 +52,4 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner.
 
-Note: The /unrestrict command can also help you to escape - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands).
+Note: The /unrestrict command can also help you to escape - see [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
