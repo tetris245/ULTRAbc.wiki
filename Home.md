@@ -24,7 +24,7 @@ However, specifying the target is mandatory in a few commands: /lock, /unlock an
 
 Note: Be sure to interact with the target before using the command. It can be a kiss, a pet, cuddles, etc... or just a simple click! It is required since conditions related to global items permission have been added.
 
-## Wiki and help command
+## Wiki and uhelp command
 
 This wiki will guide you in the exploration and using of these commands and features. It is structured in the same way as the uhelp command.
 
