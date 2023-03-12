@@ -1,0 +1,41 @@
+## Help command
+
+* **/uhelp** (category) to display the list of ULTRAbc commands. Available categories: bondage, character, chat, clothing, escape, features, fun, kd, misc, pleasure, talking, visual, zones. These categories correspond to the concerned pages of this wiki.
+
+  Use **/uhelp new** to get info about changes in current ULTRAbc version.
+
+Note: To display the list of standard BC commands (+ the FBC commands https://sidiousious.gitlab.io/bce/ if you have enabled this addon), use /help
+
+## Log commands
+
+Two commands are related to log in/out:
+
+* **/login**  (accountname) (password) to log in another account corresponding to another character
+
++ **/relog** to relog in the current room 
+
+## Unrestrict command
+
+The unrestrict command is the most powerful ULTRAbc command. Its main goal is to make possible what is normally impossible. So many limitations are removed that it gives you a goddess power. It exists also in a limited version (recommended to submissives).
+
+Note that this mode has an effect on the possible sexual actions, because it bypasses barriers.
+
+To quit the unrestrict mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again). If you use the relog  command, you will stay in this special mode.
+
+* **/unrestrict soft** is the limited version for submissives (but can also be used by dommes).
+
+  It removes the conditions to use items, so you can for example add or remove a toy without removing panties and/or chastity belt.
+
+  When new BC validation is disabled, it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example.
+
+  Other effects of the /unrestrict soft command:
+     - all hidden items are added in your inventory
+     - when blindfolded, you still can use the examine feature, except if you have selected the Total sensory deprivation setting.
+     - special items such as suitcase, wooden maid tray, wooden paddle can be used on yourself - using on another player is only possible if this player also uses QAM in unrestrict mode
+
+  Note: the only item that can't be used, even in unrestrict mode, is the Sleeping Pill - however, it is partially usable with the /sleep command - see [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands)
+     
+
+* **/unrestrict total** is the full version for dommes (especially the switches).
+
+  Besides the /unrestrict soft effects, it allows to be domme and submissive at the same time, so you can act like an unbound person while being bound, and there are so many possibilities: change the item settings, bind other players, remove your bindings, etc...
