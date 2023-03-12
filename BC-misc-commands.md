@@ -4,7 +4,12 @@
 
   Use **/uhelp new** to get info about changes in current ULTRAbc version.
 
-Note: To display the list of standard BC commands (+ the FBC commands https://sidiousious.gitlab.io/bce/ if you have enabled this addon), use /help
+Notes: 
+* Many commands require parameters. When used without any parameter, they will give you info about their using.
+
+  Special case: To know how to use the /kd command (access to Kinky Dungeon), you need to use **/uhelp kd**.
+
+* To display the list of standard BC commands (+ the FBC commands https://sidiousious.gitlab.io/bce/ if you have enabled this addon), use /help
 
 ## Log commands
 
