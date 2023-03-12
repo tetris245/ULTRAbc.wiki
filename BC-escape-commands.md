@@ -1,0 +1,55 @@
+Several commands give a limited or extended help when you are helpless in the Bondage Club. Some of these commands can be used on any player.
+
+## Limited help 
+
+* **/boost** to boost your escape and bondage skills during one hour
+
+  The effect is similar to the maid quarters drink and can be checked in your profile.
+
+* **/frlist** (lobby) to have access to friendlist inside a chat room, with clickable links during 15 seconds.
+
+  You need to specify the lobby for which you want to have clickable links - the options are the same as for the search command: asylum, fclub, mclub, xclub
+
+  Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
+
+* **/leave** to leave a room even if the room is locked or your bondage prevents this action.
+
+* **/removecollar** to temporarily remove the slave/owner collar
+
+  The item will reappear if you leave the current chat room and enter another room, or when relogging.
+
+* **/resetdifficulty** to quit a difficulty mode other than the regular mode. A warning is included, you need to confirm with /resetdifficulty yes
+
+  You can then select a new mode in your profile, but it can happen you need to repeat the procedure during 7 days after relogging.
+
+* **/safeworditem** to remove a specific item on any player. 
+
+  You will have 5 seconds to click on target and select area. If you are successful, the item will be removed, otherwise you need to retry. 
+
+  This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner.
+
+## Extended help
+
+* **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
+
+  Use low values to make your escape more easy, because high values will make it impossible!
+
+  Special case: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
+
+  To bypass this limitation, use the value 1, it will make disappear some special devices in which you are prisoner. Supported devices:
+  - futuristic crate
+  - wooden rack
+
+* **/totalrelease** (target) to remove all bindings, collar, harness, chastity, toys on a specified player.
+
+  This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner. It can't remove the slave collar.
+
+* **/unlock** (target) (locktype) to remove all locks or only a specified type of lock on yourself or another player. The lock type is specified by a number between 1 and 16. Specifying the target is mandatory.
+
+  This command can't remove lover or owner locks, except if you use it on yourself or are the lover/owner.
+
+* **/untie** (target) to remove all bindings on a specified player.
+
+  This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner.
+
+Note: The /unrestrict command can also help you to escape - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands).
