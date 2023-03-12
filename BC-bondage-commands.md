@@ -1,0 +1,119 @@
+Several commands are related to bondage:
+
+## Simple commands
+
+* **/pet** (target) to become a fully restrained pet. 
+
+  The type of pet and bondage is random, but with more options and any player as target, by comparison with the BC minigame.
+
++ **/randomize** (target) to put the specified player in random bondage, after having randomly changed underwear and clothes. 
+
+  It is actually the combination of several commands: /restrain (see below), /naked, /underwear and /clothes (see [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)).
+
+* **/restrain** (target) to put the specified player in random bondage without changing the clothes
+
+* **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
+
+  When low values will make your escape more easy, high values will make it impossible!
+
+  Note: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
+
+You can also use
+- the several options of the /outfit command, which always include the restraints - see [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)
+- the extra buttons in wardrobe and the /lock command (see below)
+
+## Extra buttons in wardrobe
+
+4 extra buttons in the wardrobe give easy access to options previously available as commands:
+
+  * Export button to get the code corresponding to an outfit, including the restraints (click on the button, then leave the wardrobe, you will find the code in the chat and you can copy it in a file and/or the clipboard.
+
+     Notes:
+      - The Export button can be used only when you come from a chat room
+      - This code is compatible with the BCG tool, used by Chinese BC users.
+
+  * 3 Import buttons to apply this code to yourself or another player (click on the button, then copy the code in the prompt, press 'Ok', then leave the wardrobe)
+
+    - Import1 = only clothing + restraints
+
+    - Import2 = clothing + restraints + cosplay items correponding to HairAccessory1, HairAccessory2, TailStraps and Wings
+
+    - Import3 = full import including body changes (Eyes, Hair, Mouth, etc.)
+
+    The import is not allowed to a locked slot (it implies you need first to remove the locks if you want a more complete import - see /unlock command in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands))
+
+    Worn collar, harness, chastity, toys are removed only if they are replaced by the import operation.
+    
+    The items with several options are always imported in their default state, you need to manually change the settings.
+
+Notes:  
+
+- If you don't have direct access to the wardrobe, use the /wardrobe (target) command. See [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)
+- BCX and FBC options inside the wardrobe are without any effect on QAM export/import.
+- QAM export/import does not handle the keys, you can use the /lock command (see below)
+
+## Itemcolor command
+
+* **/itemcolor** (colorcode) (target)
+
+This command allows to change the color of all current bindings. The color code must be in the format #000000.
+
+Note: After use of this command, the items will also be in default settings.
+
+## Lock command
+
+This command allows to add locks on all lockable items for yourself or another player. The lock type is specified by a number between 1 and 16. Specifying the target is mandatory.
+
+It will not change the lock on already locked items. It will not work on another player for lover locks if you are not lover or owner of the specified player. It will not work on another player for owner locks if you are not owner of the specified player.
+
+The syntax is different according the used lock, as all concerned parameters (except the hint for locks with password) can be defined.
+
+* **/lock** (target) (locktype) for these 8 locks:
+
+  1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner 
+
+* **/lock** (target) (locktype) (r) for this lock: 9 Five Minutes
+
+  The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out. 
+
+* **/lock** (target) (locktype) (code) for this lock: 10 Combination
+
+  The code must be between 0 and 9999.
+
+* **/lock** (target) (locktype) (password) (r) for these locks: 11 Safeword - 12 Password
+
+  The password must use only standard characters from the English alphabet. Its length is limited to 8 characters.
+
+  The **r** parameter can be used to allow automatic removal of the item when the correct password is entered. 
+
+* **/lock** (target) (locktype) (minutes) (h) (i) (r) for these locks:
+
+  13 Mistress Timer - 14 Lover Timer - 15 Owner Timer
+
+  The maximum time is 240 minutes (= 4 hours) for the Mistress Timer lock, 10080 minutes (= 7 days) for the Lover Timer and Owner Timer locks.
+
+  The **h** parameter can be used to hide the time remaining or being added. 
+
+  The **i** parameter can be used to enable random input of time from everyone else. 
+
+  The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out. 
+
+* **/lock** (target) (locktype) (password) (minutes) (h) (i) (r) for this lock: 16 Timer Password
+
+  The password must use only standard characters from the English alphabet. Its length is limited to 8 characters.
+
+  The maximum time is 240 minutes (= 4 hours).
+
+  The **h** parameter can be used to hide the time remaining or being added. 
+
+  The **i** parameter can be used to enable random input of time from everyone else. 
+
+  The **r** parameter can be used to allow automatic removal of the item when the correct password is entered or the lock timer runs out.
+  
+**Note for the lock types 13 to 16:**
+
+It is very important to respect the order of the parameters as indicated above. If you need to 'skip' the optional 'h' and/or 'i' parameters, just use another character than 'h' or 'i'.
+
+Example for the lock type 16 with parameter 'r', but without the parameters 'h' and 'i':
+
+/lock Nemesea 16 test 120 b b r
