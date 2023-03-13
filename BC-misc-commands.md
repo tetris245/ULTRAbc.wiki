@@ -9,8 +9,10 @@ Notes:
 
   Special case: To know how to use the /kd command (access to Kinky Dungeon), you need to use **/uhelp kd**.
 
-* To display the list of standard BC commands (+ the FBC commands https://sidiousious.gitlab.io/bce/ if you have enabled this addon), use /help
+* To display the standard BC commands and ULTRAbc commands in alphabetic order, use **/help**
 
+  Commands from other add-ons (for example FBC - https://sidiousious.gitlab.io/bce/) can also be displayed in this list.
+ 
 ## Log commands
 
 Two commands are related to log in/out:
