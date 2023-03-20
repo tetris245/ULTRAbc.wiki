@@ -24,4 +24,10 @@ Note that the different garbling commands have as effect that your messages are 
 
 ## Permanent commands
 
+_IN NEXT VERSION * **/stutter** (stuttermode) to force a specified stuttering mode to talk or whisper, no matter you are vibed or not._
+ 
+  _Stuttermode is a number between 0 and 4:_
+
+  _- 0 no stuttering - 1 light stuttering - 2 normal stuttering - 3 heavy stuttering - 4 total stuttering_
+
 * **/whisper** (target) to set whisper target
