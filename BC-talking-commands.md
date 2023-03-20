@@ -30,4 +30,18 @@ _IN NEXT VERSION * **/stutter** (stuttermode) to force a specified stuttering mo
 
   _- 0 no stuttering - 1 light stuttering - 2 normal stuttering - 3 heavy stuttering - 4 total stuttering_
 
+_IN NEXT VERSION* **/talk** (talkmode) to enable a specific talk or whisper mode, no matter you are gagged or not._
+
+  _Talkmode is a number between -1 and 9:_
+
+  _- -1 baby talk - 0 normal talk - 1 very light gag talk - 2 light gag talk - 3 easy gag talk_
+  _- 4 normal gag talk - 5 medium gag talk - 6 heavy gag talk - 7 very heavy gag talk - 8 total gag talk_
+  _- 9 real gag talk (the gaglevel is based on worn items) _
+
+   _Notes:_
+
+  _- The /talk 9 command needs to be used again when gagging items have been added or removed._
+
+  _- The effect will be doubled in real baby talk (but not in real baby whispers) when using /talk 9._
+
 * **/whisper** (target) to set whisper target
