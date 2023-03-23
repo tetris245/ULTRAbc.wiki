@@ -24,24 +24,24 @@ Note that the different garbling commands have as effect that your messages are 
 
 ## Permanent commands
 
-_IN NEXT VERSION * **/stutter** (stuttermode) to force a specified stuttering mode to talk or whisper, no matter you are vibed or not._
+* **/stutter** (stuttermode) to force a specified stuttering mode to talk or whisper, no matter you are vibed or not.
  
-  _Stuttermode is a number between 0 and 4:_
+  Stuttermode is a number between 0 and 4:
 
-  _- 0 no stuttering - 1 light stuttering - 2 normal stuttering - 3 heavy stuttering - 4 total stuttering_
+  - 0 no stuttering - 1 light stuttering - 2 normal stuttering - 3 heavy stuttering - 4 total stuttering
 
-_IN NEXT VERSION* **/talk** (talkmode) to enable a specific talk or whisper mode, no matter you are gagged or not._
+* **/talk** (talkmode) to enable a specific talk or whisper mode, no matter you are gagged or not.
 
-  _Talkmode is a number between -1 and 9:_
+  Talkmode is a number between -1 and 9:
 
-  _- -1 baby talk - 0 normal talk - 1 very light gag talk - 2 light gag talk - 3 easy gag talk_
-  _- 4 normal gag talk - 5 medium gag talk - 6 heavy gag talk - 7 very heavy gag talk - 8 total gag talk_
-  _- 9 real gag talk (the gaglevel is based on worn items) _
+  - -1 baby talk - 0 normal talk - 1 very light gag talk - 2 light gag talk - 3 easy gag talk
+  - 4 normal gag talk - 5 medium gag talk - 6 heavy gag talk - 7 very heavy gag talk - 8 total gag talk
+  - 9 real gag talk (the gaglevel is based on worn items) 
 
-   _Notes:_
+   Notes:
 
-  _- The /talk 9 command needs to be used again when gagging items have been added or removed._
+  - The /talk 9 command needs to be used again when gagging items have been added or removed.
 
-  _- The effect will be doubled in real baby talk (but not in real baby whispers) when using /talk 9._
+  - The effect will be doubled in real baby talk (but not in real baby whispers) when using /talk 9.
 
 * **/whisper** (target) to set whisper target
