@@ -4,7 +4,7 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto-Disable NPC Punishments** - After login, the NPC punishments are automatically disabled in the first existing room you enter, and the QAM greeting message will confirm that. It's not the case if you create a room or when a room is auto-remaked by BC. See also the /npcpunish command in [BC character commands](https://github.com/tetris245/ULTRAbc/wiki/BC-character-commands)
 
-_IN NEXT VERSION * **Auto Emergency Buttons In Chat Room** - FREE, equivalent to the totalrelease command, but only for yourself, and OUT, equivalent to the leave command_
+* **Auto Emergency Buttons In Chat Room** - FREE, equivalent to the totalrelease command, but only for yourself, and OUT, equivalent to the leave command
 
 * **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
 
