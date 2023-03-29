@@ -21,6 +21,10 @@ Two commands are related to log in/out:
 
 + **/relog** to relog in the current room 
 
+## Settings commands
+
+* **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room - your setting is automatically saved locally
+
 ## Unrestrict command
 
 The unrestrict command is the most powerful ULTRAbc command. Its main goal is to make possible what is normally impossible. So many limitations are removed that it gives you a goddess power. It exists also in a limited version (recommended to submissives).
