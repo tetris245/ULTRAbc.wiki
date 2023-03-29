@@ -1,5 +1,7 @@
 Several commands are related to fun, pain and pleasure:
 
+## Simple commands
+
 * **/cum** to have directly an orgasm, even if you are in edge or deny mode.
 
 * **/sleep** (target) to use the sleeping pill on yourself or another player.
@@ -7,3 +9,42 @@ Several commands are related to fun, pain and pleasure:
   Note: This command is only for the fun, as in most cases, when used on other players, the sleeping pill will be rejected by the server.
 
 * **/superdice** (sides) to roll a superdice. Sides can vary between 2 and 999999999.
+
+## Moaner command
+
+The moaner command corresponds to a script written by Myrhanda and maintained by Kimei - see https://github.com/kimei-nishimura/moaner Thanks for the permission :) - This script applies moans in your chat when you're horny and stimulated. It also makes you moan when you're made to orgasm, whatever you want to be discreet or not. 
+
+The moaner is diabled by default. It will use a default moan profile if you don't select another profile. 
+
+All your changes are saved automatically, so your settings will be used the next time you log in, except when you have entirely closed the browser.
+
+This command generally requires one or two parameters:
+
+* **/moaner on** to start all parts of the moaner 
+* **/moaner off** to stop all parts of the moaner
+
+* **/moaner** to display the main moaner help text 
+* **/moaner status** to display the current status of the moaner script
+
+* **/moaner profile** to display the profiles help
+* **/moaner profile** (profilename) to select a moaning profile (7 profiles are available: default,dog,fox,mouse,neko,pig,wildFox)
+
+* **/moaner verbose on** to make the script verbose
+* **/moaner verbose off** to make the script not verbose 
+
+When verbose is off, /moaner status will not show the statust and the other /moaner commands will be executed without displaying a message.
+
+It is also possible to only partially use this script:
+
+* **/moaner orgasm on** to start the orgasm moan (You will moan while cumming)
+* **/moaner orgasm off** to stop the orgasm moan
+
+* **/moaner spank on** to start the spank moan (You will moan while being spanked)
+* **/moaner spank off** to stop the spank moan
+
+* **/moaner talk on** to start the talk moan (If you're vibed, you will moan while speaking)
+* **/moaner talk off** to stop the talk moan 
+
+* **/moaner vibe on** to start the vibes moan (If your vibrator's setting changes, you will moan)
+* **/moaner vibe off** to stop the vibes moan
+
