@@ -8,6 +8,8 @@ Several commands are related to fun, pain and pleasure:
 
   Note: This command is only for the fun, as in most cases, when used on other players, the sleeping pill will be rejected by the server.
 
+* **/slowleave** to slowly leave a chat room, even when your legs are not tied.
+
 * **/superdice** (sides) to roll a superdice. Sides can vary between 2 and 999999999.
 
 ## Moaner command
