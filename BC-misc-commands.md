@@ -23,6 +23,8 @@ Two commands are related to log in/out:
 
 ## Settings commands
 
+* **/exitmode** to toggle between fast exit and slow exit for the OUT button in the chat room
+
 * **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room - your setting is automatically saved locally
 
 ## Unrestrict command
