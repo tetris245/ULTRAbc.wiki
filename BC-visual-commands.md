@@ -9,9 +9,9 @@ Several commands are related to animations in the game or game background:
 
   **Note for BCX users** (https://github.com/Jomshir98/bondage-club-extended)
 
-  BCX automatically adds most of the hidden backgrounds and puts them after the standard backgrounds with the [Hidden] tag. However, it ignores a few hidden backgrounds, such as the hypnotic backgrounds and does not remove duplicated backgrounds.
+  BCX automatically adds most of the hidden backgrounds and puts them after the standard backgrounds with the [Hidden] tag. However, it ignores a few hidden backgrounds, such as the hypnotic backgrounds.
 
-  It is recommended to enable BCX before loging and using the /bg1 command. By doing that, you will always have the maximum of non-platform backgrounds. ULTRAbc will remove all duplicated backgrounds and add all missing backgrounds.
+  It is recommended to enable BCX before loging and using the /bg1 command. By doing that, you will always have the maximum of non-platform backgrounds. 
 
 * **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 86. Use /bg2 to get the list of these backgrounds._
 
