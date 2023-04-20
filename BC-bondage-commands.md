@@ -68,9 +68,9 @@ It will not change the lock on already locked items. It will not work on another
 
 The syntax is different according the used lock, as all concerned parameters (except the hint for locks with password) can be defined.
 
-* **/lock** (target) (locktype) for these 8 locks:
+* **/lock** (target) (locktype) for these 9 locks:
 
-  1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner 
+  1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner - 17 Best Friend (*)
 
 * **/lock** (target) (locktype) (r) for this lock: 9 Five Minutes
 
@@ -88,7 +88,8 @@ The syntax is different according the used lock, as all concerned parameters (ex
 
 * **/lock** (target) (locktype) (minutes) (h) (i) (r) for these locks:
 
-  13 Mistress Timer - 14 Lover Timer - 15 Owner Timer
+  13 Mistress Timer - 14 Lover Timer - 15 Owner Timer - 18 Best Friend Timer (*)
+  (*) These locks require BCTweaks - see https://github.com/agicitag/BCTweaks
 
   The maximum time is 240 minutes (= 4 hours) for the Mistress Timer lock, 10080 minutes (= 7 days) for the Lover Timer and Owner Timer locks.
 
