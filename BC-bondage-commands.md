@@ -89,6 +89,7 @@ The syntax is different according the used lock, as all concerned parameters (ex
 * **/lock** (target) (locktype) (minutes) (h) (i) (r) for these locks:
 
   13 Mistress Timer - 14 Lover Timer - 15 Owner Timer - 18 Best Friend Timer (*)
+
   (*) These locks require BCTweaks - see https://github.com/agicitag/BCTweaks
 
   The maximum time is 240 minutes (= 4 hours) for the Mistress Timer lock, 10080 minutes (= 7 days) for the Lover Timer and Owner Timer locks.
