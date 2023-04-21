@@ -47,3 +47,5 @@ Note that the different garbling commands have as effect that your messages are 
   - The effect will be doubled in real baby talk (but not in real baby whispers) when using /talk 9.
 
 * **/whisper** (target) to set whisper target
+
+  IN NEXT VERSION: /whisper (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target.
