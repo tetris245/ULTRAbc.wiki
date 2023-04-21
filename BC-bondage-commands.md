@@ -52,6 +52,12 @@ Notes:
 - BCX and FBC options inside the wardrobe are without any effect on QAM export/import.
 - QAM export/import does not handle the keys, you can use the /lock command (see below)
 
+IN NEXT VERSION ## Hint command
+
+* **/hint** (target) (hint)
+
+This command allows to add or change a hint for all current locks with password on the specified target.
+
 ## Itemcolor command
 
 * **/itemcolor** (colorcode) (target)
