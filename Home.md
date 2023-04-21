@@ -20,7 +20,7 @@ Several commands require to specify a target. It can be
 - **the Member Number** - this way is safe, no risk of a failed command.
 
 With most concerned commands, it's possible not to specify the target. In this case, the command is executed on the player.
-However, specifying the target is mandatory in a few commands: /lock, /unlock and /whisper.
+However, specifying the target is mandatory in some commands: /hint, /lock, /unlock and /whisper.
 
 Note: Be sure to interact with the target before using the command. It can be a kiss, a pet, cuddles, etc... or just a simple click! It is required since conditions related to global items permission have been added.
 
