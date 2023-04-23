@@ -6,13 +6,11 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   The effect is similar to the maid quarters drink and can be checked in your profile.
 
-* **/frlist** (lobby) to have access to friendlist inside a chat room, with clickable links during 15 seconds.
-
-  You need to specify the lobby for which you want to have clickable links - the options are the same as for the search command: asylum, fclub, mclub, xclub
-
-  Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
+IN NEXT VERSION * **/code** (target) to reveal codes used for current combination locks on specified target
 
 * **/leave** to leave a room even if the room is locked or your bondage prevents this action.
+
+IN NEXT VERSION * **/pw** (target) to reveal passwords used for current locks with password on specified target
 
 * **/removecollar** to temporarily remove the slave/owner collar
 
