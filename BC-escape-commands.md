@@ -6,11 +6,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   The effect is similar to the maid quarters drink and can be checked in your profile.
 
-IN NEXT VERSION * **/code** (target) to reveal codes used for current combination locks on specified target
-
 * **/leave** to leave a room even if the room is locked or your bondage prevents this action.
-
-IN NEXT VERSION * **/pw** (target) to reveal passwords used for current locks with password on specified target
 
 * **/removecollar** to temporarily remove the slave/owner collar
 
@@ -27,6 +23,10 @@ IN NEXT VERSION * **/pw** (target) to reveal passwords used for current locks wi
   This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner.
 
 ## Extended help
+
+IN NEXT VERSION * **/code** (target) to reveal codes used for current combination locks on specified target
+
+IN NEXT VERSION * **/pw** (target) to reveal passwords used for current locks with password on specified target
 
 * **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
 
