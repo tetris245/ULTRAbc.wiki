@@ -24,9 +24,9 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 ## Extended help
 
-IN NEXT VERSION * **/code** (target) to reveal codes used for current combination locks on specified target
+* **/code** (target) to reveal codes used for current combination locks on specified target
 
-IN NEXT VERSION * **/pw** (target) to reveal passwords used for current locks with password on specified target
+* **/pw** (target) to reveal passwords used for current locks with password on specified target
 
 * **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
 
