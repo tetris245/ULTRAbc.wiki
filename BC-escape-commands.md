@@ -46,7 +46,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   This command can't remove lover or owner locks, except if you use it on yourself or are the lover/owner.
 
-  IN NEXT VERSION: The Best Friend and Best Friend Timer locks, provided by BCTweaks - see https://github.com/agicitag/BCTweaks, are handled here as High Security locks.
+  The Best Friend and Best Friend Timer locks, provided by BCTweaks - see https://github.com/agicitag/BCTweaks, are handled here as High Security locks.
 
 * **/untie** (target) to remove all bindings on a specified player.
 
