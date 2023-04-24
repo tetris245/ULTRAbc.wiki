@@ -21,6 +21,7 @@ Note that the different garbling commands have as effect that your messages are 
 
 * **/s4** (stuffhere) to speak or whisper once in total stuttering mode
 
+* **/whisper** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target.
 
 ## Permanent commands
 
@@ -45,5 +46,3 @@ Note that the different garbling commands have as effect that your messages are 
   - The /talk 9 command needs to be used again when gagging items have been added or removed.
 
   - The effect will be doubled in real baby talk (but not in real baby whispers) when using /talk 9.
-
-* **/whisper** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target.
