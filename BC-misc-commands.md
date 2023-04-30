@@ -23,11 +23,15 @@ Two commands are related to log in/out:
 
 ## Settings commands
 
+Your choice is automatically saved locally.
+
+IN NEXT VERSION: * **/autojoin** to enable/disable Auto-Join feature to enter a full room as soon as it is possible
+
 * **/exitmode** to toggle between fast exit and slow exit for the OUT button in the chat room
 
 IN NEXT VERSION: * **/fullseed** to enable/disable full solution for intricate and high security locks
 
-* **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room - your setting is automatically saved locally
+* **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room 
 
 ## Unrestrict command
 
