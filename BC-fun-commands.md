@@ -22,8 +22,8 @@ All your changes are saved automatically, so your settings will be used the next
 
 This command generally requires one or two parameters:
 
-* **/moaner on** to start all parts of the moaner 
-* **/moaner off** to stop all parts of the moaner
+* **/moaner on** to start all enabled parts of the moaner 
+* **/moaner off** to stop all enabled parts of the moaner
 
 * **/moaner** to display the main moaner help text 
 * **/moaner status** to display the current status of the moaner script
