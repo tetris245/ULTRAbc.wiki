@@ -29,7 +29,7 @@ This command generally requires one or two parameters:
 * **/moaner status** to display the current status of the moaner script
 
 * **/moaner profile** to display the profiles help
-* **/moaner profile** (profilename) to select a moaning profile (7 profiles are available: default,dog,fox,mouse,neko,pig,wildFox)
+* **/moaner profile** (profilename) to select a moaning profile (7 profiles are available: default, dog, fox, mouse, neko, pig, wildFox)
 
 * **/moaner verbose on** to make the script verbose
 * **/moaner verbose off** to make the script not verbose 
