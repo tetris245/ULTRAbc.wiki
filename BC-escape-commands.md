@@ -47,11 +47,12 @@ Several commands give a limited or extended help when you are helpless in the Bo
   Available lock types:
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner 
   - 9 Five Minutes - 10 Combination - 11 Safeword - 12 Password - 13 Mistress Timer - 14 Lover Timer 
-  - 15 Owner Timer - 16 Timer Password
+  - 15 Owner Timer - 16 Timer Password - 17 Best Friend - 18 Best Friend Timer - 19 Family
 
-  This command can't remove lover or owner locks, except if you use it on yourself or are the lover/owner.
+  This command can't remove Lover or Owner locks, except if you use it on yourself or are the lover/owner. Similar restrictions exist for the Best Friend and Family locks.
 
-  The Best Friend and Best Friend Timer locks, provided by BCTweaks - see https://github.com/agicitag/BCTweaks, are handled here as High Security locks
+  The Best Friend and Best Friend Timer locks are provided by BCTweaks - see https://github.com/agicitag/BCTweaks
+
 * **/untie** (target) to remove all bindings on a specified player.
 
   This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner.
