@@ -76,7 +76,8 @@ The syntax is different according the used lock, as all concerned parameters (ex
 
 * **/lock** (target) (locktype) for these 9 locks:
 
-  1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner - 17 Best Friend (*)
+  - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner
+  - 17 Best Friend (*) - 19 Family
 
 * **/lock** (target) (locktype) (r) for this lock: 9 Five Minutes
 
