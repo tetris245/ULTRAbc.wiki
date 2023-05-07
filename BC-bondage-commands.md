@@ -74,7 +74,7 @@ It will not change the lock on already locked items. It will not work on another
 
 The syntax is different according the used lock, as all concerned parameters (except the hint for locks with password) can be defined.
 
-* **/lock** (target) (locktype) for these 9 locks:
+* **/lock** (target) (locktype) for these 10 locks:
 
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner
   - 17 Best Friend (*) - 19 Family
