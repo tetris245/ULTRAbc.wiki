@@ -16,6 +16,14 @@ Several commands are related to animations in the game or game background:
 * **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 86. Use /bg2 to get the list of these backgrounds._
 
   You need to be administrator of the chat room to use this command.
+
+* _IN NEXT VERSION **/blur** (blurlevel) to force a specific blur level, without need to be blindfolded_
+
+    _Blurlevel is a number between 0 and 4:_
+
+    _- 0 no forced blur effect - 1 light blur effect - 2 normal blur effect - 3 heavy  blur effect - 4 total blur effect_
+
+    _Note that all will be blurred, also your own character!_
 .
 * **/colorchanger** (option) to generate an animation with color changing on a part of any character. Only one target can be active at a time. 
 
