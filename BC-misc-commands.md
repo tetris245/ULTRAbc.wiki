@@ -31,6 +31,8 @@ Your choice is automatically saved locally.
 
 * **/fullseed** to enable/disable full solution for intricate and high security locks
 
+_IN NEXT VERSION: * **/nowhisper** to toggle the no-whisper mode_
+
 * **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room 
 
 ## Unrestrict command
