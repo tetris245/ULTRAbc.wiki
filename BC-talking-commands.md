@@ -24,7 +24,9 @@ Note that the different garbling commands have as effect that your messages are 
 * **/whisper** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target.
 
 _IN NEXT VERSION: When the no-whisper mode is enabled (see /nowhisper command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands)): _
+
   _- the whisper command is not executed_
+
   _- the btalk, gtalk, s1, s2, s3 and s4 commands are executed, but the whisper is replaced by direct talking in the chat_
 
 ## Permanent commands
