@@ -17,13 +17,13 @@ Several commands are related to animations in the game or game background:
 
   You need to be administrator of the chat room to use this command.
 
-* _IN NEXT VERSION **/blur** (blurlevel) to force a specific blur level, without need to be blindfolded_
+* **/blur** (blurlevel) to force a specific blur level, without need to be blindfolded
 
-    _Blurlevel is a number between 0 and 4:_
+   Blurlevel is a number between 0 and 4:
 
-    _- 0 no forced blur effect - 1 light blur effect - 2 normal blur effect - 3 heavy  blur effect - 4 total blur effect_
+   - 0 no forced blur effect - 1 light blur effect - 2 normal blur effect - 3 heavy  blur effect - 4 total blur effect
 
-    _Note that all will be blurred, also your own character!_
+    Note that all will be blurred, also your own character!
 .
 * **/colorchanger** (option) to generate an animation with color changing on a part of any character. Only one target can be active at a time. 
 
