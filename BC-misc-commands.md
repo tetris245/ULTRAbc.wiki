@@ -31,11 +31,11 @@ Your choice is automatically saved locally.
 
 * **/fullseed** to enable/disable full solution for intricate and high security locks
 
-_IN NEXT VERSION: * **/killpar** to kill all UBC/Moaner parameters saved locally. Use it only when some parameters don't seem to work._
+* **/killpar** to kill all UBC/Moaner parameters saved locally. Use it only when some parameters don't seem to work.
 
-  _A warning is included, you need to confirm with /killpar yes. After execution, use the appropriate commands to set the parameters you like._
+  A warning is included, you need to confirm with /killpar yes. After execution, use the appropriate commands to set the parameters you like.
 
-_IN NEXT VERSION: * **/nowhisper** to toggle the no-whisper mode_
+* **/nowhisper** to toggle the no-whisper mode
 
 * **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room 
 
