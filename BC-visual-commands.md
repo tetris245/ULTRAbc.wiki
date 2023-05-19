@@ -24,7 +24,7 @@ Several commands are related to animations in the game or game background:
    - 0 no forced blur effect - 1 light blur effect - 2 normal blur effect - 3 heavy  blur effect - 4 total blur effect
 
     Note that all will be blurred, also your own character!
-.
+
 * **/colorchanger** (option) to generate an animation with color changing on a part of any character. Only one target can be active at a time. 
 
   You will have 5 seconds to click on target and select area. If you are successful, the animation will start, otherwise you need to retry.
