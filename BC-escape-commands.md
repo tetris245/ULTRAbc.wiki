@@ -26,6 +26,8 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 * **/code** (target) to reveal codes used for current combination locks on specified target
 
+_IN NEXT VERSION: * **/ptcode** (target) to reveal codes used on items controlled by portal link on specified target_
+
 * **/pw** (target) to reveal passwords used for current locks with password on specified target
 
 * **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
