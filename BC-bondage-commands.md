@@ -83,9 +83,11 @@ The syntax is different according the used lock, as all concerned parameters (ex
 
   The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out. 
 
-* **/lock** (target) (locktype) (code) for this lock: 10 Combination
+* **/lock** (target) (locktype) (code/ptcode) for these locks: 10 Combination - _IN NEXT VERSION 20 Portal Link_
 
   The code must be between 0 and 9999.
+
+  The portalcode must include 8 characters, using only 0-9 and a-f.
 
 * **/lock** (target) (locktype) (password) (r) for these locks: 11 Safeword - 12 Password
 
