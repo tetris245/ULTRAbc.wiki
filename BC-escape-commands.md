@@ -51,7 +51,8 @@ _IN NEXT VERSION: * **/ptcode** (target) to reveal codes used on items controlle
   Available lock types:
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner 
   - 9 Five Minutes - 10 Combination - 11 Safeword - 12 Password - 13 Mistress Timer - 14 Lover Timer 
-  - 15 Owner Timer - 16 Timer Password - 17 Best Friend - 18 Best Friend Timer - 19 Family - _IN NEXT VERSION 20 Portal Link_
+  - 15 Owner Timer - 16 Timer Password - 17 Best Friend - 18 Best Friend Timer - 19 Family
+  - _IN NEXT VERSION 20 Portal Link_
 
   This command can't remove Lover or Owner locks, except if you use it on yourself or are the lover/owner. Similar restrictions exist for the Best Friend and Family locks.
 
