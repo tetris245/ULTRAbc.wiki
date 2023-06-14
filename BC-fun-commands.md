@@ -18,7 +18,7 @@ Several commands are related to fun, pain and pleasure:
 
 The moaner command corresponds to a script written by Myrhanda and maintained by Kimei - see https://github.com/kimei-nishimura/moaner Thanks for the permission :) - This script applies moans in your chat when you're horny and stimulated. It also makes you moan when you're made to orgasm, whatever you want to be discreet or not. 
 
-_IN NEXT VERSION: The Moaner can also produce its effects when the LSCG Aphrodisiac Injector is used._
+_IN NEXT VERSION: The Moaner can also produce its effects when the LSCG Aphrodisiac Drinks and Injector are used._
 
 The moaner is diabled by default. It will use a default moan profile if you don't select another profile. 
 
