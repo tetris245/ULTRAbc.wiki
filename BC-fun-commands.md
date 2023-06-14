@@ -4,6 +4,10 @@ Several commands are related to fun, pain and pleasure:
 
 * **/cum** to have directly an orgasm, even if you are in edge or deny mode.
 
+_IN NEXT VERSION* **/invisible1** to become completely invisible (anal hook needs to be allowed, otherwise it wil not work)._
+
+_* **/invisible2** to become completely invisible (glitter mask must be usable, otherwise it will not work)_
+
 * **/sleep** (target) to use the sleeping pill on yourself or another player.
 
   Note: This command is only for the fun, as in most cases, when used on other players, the sleeping pill will be rejected by the server.
@@ -13,6 +17,8 @@ Several commands are related to fun, pain and pleasure:
    _IN NEXT VERSION: **/slowleave** (action) to slowly leave a chat room, even when your legs are not tied. Action is optional, you can add text corresponding to a personal action._
 
 * **/superdice** (sides) to roll a superdice. Sides can vary between 2 and 999999999.
+
+_IN NEXT VERSION * **/visible** to go back to visible state after using of an invisible command_
 
 ## Moaner command
 
