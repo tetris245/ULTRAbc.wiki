@@ -10,6 +10,8 @@ Several commands are related to fun, pain and pleasure:
 
 * **/slowleave** to slowly leave a chat room, even when your legs are not tied.
 
+   _IN NEXT VERSION: **/slowleave** (action) to slowly leave a chat room, even when your legs are not tied. Action is optional, you can add text corresponding to a personal action._
+
 * **/superdice** (sides) to roll a superdice. Sides can vary between 2 and 999999999.
 
 ## Moaner command
