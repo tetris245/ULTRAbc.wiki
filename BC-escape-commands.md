@@ -8,7 +8,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 * **/leave** to leave a room even if the room is locked or your bondage prevents this action.
 
-  _IN NEXT VERSION: **/quit** (action) to leave a chat room, even if the room is locked or your bondage prevents this action. Action is optional, you can add text corresponding to a personal action._
+  _IN NEXT VERSION: **/quit** (action) to leave a chat room, even if the room is locked or your bondage prevents this action. Action is optional, you can add text corresponding to personal action(s)._
 
 * **/removecollar** to temporarily remove the slave/owner collar
 
