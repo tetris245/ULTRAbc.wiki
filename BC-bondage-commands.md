@@ -83,7 +83,7 @@ The syntax is different according the used lock, as all concerned parameters (ex
 
   The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out. 
 
-* **/lock** (target) (locktype) (code/ptcode) for these locks: 10 Combination - _IN NEXT VERSION 20 Portal Link_
+* **/lock** (target) (locktype) (code/ptcode) for these locks: 10 Combination - 20 Portal Link
 
   The code must be between 0 and 9999.
 
