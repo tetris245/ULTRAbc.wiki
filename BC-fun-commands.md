@@ -20,6 +20,8 @@ _* **/invisible2** to become completely invisible (glitter mask must be usable, 
 
 _IN NEXT VERSION * **/visible** to go back to visible state after using of an invisible command_
 
+ _Note: The invisible/visible commands work only if you allow Scripts in BC settings_
+
 ## Moaner command
 
 The moaner command corresponds to a script written by Myrhanda and maintained by Kimei - see https://github.com/kimei-nishimura/moaner Thanks for the permission :) - This script applies moans in your chat when you're horny and stimulated. It also makes you moan when you're made to orgasm, whatever you want to be discreet or not. 
