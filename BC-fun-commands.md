@@ -4,31 +4,29 @@ Several commands are related to fun, pain and pleasure:
 
 * **/cum** to have directly an orgasm, even if you are in edge or deny mode.
 
-_IN NEXT VERSION* **/invisible1** to become completely invisible (anal hook needs to be allowed, otherwise it wil not work)._
+* **/invisible1** to become completely invisible (anal hook needs to be allowed, otherwise it wil not work).
 
-_* **/invisible2** to become completely invisible (glitter mask must be usable, otherwise it will not work)_
+* **/invisible2** to become completely invisible (glitter mask must be usable, otherwise it will not work)
 
 * **/sleep** (target) to use the sleeping pill on yourself or another player.
 
   Note: This command is only for the fun, as in most cases, when used on other players, the sleeping pill will be rejected by the server.
 
-* **/slowleave** to slowly leave a chat room, even when your legs are not tied.
-
-   _IN NEXT VERSION: **/slowleave** (action) to slowly leave a chat room, even when your legs are not tied. Action is optional, you can add text corresponding to personal action(s)._
+* **/slowleave** (action) to slowly leave a chat room, even when your legs are not tied. Action is optional, you can add text corresponding to personal action(s).
 
 * **/superdice** (sides) to roll a superdice. Sides can vary between 2 and 999999999.
 
-_IN NEXT VERSION * **/visible** to go back to visible state after using of an invisible command_
+* **/visible** to go back to visible state after using of an invisible command
 
- _Note: The invisible/visible commands work only if you allow Scripts in BC settings_
+ Note: The invisible/visible commands work only if you allow Scripts in BC settings
 
 ## Moaner command
 
 The moaner command corresponds to a script written by Myrhanda and maintained by Kimei - see https://github.com/kimei-nishimura/moaner Thanks for the permission :) - This script applies moans in your chat when you're horny and stimulated. It also makes you moan when you're made to orgasm, whatever you want to be discreet or not. 
 
-_IN NEXT VERSION: The Moaner can also produce its effects when the LSCG Aphrodisiac Drinks and Injector are used._
+The Moaner can also produce its effects when the LSCG Aphrodisiac Drinks and Injector are used.
 
-The moaner is diabled by default. It will use a default moan profile if you don't select another profile. 
+It is diabled by default. It will use a default moan profile if you don't select another profile. 
 
 All your changes are automatically saved, so your settings will be used the next time you log in.
 
