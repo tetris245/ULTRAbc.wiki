@@ -46,7 +46,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   It can't remove the slave collar.
 
-* **/unlock** (target) (locktype) to remove all locks or only a specified type of lock on yourself or another player. The lock type is specified by a number between 1 and 16. Specifying the target is mandatory.
+* **/unlock** (target) (locktype) to remove all locks or only a specified type of lock on yourself or another player. The lock type is specified by a number between 1 and 20. Specifying the target is mandatory.
 
   Available lock types:
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner 
