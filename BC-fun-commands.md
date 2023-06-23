@@ -2,6 +2,8 @@ Several commands are related to fun, pain and pleasure:
 
 ## Simple commands
 
+**Note: The invisible/visible commands work only if you allow Scripts in BC settings**
+
 * **/cum** to have directly an orgasm, even if you are in edge or deny mode.
 
 * **/invisible1** to become completely invisible (anal hook needs to be allowed, otherwise it wil not work).
@@ -17,8 +19,6 @@ Several commands are related to fun, pain and pleasure:
 * **/superdice** (sides) to roll a superdice. Sides can vary between 2 and 999999999.
 
 * **/visible** to go back to visible state after using of an invisible command
-
- Note: The invisible/visible commands work only if you allow Scripts in BC settings
 
 ## Moaner command
 
