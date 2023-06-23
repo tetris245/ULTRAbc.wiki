@@ -68,7 +68,7 @@ Note: After use of this command, the items will also be in default settings.
 
 ## Lock command
 
-This command allows to add locks on all lockable items for yourself or another player. The lock type is specified by a number between 1 and 16. Specifying the target is mandatory.
+This command allows to add locks on all lockable items for yourself or another player. The lock type is specified by a number between 1 and 20. Specifying the target is mandatory.
 
 It will not change the lock on already locked items. It will not work on another player for lover locks if you are not lover or owner of the specified player. It will not work on another player for owner locks if you are not owner of the specified player.
 
