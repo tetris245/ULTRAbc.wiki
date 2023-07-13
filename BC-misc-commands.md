@@ -35,9 +35,25 @@ Your choice is automatically saved locally.
 
   A warning is included, you need to confirm with /killpar yes. After execution, use the appropriate commands to set the parameters you like.
 
+_IN NEXT VERSION * **/magiccheat** to enable/disable a cheat mode in Magic School_
+
+_IN NEXT VERSION * **/message** (option) (message) to create a custom message for a specific command_
+
+ _The custom message will replace the default message, but you can go back to default message by using /message (option) ?_
+
+ _Available options for commands used _
+ _- on yourself: clothes, naked, randomize, restrain, underwear_
+ _- on other players: tclothes, tnaked, trandomize, trestrain, tunderwear _
+
+ _When writing your message, don't forget that your name or nickname will be added before the message._
+
+ _If it is a message corresponding to an action on other players, the target name or nickname will be added after the message._
+
 * **/nowhisper** to toggle the no-whisper mode
 
 * **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room 
+
+_IN NEXT VERSION * **/welcome** to enable/disable the welcome message in the main hall_
 
 ## Unrestrict command
 
