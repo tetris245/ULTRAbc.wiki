@@ -79,6 +79,8 @@ The syntax is different according the used lock, as all concerned parameters (ex
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner
   - 17 Best Friend (*) - 19 Family
 
+  (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
+
 * **/lock** (target) (locktype) (r) for this lock: 9 Five Minutes
 
   The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out. 
@@ -99,7 +101,7 @@ The syntax is different according the used lock, as all concerned parameters (ex
 
   13 Mistress Timer - 14 Lover Timer - 15 Owner Timer - 18 Best Friend Timer (*)
 
-  (*) These locks require BCTweaks - see https://github.com/agicitag/BCTweaks
+  (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
 
   The maximum time is 
 
