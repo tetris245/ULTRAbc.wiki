@@ -41,7 +41,7 @@ _IN NEXT VERSION * **/message** (option) (message) to create a custom message fo
 
  _The custom message will replace the default message, but you can go back to default message by using /message (option) ?_
 
- _Available options for commands used _
+ _Available options for commands used_
 
  _- on yourself: clothes, naked, randomize, restrain, underwear_
 
