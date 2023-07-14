@@ -43,9 +43,9 @@ _IN NEXT VERSION * **/message** (option) (message) to create a custom message fo
 
  _Available options for commands used_
 
- _- on yourself: clothes, naked, randomize, restrain, underwear_
+ _- on yourself: clothes, lock, naked, randomize, restrain, underwear_
 
- _- on other players: tclothes, tnaked, trandomize, trestrain, tunderwear_
+ _- on other players: tclothes, tlock, tnaked, trandomize, trestrain, tunderwear_
 
  _When writing your message, don't forget that your name or nickname will be added before the message._
 
