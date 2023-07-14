@@ -21,6 +21,24 @@ Two commands are related to log in/out:
 
 + **/relog** to relog in the current room 
 
+## Message command
+
+_IN NEXT VERSION * **/message** (option) (message) to create a custom message for a specific command_
+
+ _The custom message will replace the default message, but you can go back to default message by using /message (option) ?_
+
+ _Available options for commands used_
+
+ _- on yourself: clothes, lock, naked, randomize, restrain, totalrelease, underwear, unlock, untie_
+
+ _- on other players: tclothes, tlock, tnaked, trandomize, trestrain, ttotalrelease, tunderwear, tunlock, tuntie_
+
+ _When writing your message, don't forget that your name or nickname will be added before the message._
+
+ _If it is a message corresponding to an action on other players, the target name or nickname will be added after the message._
+
+_ Note: Your custom message for the totalrelease command on yourself will also be used when you click on the FREE button in a chat room._
+
 ## Settings commands
 
 Your choice is automatically saved locally.
@@ -36,20 +54,6 @@ Your choice is automatically saved locally.
   A warning is included, you need to confirm with /killpar yes. After execution, use the appropriate commands to set the parameters you like.
 
 _IN NEXT VERSION * **/magiccheat** to enable/disable a cheat mode in Magic School_
-
-_IN NEXT VERSION * **/message** (option) (message) to create a custom message for a specific command_
-
- _The custom message will replace the default message, but you can go back to default message by using /message (option) ?_
-
- _Available options for commands used_
-
- _- on yourself: clothes, lock, naked, randomize, restrain, underwear, unlock, untie_
-
- _- on other players: tclothes, tlock, tnaked, trandomize, trestrain, tunderwear, tunlock, tuntie_
-
- _When writing your message, don't forget that your name or nickname will be added before the message._
-
- _If it is a message corresponding to an action on other players, the target name or nickname will be added after the message._
 
 * **/nowhisper** to toggle the no-whisper mode
 
