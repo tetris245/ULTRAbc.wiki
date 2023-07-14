@@ -37,7 +37,7 @@ _IN NEXT VERSION * **/message** (option) (message) to create a custom message fo
 
  _If it is a message corresponding to an action on other players, the target name or nickname will be added after the message._
 
-_ Note: Your custom message for the totalrelease command on yourself will also be used when you click on the FREE button in a chat room._
+_Note: Your custom message for the totalrelease command on yourself will also be used when you click on the FREE button in a chat room._
 
 ## Settings commands
 
