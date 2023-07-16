@@ -25,7 +25,9 @@ Two commands are related to log in/out:
 
 * **/message** (option) (message) to create a custom message for a specific command
 
-  The custom message will replace the default message, but you can go back to default message by using /message (option) ?
+  The custom message will replace the default message.
+
+  You can go back to default message by using /message (option) ?
 
   Available options for commands used
 
