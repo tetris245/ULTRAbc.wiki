@@ -23,21 +23,21 @@ Two commands are related to log in/out:
 
 ## Message command
 
-_IN NEXT VERSION * **/message** (option) (message) to create a custom message for a specific command_
+* **/message** (option) (message) to create a custom message for a specific command
 
- _The custom message will replace the default message, but you can go back to default message by using /message (option) ?_
+  The custom message will replace the default message, but you can go back to default message by using /message (option) ?
 
- _Available options for commands used_
+  Available options for commands used
 
- _- on yourself: clothes, lock, naked, pet, randomize, restrain, totalrelease, underwear, unlock, untie_
+  - on yourself: clothes, lock, naked, pet, randomize, restrain, totalrelease, underwear, unlock, untie
 
- _- on other players: tclothes, tlock, tnaked, tpet, trandomize, trestrain, ttotalrelease, tunderwear, tunlock, tuntie_
+  - on other players: tclothes, tlock, tnaked, tpet, trandomize, trestrain, ttotalrelease, tunderwear, tunlock, tuntie
 
- _When writing your message, don't forget that your name or nickname will be added before the message._
+  When writing your message, don't forget that your name or nickname will be added before the message.
 
- _If it is a message corresponding to an action on other players, the target name or nickname will be added after the message._
+  If it is a message corresponding to an action on other players, the target name or nickname will be added after the message.
 
-_Note: Your custom message for the totalrelease command on yourself will also be used when you click on the FREE button in a chat room._
+  Note: Your custom message for the totalrelease command on yourself will also be used when you click on the FREE button in a chat room.
 
 ## Settings commands
 
@@ -53,13 +53,13 @@ Your choice is automatically saved locally.
 
   A warning is included, you need to confirm with /killpar yes. After execution, use the appropriate commands to set the parameters you like.
 
-_IN NEXT VERSION * **/magiccheat** to enable/disable a cheat mode in Magic School_
+* **/magiccheat** to enable/disable a cheat mode in Magic School
 
 * **/nowhisper** to toggle the no-whisper mode
 
 * **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room 
 
-_IN NEXT VERSION * **/welcome** to enable/disable the welcome message in the main hall_
+* **/welcome** to enable/disable the welcome message in the main hall
 
 ## Unrestrict command
 
