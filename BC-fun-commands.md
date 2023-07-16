@@ -59,4 +59,4 @@ It is also possible to only partially use this script:
 
 Since version 1.8:
 * the Moaner reacts also to changes in vibe settings of other players in the same chat room, even if you are not vibed (the only condition is an arousal level different from zero)
-* the spanking feature (+ the commands /moaner spannk on and /moaner spank off) have been removed, because a directly accessible target tag is missing since BC R94
+* the spanking feature (+ the commands /moaner spank on and /moaner spank off) have been removed, because a directly accessible target tag is missing since BC R94
