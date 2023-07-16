@@ -6,17 +6,17 @@ Several commands are related to bondage:
 
   The type of pet and bondage is random, but with more options and any player as target, by comparison with the BC minigame.
 
-  The defau!t message can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
+  The default message can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
 
 + **/randomize** (target) to put the specified player in random bondage, after having randomly changed underwear and clothes. 
 
   It is actually the combination of several commands: /restrain (see below), /naked, /underwear and /clothes (see [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)).
 
-  The defau!t message can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
+  The default message can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
 
 * **/restrain** (target) to put the specified player in random bondage without changing the clothes
 
-  The defau!t message can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
+  The default message can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
 
 * **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
 
@@ -78,7 +78,7 @@ This command allows to add locks on all lockable items for yourself or another p
 
 It will not change the lock on already locked items. It will not work on another player for lover locks if you are not lover or owner of the specified player. It will not work on another player for owner locks if you are not owner of the specified player.
 
-The defau!t message can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
+The default message can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
 
 The syntax is different according the used lock, as all concerned parameters (except the hint for locks with password) can be defined.
 
