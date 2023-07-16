@@ -51,12 +51,12 @@ It is also possible to only partially use this script:
 * **/moaner orgasm on** to start the orgasm moan (You will moan while cumming)
 * **/moaner orgasm off** to stop the orgasm moan
 
-* **/moaner spank on** to start the spank moan (You will moan while being spanked)
-* **/moaner spank off** to stop the spank moan
-
 * **/moaner talk on** to start the talk moan (If you're vibed, you will moan while speaking)
 * **/moaner talk off** to stop the talk moan 
 
 * **/moaner vibe on** to start the vibes moan (If your vibrator's setting changes, you will moan)
 * **/moaner vibe off** to stop the vibes moan
 
+Since version 1.8:
+* the Moaner reacts also to changes in vibe settings of other players in the same chat room, even if you are not vibed (the only condition is an arousal level different from zero)
+* the spanking feature (+ the commands /moaner spannk on and /moaner spank off) have been removed, because a directly accessible target tag is missing since BC R94
