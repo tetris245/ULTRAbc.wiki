@@ -45,6 +45,8 @@ Your choice is automatically saved locally.
 
 * **/autojoin** to enable/disable Auto-Join feature to enter a full room as soon as it is possible
 
+  When enabled, this feature is activated when you click on a chat room, even when the room is full.
+
 * **/exitmode** to toggle between fast exit and slow exit for the OUT button in the chat room
 
 * **/fullseed** to enable/disable full solution for intricate and high security locks
@@ -57,7 +59,17 @@ Your choice is automatically saved locally.
 
 * **/nowhisper** to toggle the no-whisper mode
 
-* **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room 
+* **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room and timer cell
+
+  When enabled, two buttons will be added:
+
+  - FREE corresponds to the /totalrelease command, but only for yourself
+
+  - OUT corresponds to the /quit command, but without a specific optional text
+
+  More info about the corresponding commands in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
+
+  The default message in chat rooms for the FREE button can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
 
 * **/welcome** to enable/disable the welcome message in the main hall
 
