@@ -73,7 +73,7 @@ Your choice is automatically saved locally.
 
   More info about the corresponding commands in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
 
-  The default message in chat rooms for the FREE button can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
+  The default message in chat rooms for the FREE button can be replaced by a custom message - see the /message command 
 
 * **/welcome** to enable/disable the welcome message in the main hall
 
