@@ -1,4 +1,6 @@
-## Help command
+## Help commands
+
+_IN NEXT VERSION * **/ubc** to display UBC version (+ more info if welcome message in main hall is enabled)_
 
 * **/uhelp** (category) to display the list of ULTRAbc commands. Available categories: bondage, character, chat, clothing, escape, features, fun, kd, misc, pleasure, talking, visual, zones. These categories correspond to the concerned pages of this wiki.
 
