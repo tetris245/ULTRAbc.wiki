@@ -63,6 +63,8 @@ Your choice is automatically saved locally.
 
 * **/nowhisper** to toggle the no-whisper mode
 
+* **/npcpunish** to enable/disable NPC punishments, no matter your game difficulty. 
+
 * **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room and timer cell
 
   When enabled, two buttons will be added:
