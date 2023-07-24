@@ -6,10 +6,6 @@
    
   The change is direct and automatic, even when a rule normally prevents it. It can happen you need to repeat the procedure during 7 days after relogging.
 
-* **/npcpunish** to enable/disable NPC punishments, no matter your game difficulty. 
-
-  Note that after login, the NPC punishments are automatically disabled in the first existing room you enter, and the QAM greeting message will confirm that. In case of doubt, use the command!
-
 * **/permission** (number) to change your item permission. The number must be between 0 and 5:
 
   - 0 Everyone, no exceptions - 1 Everyone, except blacklist - 2 Owner, Lover, whitelist & Dominants
