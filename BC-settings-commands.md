@@ -1,0 +1,73 @@
+Several commands allow to customize your using of ULTRAbc features. 
+
+Your choice is automatically saved locally. If you need to go back to default settings, use the /killpar command.
+
+## Killpar command
+
+* **/killpar** to kill all UBC/Moaner parameters saved locally. Use it only when some parameters don't seem to work.
+
+  A warning is included, you need to confirm with /killpar yes. After execution, use the appropriate commands to set the parameters you like.
+
+## Message command
+
+* **/message** (option) (message) to create a custom message for a specific command
+
+  The custom message will replace the default message.
+
+  You can go back to default message by using /message (option) ?
+
+  Available options for commands used
+
+  - on yourself: clothes, lock, naked, pet, randomize, restrain, totalrelease, underwear, unlock, untie
+
+  - on other players: tclothes, tlock, tnaked, tpet, trandomize, trestrain, ttotalrelease, tunderwear, tunlock, tuntie
+
+  When writing your message, don't forget that your name or nickname will be added before the message.
+
+  If it is a message corresponding to an action on other players, the target name or nickname will be added after the message.
+
+  Note: Your custom message for the totalrelease command on yourself will also be used when you click on the FREE button in a chat room.
+
+## Misc settings commands
+
+By default, all the corresponding features are disabled.
+
+* **/autojoin** to enable/disable Auto-Join feature to enter a full room as soon as it is possible
+
+  When enabled, this feature is activated when you click on a chat room, even when the room is full.
+
+* **/exitmode** to toggle between fast exit and slow exit for the OUT button in the chat room
+
+* **/fullseed** to enable/disable full solution for intricate and high security locks
+
+* **/magiccheat** to enable/disable a cheat mode in Magic School
+
+* **/nowhisper** to enable/disabled the no-whisper mode
+
+* **/npcpunish** to enable/disable NPC punishments, no matter your game difficulty
+
+* **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room and timer cell
+
+  When enabled, two buttons will be added:
+
+  - FREE corresponds to the /totalrelease command, but only for yourself
+
+  - OUT corresponds to the /quit command, but without a specific optional text
+
+  More info about the corresponding commands in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
+
+  The default message in chat rooms for the FREE button can be replaced by a custom message - see the /message command 
+
+* **/welcome** to enable/disable the welcome message in the main hall
+
+See also the /moaner command in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
+
+## Automatic features
+
+Several automatic features are provided by ULTRAbc:
+
+* **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall and Friendlist, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
+
+* **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
+
+* **Auto More Items Are Craftable** - Contrary to BC, you can also craft the items in ItemMisc. However, only a few extra items such as serving tray can be fully used. For locks and keys, you need to pretend you have a crafted version and rp! Also, don't forget that some items require the ULTRAbc unrestrict mode to be used.
