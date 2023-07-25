@@ -54,7 +54,7 @@ It is also possible to only partially use this script:
 * **/moaner talk on** to start the talk moan (If you're vibed, you will moan while speaking)
 * **/moaner talk off** to stop the talk moan 
 
-* **/moaner vibe on** to start the vibes moan (If your vibrator's setting changes, you will moan)
+* **/moaner vibe on** to start the vibes moan (If vibrator's setting in the chat room changes, you will moan)
 * **/moaner vibe off** to stop the vibes moan
 
 Since version 1.8:
