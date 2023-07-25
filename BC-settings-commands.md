@@ -42,7 +42,7 @@ By default, all the corresponding features are disabled.
 
 * **/magiccheat** to enable/disable a cheat mode in Magic School
 
-* **/nowhisper** to enable/disabled the no-whisper mode
+* **/nowhisper** to enable/disable the no-whisper mode
 
 * **/npcpunish** to enable/disable NPC punishments, no matter your game difficulty
 
