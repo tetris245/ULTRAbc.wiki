@@ -3,7 +3,7 @@
 _IN NEXT VERSION * **/ubc** to display UBC version (+ more info if welcome message in main hall is enabled - for more info, see the /welcome command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
 )_
 
-* **/uhelp** (category) to display the list of ULTRAbc commands. Available categories: bondage, character, chat, clothing, escape, features, fun, kd, misc, pleasure, talking, visual, zones. These categories correspond to the concerned pages of this wiki.
+* **/uhelp** (category) to display the list of ULTRAbc commands. Available categories: bondage, character, chat, clothing, escape, fun, kd, misc, pleasure, _(in next version: settings)_, talking, visual, zones. These categories correspond to the concerned pages of this wiki.
 
   Use **/uhelp new** to get info about changes in current ULTRAbc version.
 
