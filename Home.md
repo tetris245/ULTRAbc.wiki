@@ -38,13 +38,13 @@ This wiki will guide you in the exploration and using of these commands and feat
 
 * [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands) - info by using **/uhelp escape**
 
-* [BC features (automatic)](https://github.com/tetris245/ULTRAbc/wiki/BC-features-(automatic)) - info by using **/uhelp features**
-
 * [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands) - info by using **/uhelp fun**
 
 * [BC kd command](https://github.com/tetris245/ULTRAbc/wiki/BC-kd-command) - info by using **/uhelp kd**
 
 * [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands) - info by using **/uhelp misc**
+
+_IN NEXT VERSION: * [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands) - info by using **/uhelp settings**_
 
 * [BC talking commands](https://github.com/tetris245/ULTRAbc/wiki/BC-talking-commands) - info by using **/uhelp talking**
 
