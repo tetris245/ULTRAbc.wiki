@@ -15,6 +15,9 @@ Notes:
 * To display the standard BC commands and ULTRAbc commands in alphabetic order, use **/help**
 
   Commands from other add-ons (for example FBC - https://sidiousious.gitlab.io/bce/) can also be displayed in this list.
+
+_IN NEXT VERSION * **/ustatus** to display current status of UBC settings (Note: for the Moaner, you need to use /moaner status - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
+)_
  
 ## Log commands
 
