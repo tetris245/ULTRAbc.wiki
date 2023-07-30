@@ -44,7 +44,17 @@ _* **/plvibe** (crotch shield) (intensity) (orgasm mode) (shock level) to change
 
  _Available shock levels: 0 Low - 1 Medium - 2 High_ 
 
-_* **/sfchaste**  to change the settings of worn Futuristic Chastity Belt, even when you are bound_
+_* **/sfchaste**  (model) (front shield) (back shield) (tamper protection) (orgasm mode)to change the settings of worn Futuristic Chastity Belt, even when you are bound_
+
+ _Available models: 0 Prototype - 1 High-Security - 2 Training - 3 Neo_
+
+ _Available front shields: 0 Open - 1 Locked_
+
+ _Available back shields: 0 Open - 1 Locked_
+
+ _Available tamper protections: 0 Disabled - 1 Belt - 2 All items_
+                    
+ _Available orgasm modes: 0 Allow - 1 Punish_
 
 ## Moaner command
 
