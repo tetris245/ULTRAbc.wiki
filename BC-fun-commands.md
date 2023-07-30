@@ -20,6 +20,14 @@ Several commands are related to fun, pain and pleasure:
 
 * **/visible** to go back to visible state after using of an invisible command
 
+## Advanced commands
+
+_IN NEXT VERSION* **/hdvibe** to change the settings of worn Heavy Duty Belt, even when you are bound_
+
+_* **/plvibe** to change the settings of worn Sci-Fi Pleasure Panties, even when you are bound_
+
+_* **/sfchaste**  to change the settings of worn Futuristic Chastity Belt, even when you are bound_
+
 ## Moaner command
 
 The moaner command corresponds to a script written by Myrhanda and maintained by Kimei - see https://github.com/kimei-nishimura/moaner Thanks for the permission :) - This script applies moans in your chat when you're horny and stimulated. It also makes you moan when you're made to orgasm, whatever you want to be discreet or not. 
