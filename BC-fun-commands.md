@@ -22,7 +22,17 @@ Several commands are related to fun, pain and pleasure:
 
 ## Advanced commands
 
-_IN NEXT VERSION* **/hdvibe** to change the settings of worn Heavy Duty Belt, even when you are bound_
+_IN NEXT VERSION* **/hdvibe** (crotch shield) (back shield) (modules)(intensity) (orgasm mode) to change the settings of worn Heavy Duty Belt, even when you are bound_
+
+ _Available crotch shields: 0 Open - 1 Transparent - 2 Metal_
+   
+ _Available back shields: 0 Open - 1 Closed_
+    
+ _Available modules: 0 No module - 1 Cage/Spreader - 2 Brushes - 3 Both modules_
+ 
+ _Available intensities: 0 Off - 1 Low - 2 Medium - 3 High - 4 Maximum_
+ 
+ _Available orgasm modes: 0 Normal - 1 Edge - 2 Denial_
 
 _* **/plvibe** to change the settings of worn Sci-Fi Pleasure Panties, even when you are bound_
 
