@@ -26,7 +26,9 @@ The moaner command corresponds to a script written by Myrhanda and maintained by
 
 The Moaner can also produce its effects when the LSCG (https://github.com/littlesera/LSCG) Aphrodisiac Drinks and Injector are used.
 
-It is diabled by default. It will use a default moan profile if you don't select another profile. 
+_IN NEXT VERSION: The Moaner reaction when having an orgasm creates a pause in the effects of LSCG sedative and mind control drugs._
+
+The Moaner is diabled by default. It will use a default moan profile if you don't select another profile. 
 
 All your changes are automatically saved, so your settings will be used the next time you log in.
 
