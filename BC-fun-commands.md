@@ -34,7 +34,15 @@ _IN NEXT VERSION* **/hdvibe** (crotch shield) (back shield) (modules)(intensity)
  
  _Available orgasm modes: 0 Normal - 1 Edge - 2 Denial_
 
-_* **/plvibe** to change the settings of worn Sci-Fi Pleasure Panties, even when you are bound_
+_* **/plvibe** (crotch shield) (intensity) (orgasm mode) (shock level) to change the settings of worn Sci-Fi Pleasure Panties, even when you are bound_
+
+ _Available crotch shields: 0 No shield - 1 Front shield - 2 Back shiedd - 3 Both shields_
+
+ _Available intensities: 0 Off - 1 Low - 2 Medium - 3 High - 4 Maximum_
+
+ _Available orgasm modes: 0 Normal - 1 Edge - 2 Denial_
+
+ _Available shock levels: 0 Low - 1 Medium - 2 High_ 
 
 _* **/sfchaste**  to change the settings of worn Futuristic Chastity Belt, even when you are bound_
 
