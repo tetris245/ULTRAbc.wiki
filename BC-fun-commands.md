@@ -62,7 +62,7 @@ The moaner command corresponds to a script written by Myrhanda and maintained by
 
 The Moaner can also produce its effects when the LSCG (https://github.com/littlesera/LSCG) Aphrodisiac drug is used.
 
-_IN NEXT VERSION: The Moaner reaction when having an orgasm creates a pause in the effects of LSCG Sedative and Mind Control drugs._
+_IN NEXT VERSION: The Moaner reaction when having an orgasm pauses the effects of LSCG Sedative and Mind Control drugs._
 
 The Moaner is diabled by default. It will use a default moan profile if you don't select another profile. 
 
