@@ -22,7 +22,7 @@ Several commands are related to fun, pain and pleasure:
 
 ## Advanced commands
 
-**/hdvibe** (crotch shield) (back shield) (modules)(intensity) (orgasm mode) to change the settings of worn Heavy Duty Belt, even when you are bound
+* **/hdvibe** (crotch shield) (back shield) (modules)(intensity) (orgasm mode) to change the settings of worn Heavy Duty Belt, even when you are bound
 
   Available crotch shields: 0 Open - 1 Transparent - 2 Metal
    
@@ -34,7 +34,7 @@ Several commands are related to fun, pain and pleasure:
  
   Available orgasm modes: 0 Normal - 1 Edge - 2 Denial
 
-**/plvibe** (crotch shield) (intensity) (orgasm mode) (shock level) to change the settings of worn Sci-Fi Pleasure Panties, even when you are bound
+* **/plvibe** (crotch shield) (intensity) (orgasm mode) (shock level) to change the settings of worn Sci-Fi Pleasure Panties, even when you are bound
 
   Available crotch shields: 0 No shield - 1 Front shield - 2 Back shiedd - 3 Both shields
 
@@ -44,7 +44,7 @@ Several commands are related to fun, pain and pleasure:
 
   Available shock levels: 0 Low - 1 Medium - 2 High
 
-**/sfchaste**  (model) (front shield) (back shield) (tamper protection) (orgasm mode)to change the settings of worn Futuristic Chastity Belt, even when you are bound
+* **/sfchaste**  (model) (front shield) (back shield) (tamper protection) (orgasm mode)to change the settings of worn Futuristic Chastity Belt, even when you are bound
 
   Available models: 0 Prototype - 1 High-Security - 2 Training - 3 Neo
 
