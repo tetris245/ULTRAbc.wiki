@@ -1,7 +1,6 @@
 ## Help commands
 
-_IN NEXT VERSION * **/ubc** to display UBC version (+ more info if welcome message in main hall is enabled - see also the /welcome command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
-)_
+* **/ubc** to display UBC version (+ more info if welcome message in main hall is enabled - see also the /welcome command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
 
 * **/uhelp** (category) to display the list of ULTRAbc commands. Available categories: bondage, character, chat, clothing, escape, fun, kd, misc, pleasure, _(in next version: settings)_, talking, visual, zones. These categories correspond to the concerned pages of this wiki.
 
@@ -16,8 +15,8 @@ Notes:
 
   Commands from other add-ons (for example FBC - https://sidiousious.gitlab.io/bce/) can also be displayed in this list.
 
-_IN NEXT VERSION * **/ustatus** to display current status of UBC settings - see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands). (Note: for the Moaner, you need to use /moaner status - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
-)_
+* **/ustatus** to display current status of UBC settings - see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands). (Note: for the Moaner, you need to use /moaner status - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
+)
  
 ## Log commands
 
