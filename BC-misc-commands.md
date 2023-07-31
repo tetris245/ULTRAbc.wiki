@@ -6,14 +6,15 @@
 
   Use **/uhelp new** to get info about changes in current ULTRAbc version.
 
-Notes: 
-* Many commands require parameters. When used without any parameter, they will give you info about their using.
+  Notes: 
 
-  Special case: To know how to use the /kd command (access to Kinky Dungeon), you need to use **/uhelp kd**.
+  - Many commands require parameters. When used without any parameter, they will give you info about their using.
 
-* To display the standard BC commands and ULTRAbc commands in alphabetic order, use **/help**
+    Special case: To know how to use the /kd command (access to Kinky Dungeon), you need to use **/uhelp kd**.
 
-  Commands from other add-ons (for example FBC - https://sidiousious.gitlab.io/bce/) can also be displayed in this list.
+  - To display the standard BC commands and ULTRAbc commands in alphabetic order, use **/help**
+
+    Commands from other add-ons (for example FBC - https://sidiousious.gitlab.io/bce/) can also be displayed in this list.
 
 * **/ustatus** to display current status of UBC settings - see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands). (Note: for the Moaner, you need to use /moaner status - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
 )
