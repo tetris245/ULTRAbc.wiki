@@ -44,7 +44,7 @@ This wiki will guide you in the exploration and using of these commands and feat
 
 * [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands) - info by using **/uhelp misc**
 
-_IN NEXT VERSION: * [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands) - info by using **/uhelp settings**_
+* [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands) - info by using **/uhelp settings**
 
 * [BC talking commands](https://github.com/tetris245/ULTRAbc/wiki/BC-talking-commands) - info by using **/uhelp talking**
 
