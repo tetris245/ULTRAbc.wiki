@@ -22,39 +22,39 @@ Several commands are related to fun, pain and pleasure:
 
 ## Advanced commands
 
-_IN NEXT VERSION* **/hdvibe** (crotch shield) (back shield) (modules)(intensity) (orgasm mode) to change the settings of worn Heavy Duty Belt, even when you are bound_
+**/hdvibe** (crotch shield) (back shield) (modules)(intensity) (orgasm mode) to change the settings of worn Heavy Duty Belt, even when you are bound
 
- _Available crotch shields: 0 Open - 1 Transparent - 2 Metal_
+  Available crotch shields: 0 Open - 1 Transparent - 2 Metal
    
- _Available back shields: 0 Open - 1 Closed_
+  Available back shields: 0 Open - 1 Closed
     
- _Available modules: 0 No module - 1 Cage/Spreader - 2 Brushes - 3 Both modules_
+  Available modules: 0 No module - 1 Cage/Spreader - 2 Brushes - 3 Both modules
  
- _Available intensities: 0 Off - 1 Low - 2 Medium - 3 High - 4 Maximum_
+  Available intensities: 0 Off - 1 Low - 2 Medium - 3 High - 4 Maximum
  
- _Available orgasm modes: 0 Normal - 1 Edge - 2 Denial_
+  Available orgasm modes: 0 Normal - 1 Edge - 2 Denial
 
-_* **/plvibe** (crotch shield) (intensity) (orgasm mode) (shock level) to change the settings of worn Sci-Fi Pleasure Panties, even when you are bound_
+* **/plvibe** (crotch shield) (intensity) (orgasm mode) (shock level) to change the settings of worn Sci-Fi Pleasure Panties, even when you are bound
 
- _Available crotch shields: 0 No shield - 1 Front shield - 2 Back shiedd - 3 Both shields_
+  Available crotch shields: 0 No shield - 1 Front shield - 2 Back shiedd - 3 Both shields
 
- _Available intensities: 0 Off - 1 Low - 2 Medium - 3 High - 4 Maximum_
+  Available intensities: 0 Off - 1 Low - 2 Medium - 3 High - 4 Maximum
 
- _Available orgasm modes: 0 Normal - 1 Edge - 2 Denial_
+  Available orgasm modes: 0 Normal - 1 Edge - 2 Denial
 
- _Available shock levels: 0 Low - 1 Medium - 2 High_ 
+  Available shock levels: 0 Low - 1 Medium - 2 High
 
-_* **/sfchaste**  (model) (front shield) (back shield) (tamper protection) (orgasm mode)to change the settings of worn Futuristic Chastity Belt, even when you are bound_
+**/sfchaste**  (model) (front shield) (back shield) (tamper protection) (orgasm mode)to change the settings of worn Futuristic Chastity Belt, even when you are bound
 
- _Available models: 0 Prototype - 1 High-Security - 2 Training - 3 Neo_
+  Available models: 0 Prototype - 1 High-Security - 2 Training - 3 Neo
 
- _Available front shields: 0 Open - 1 Locked_
+  Available front shields: 0 Open - 1 Locked
 
- _Available back shields: 0 Open - 1 Locked_
+  Available back shields: 0 Open - 1 Locked
 
- _Available tamper protections: 0 Disabled - 1 Belt - 2 All items_
+  Available tamper protections: 0 Disabled - 1 Belt - 2 All items
                     
- _Available orgasm modes: 0 Allow - 1 Punish_
+  Available orgasm modes: 0 Allow - 1 Punish
 
 ## Moaner command
 
@@ -62,7 +62,7 @@ The moaner command corresponds to a script written by Myrhanda and maintained by
 
 The Moaner can also produce its effects when the LSCG (https://github.com/littlesera/LSCG) Aphrodisiac drug is used.
 
-_IN NEXT VERSION: The Moaner reaction when having an orgasm pauses the effects of LSCG Sedative and Mind Control drugs._
+Its reaction when having an orgasm pauses the effects of LSCG Sedative and Mind Control drugs.
 
 The Moaner is diabled by default. It will use a default moan profile if you don't select another profile. 
 
@@ -96,5 +96,5 @@ It is also possible to only partially use this script:
 * **/moaner vibe off** to stop the vibes moan
 
 Notes:
-* the Moaner reacts also to changes in vibe settings of other players in the same chat room, even if you are not vibed (the only condition is an arousal level different from zero - _higher or equal to 10 IN NEXT VERSION_)
+* the Moaner reacts also to changes in vibe settings of other players in the same chat room, even if you are not vibed (the only condition is an arousal level higher or equal to 10)
 * the spanking feature (+ the commands /moaner spank on and /moaner spank off) have been removed since version 1.8, because a directly accessible target tag is missing since BC R94
