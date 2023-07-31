@@ -34,7 +34,7 @@ Several commands are related to fun, pain and pleasure:
  
   Available orgasm modes: 0 Normal - 1 Edge - 2 Denial
 
-* **/plvibe** (crotch shield) (intensity) (orgasm mode) (shock level) to change the settings of worn Sci-Fi Pleasure Panties, even when you are bound
+**/plvibe** (crotch shield) (intensity) (orgasm mode) (shock level) to change the settings of worn Sci-Fi Pleasure Panties, even when you are bound
 
   Available crotch shields: 0 No shield - 1 Front shield - 2 Back shiedd - 3 Both shields
 
