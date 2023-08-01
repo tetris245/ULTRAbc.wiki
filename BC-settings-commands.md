@@ -60,7 +60,7 @@ By default, all the corresponding features are disabled.
 
 * **/welcome** to enable/disable the welcome message in the main hall
 
-See also the /moaner command in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
+For the Moaner settings, see the /moaner command in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
 
 ## Automatic features
 
