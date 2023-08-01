@@ -6,7 +6,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
 * **/killpar** to kill all UBC/Moaner parameters saved locally. Use it only when some parameters don't seem to work.
 
-  A warning is included, you need to confirm with /killpar yes. After execution, use the appropriate commands to set the parameters you like.
+  A warning is included, you need to confirm with /killpar yes. After execution, make a full relog, then use the appropriate commands to set the parameters you like.
 
 ## Message command
 
