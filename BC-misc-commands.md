@@ -5,7 +5,7 @@
  More info is displayed if welcome message in main hall is enabled - see the /welcome command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
 
 * **/uhelp** (category) to display the list of ULTRAbc commands. 
-
+  
   Available categories: bondage, character, chat, clothing, escape, fun, kd, misc, pleasure, settings), talking, visual, zones. 
   These categories correspond to the concerned pages of this wiki.
 
