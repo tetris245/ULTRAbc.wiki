@@ -107,7 +107,7 @@ _* **/moaner talk** to toggle moans when talking if vibed_
 
 _* **/moaner tickle** to toggle moans when you are tickled_
 
-_* **/moaner vibe** to toggle moans when your vibes settings change (also when fingered, fisted, masturbated) or when your ears are caressed, kissed, licked, nibbled)_
+_* **/moaner vibe** to toggle moans when your vibes settings change (also when fingered, fisted, masturbated, or when your ears are caressed, kissed, licked, nibbled)_
 
 _* **/moaner xvibe** to toggle moans when vibes settings of other players change (the only condition is an arousal level higher or equal to 10)_
 
