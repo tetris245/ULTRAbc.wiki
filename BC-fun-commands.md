@@ -82,7 +82,9 @@ This command generally requires one or two parameters:
 * **/moaner verbose on** to make the script verbose
 * **/moaner verbose off** to make the script not verbose 
 
-When verbose is off, /moaner status will not show the statust and the other /moaner commands will be executed without displaying a message.
+_IN NEXT VERSION: * **/moaner verbose** to toggle the verbose mode_
+
+When verbose is disabled, /moaner status will not show the statust and the other /moaner commands will be executed without displaying a message.
 
 It is also possible to only partially use this script:
 
