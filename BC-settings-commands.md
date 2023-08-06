@@ -40,7 +40,7 @@ By default, all the corresponding features are disabled.
 
 * **/fullseed** to enable/disable full solution for intricate and high security locks
 
-* **/magiccheat** to enable/disable a cheat mode in Magic School
+* **/magiccheat** to enable/disable cheat mode in _IN NEXT VERSION: Bondage Brawl and_ Magic School
 
 * **/nowhisper** to enable/disable the no-whisper mode
 
