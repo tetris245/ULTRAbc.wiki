@@ -101,7 +101,7 @@ _IN NEXT VERSION: these commands are replaced by toggles, new options are added,
 
 _* **/moaner orgasm** to toggle moans when you cum_
 
-_* **/moaner spank** to toggle moans when you are spanked (also when bited, kicked, pinched, shocked, slapped)_
+_* **/moaner spank** to toggle moans when you are spanked (also when bited, kicked, pinched, shocked, slapped) - in case of actions triggering a shock, it concerns only actions to punish orgasm, standup or struggle
 
 _* **/moaner talk** to toggle moans when talking if vibed_
 
