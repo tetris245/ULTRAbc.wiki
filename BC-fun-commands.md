@@ -6,6 +6,8 @@ Several commands are related to fun, pain and pleasure:
 
 _IN NEXT VERSION* **/antidote** to neutralize effects of LSCG drugs (it will also remove the latex respirator if you wear it on your mouth)_
 
+_* **/autoboop** to neutralize effects of LSCG hypnosis_
+
 * **/cum** to have directly an orgasm, even if you are in edge or deny mode.
 
 * **/invisible1** to become completely invisible (anal hook needs to be allowed, otherwise it wil not work).
