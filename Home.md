@@ -26,7 +26,8 @@ Note: Be sure to interact with the target before using the command. It can be a 
 
 ## Wiki and uhelp command
 
-This wiki will guide you in the exploration and using of these commands and features. It is structured in the same way as the uhelp command.
+This wiki will guide you in the exploration and using of these commands and features. It is structured in the same way as the uhelp command. 
+The automatic features are mentioned in the settings page.
 
 * [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands) - info by using **/uhelp bondage**
 
