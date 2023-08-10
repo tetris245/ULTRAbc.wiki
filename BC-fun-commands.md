@@ -4,7 +4,7 @@ Several commands are related to fun, pain and pleasure:
 
 **Note: The invisible/visible commands work only if you allow Scripts in BC settings**
 
-_IN NEXT VERSION* **/antidote** to neutralize effects of LSCG drugs (it will also remove the latex respirator if you wear it on your mouth)_
+* **/antidote** to neutralize effects of LSCG drugs (it will also remove the latex respirator if you wear it on your mouth)
 
 * **/cum** to have directly an orgasm, even if you are in edge or deny mode.
 
@@ -81,38 +81,24 @@ This command generally requires one or two parameters:
 * **/moaner profile** to display the profiles help
 * **/moaner profile** (profilename) to select a moaning profile (7 profiles are available: default, dog, fox, mouse, neko, pig, wildfox)
 
-* **/moaner verbose on** to make the script verbose
-* **/moaner verbose off** to make the script not verbose 
-
-_IN NEXT VERSION: * **/moaner verbose** to toggle the verbose mode_
+* **/moaner verbose** to toggle the verbose mode
 
 When verbose is disabled, /moaner status will not show the statust and the other /moaner commands will be executed without displaying a message.
 
 It is also possible to only partially use this script:
 
-* **/moaner orgasm on** to start the orgasm moan (You will moan while cumming)
-* **/moaner orgasm off** to stop the orgasm moan
+* **/moaner orgasm** to toggle moans when you cum
 
-* **/moaner talk on** to start the talk moan (If you're vibed, you will moan while speaking)
-* **/moaner talk off** to stop the talk moan 
+* **/moaner spank** to toggle moans when you are spanked (also when bited, kicked, pinched, shocked, slapped) - in case of actions triggering a shock, it concerns only actions to punish orgasm, standup or struggle
 
-* **/moaner vibe on** to start the vibes moan (If vibrator's setting in the chat room changes, you will moan)
-* **/moaner vibe off** to stop the vibes moan
+* **/moaner talk** to toggle moans when talking if vibed
 
-_IN NEXT VERSION: these commands are replaced by toggles, new options are added, and similar activities or actions are supported:_
+* **/moaner tickle** to toggle moans when you are tickled
 
-_* **/moaner orgasm** to toggle moans when you cum_
+* **/moaner vibe** to toggle moans when your vibes settings change (also when fingered, fisted, masturbated, or when your ears are caressed, kissed, licked, nibbled)
 
-_* **/moaner spank** to toggle moans when you are spanked (also when bited, kicked, pinched, shocked, slapped) - in case of actions triggering a shock, it concerns only actions to punish orgasm, standup or struggle_
+* **/moaner xvibe** to toggle moans when vibes settings of other players change (the only condition is an arousal level higher or equal to 10)
 
-_* **/moaner talk** to toggle moans when talking if vibed_
+If you disable the vibe feature, it will also disable the xvibe feature.
 
-_* **/moaner tickle** to toggle moans when you are tickled_
-
-_* **/moaner vibe** to toggle moans when your vibes settings change (also when fingered, fisted, masturbated, or when your ears are caressed, kissed, licked, nibbled)_
-
-_* **/moaner xvibe** to toggle moans when vibes settings of other players change (the only condition is an arousal level higher or equal to 10)_
-
-_If you disable the vibe feature, it will also disable the xvibe feature._
-
-_If you enable the xvibe feature, it will also enable the vibe feature._
+If you enable the xvibe feature, it will also enable the vibe feature.
