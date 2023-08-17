@@ -81,10 +81,6 @@ This command generally requires one or two parameters:
 * **/moaner profile** to display the profiles help
 * **/moaner profile** (profilename) to select a moaning profile (7 profiles are available: default, dog, fox, mouse, neko, pig, wildfox)
 
-* **/moaner verbose** to toggle the verbose mode
-
-When verbose is disabled, /moaner status will not show the statust and the other /moaner commands will be executed without displaying a message.
-
 It is also possible to only partially use this script:
 
 * **/moaner orgasm** to toggle moans when you cum
