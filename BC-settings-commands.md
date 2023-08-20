@@ -66,6 +66,8 @@ For the Moaner settings, see the /moaner command in [BC fun commands](https://gi
 
 Several automatic features are provided by ULTRAbc:
 
+* **Auto Alternative Support for OOC Mode** by allowing to use a comma to start a message. The comma is converted into a bracket and another bracket is added at the end of your message.
+
 * **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall and Friendlist, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
 
 * **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
