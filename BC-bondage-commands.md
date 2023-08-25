@@ -24,6 +24,10 @@ Several commands are related to bondage:
 
   Note: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
 
+_IN NEXT VERSION: * **/spin** (target) to allow access to target's wheel of fortune, even when not displayed_
+  
+  _If the target does not have a wheel of fortune, a message will inform you._
+
 You can also use
 - the several options of the /outfit command, which always include the restraints - see [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)
 - the extra buttons in wardrobe and the /lock command (see below)
