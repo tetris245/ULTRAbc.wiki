@@ -40,6 +40,8 @@ By default, all the corresponding features are disabled.
 
 * **/fullseed** to enable/disable full solution for intricate and high security locks
 
+_IN NEXT VERSION * **/highfame to enable/disable the high fame (200) mode in Bondage Club Card Game_
+
 * **/magiccheat** to enable/disable cheat mode in Bondage Brawl and Magic School
 
 * **/nowhisper** to enable/disable the no-whisper mode
