@@ -1,5 +1,7 @@
 ## Help commands
 
+IN NEXT VERSION: * **/bcrstatus** to display current status of BC Responsive settings (if you use this add-on - see https://github.com/dDeepLb/BC-Responsive/)
+
 * **/ubc** to display UBC version 
 
  More info is displayed if welcome message in main hall is enabled - see the /welcome command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
