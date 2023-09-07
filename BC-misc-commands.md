@@ -1,6 +1,6 @@
 ## Help commands
 
-IN NEXT VERSION: * **/bcrstatus** to display current status of BC Responsive settings (if you use this add-on - see https://github.com/dDeepLb/BC-Responsive/)
+_IN NEXT VERSION: * **/bcrstatus** to display current status of BC Responsive settings (if you use this add-on - see https://github.com/dDeepLb/BC-Responsive/)_
 
 * **/ubc** to display UBC version 
 
