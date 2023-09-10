@@ -62,4 +62,4 @@ To quit the unrestrict mode, you need to make a page refresh or a complete log o
 
   Besides the /unrestrict soft effects, it allows to be domme and submissive at the same time, so you can act like an unbound person while being bound, and there are so many possibilities: change the item settings, bind other players, remove your bindings, etc...
 
-  _IN NEXT VERSION: The unrestrict total command will also neutralize sleepy and control effects of LSCG (https://github.com/littlesera/LSCG) features by modifying settings_
+  _IN NEXT VERSION: The unrestrict total command will also neutralize effects of LSCG (https://github.com/littlesera/LSCG) features LSCG features while keeping level bars and emoticon_
