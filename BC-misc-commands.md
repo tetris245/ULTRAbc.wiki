@@ -1,6 +1,8 @@
 ## Help commands
 
-_IN NEXT VERSION: * **/bcrstatus** to display current status of BC Responsive settings (if you use this add-on - see https://github.com/dDeepLb/BC-Responsive/)_
+_IN NEXT VERSION: * **/bcrstatus** to display current status of main BC Responsive settings (if you use this add-on - see https://github.com/dDeepLb/BC-Responsive/)_
+
+_IN NEXT VERSION: * **/bctstatus** to display current status of main BCTweaks settings (if you use this add-on - see https://github.com/agicitag/BCTweaks)_
 
 * **/ubc** to display UBC version 
 
