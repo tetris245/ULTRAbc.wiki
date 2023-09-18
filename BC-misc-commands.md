@@ -1,10 +1,10 @@
 ## Help commands
 
-_IN NEXT VERSION: * **/bcrastatus** to display current status of main BCAR settings (if you use this add-on - see https://github.com/DrBranestawm/BCAR)_
+* **/bcrastatus** to display current status of main BCAR settings (if you use this add-on - see https://github.com/DrBranestawm/BCAR)
 
-_IN NEXT VERSION: * **/bcrstatus** to display current status of main BC Responsive settings (if you use this add-on - see https://github.com/dDeepLb/BC-Responsive)_
+* **/bcrstatus** to display current status of main BC Responsive settings (if you use this add-on - see https://github.com/dDeepLb/BC-Responsive)
 
-_IN NEXT VERSION: * **/bctstatus** to display current status of main BCTweaks settings (if you use this add-on - see https://github.com/agicitag/BCTweaks)_
+* **/bctstatus** to display current status of main BCTweaks settings (if you use this add-on - see https://github.com/agicitag/BCTweaks)
 
 * **/ubc** to display UBC version 
 
@@ -66,4 +66,4 @@ To quit the unrestrict mode, you need to make a page refresh or a complete log o
 
   Besides the /unrestrict soft effects, it allows to be domme and submissive at the same time, so you can act like an unbound person while being bound, and there are so many possibilities: change the item settings, bind other players, remove your bindings, etc...
 
-  _IN NEXT VERSION: The unrestrict total command will also neutralize effects of several LSCG (https://github.com/littlesera/LSCG) features._
+  The unrestrict total command also neutralizes effects of several LSCG (https://github.com/littlesera/LSCG) features.
