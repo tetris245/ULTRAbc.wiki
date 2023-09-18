@@ -26,7 +26,7 @@ Several commands are related to bondage:
 
 * **/spin** (target) to allow access to target's wheel of fortune, even when not displayed
   
-  _If the target does not have a wheel of fortune, a message will inform you.
+  If the target does not have a wheel of fortune, a message will inform you.
 
 You can also use
 - the several options of the /outfit command, which always include the restraints - see [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)
