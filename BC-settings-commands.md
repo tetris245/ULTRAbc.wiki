@@ -36,11 +36,19 @@ By default, all the corresponding features are disabled.
 
   When enabled, this feature is activated when you click on a chat room, even when the room is full.
 
+_IN NEXT VERSION: * **/cardesk** (desk) to set a specific desk as default desk for the Bondage Club Card Game_
+
+_Available desks: 1 ABDL - 2 Asylum - 3 College - 4 Dominant - 5 Liability - 6 Maid - 7 Porn_
+
+_Back to original default with value 0_
+
+_* **/cardfame** (fame) to set the fame level (between 200 and 1000) for the high fame mode of the Club Card Game_
+
 * **/exitmode** to toggle between fast exit and slow exit for the OUT button in the chat room
 
 * **/fullseed** to enable/disable full solution for intricate and high security locks
 
-* **/highfame** to enable/disable the high fame (200) mode in Bondage Club Card Game
+* **/highfame** to enable/disable the high fame mode in Bondage Club Card Game
 
 * **/magiccheat** to enable/disable cheat mode in Bondage Brawl and Magic School
 
