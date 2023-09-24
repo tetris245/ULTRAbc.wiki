@@ -42,7 +42,7 @@ _Available desks: 1 ABDL - 2 Asylum - 3 College - 4 Dominant - 5 Liability - 6 M
 
 _Back to original default with value 0_
 
-_* **/cardfame** (fame) to set the fame level (between 200 and 1000) for the high fame mode of the Club Card Game_
+_* **/cardfame** (fame) to set the fame level (between 200 and 1000) for the high fame mode of the Bondage Club Card Game_
 
 * **/exitmode** to toggle between fast exit and slow exit for the OUT button in the chat room
 
