@@ -27,7 +27,7 @@
 
     Commands from other add-ons (for example FBC - https://sidiousious.gitlab.io/bce/) can also be displayed in this list.
 
-* **/ustatus** to display current status of UBC settings - see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands). 
+* **/ustatus** to display current status of main UBC settings - see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands). 
 
   Note: for the status of Moaner settings, you need to use /moaner status - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
 
