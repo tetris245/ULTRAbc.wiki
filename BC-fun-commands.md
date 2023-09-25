@@ -4,8 +4,6 @@ Several commands are related to fun, pain and pleasure:
 
 **Note: The invisible/visible commands work only if you allow Scripts in BC settings**
 
-* **/antidote** to neutralize effects of LSCG drugs (it will also remove the latex respirator if you wear it on your mouth)
-
 * **/cum** to have directly an orgasm, even if you are in edge or deny mode.
 
 * **/invisible1** to become completely invisible (anal hook needs to be allowed, otherwise it wil not work).
@@ -63,8 +61,6 @@ Several commands are related to fun, pain and pleasure:
 The moaner command corresponds to a script written by Myrhanda and maintained by Kimei - see https://github.com/kimei-nishimura/moaner Thanks for the permission :) - This script applies moans in your chat when you're horny and stimulated. It also makes you moan when you're made to orgasm, whatever you want to be discreet or not. 
 
 The Moaner can also produce its effects when the LSCG (https://github.com/littlesera/LSCG) Aphrodisiac drug is used.
-
-Its reaction when having an orgasm pauses the effects of LSCG Sedative and Mind Control drugs.
 
 The Moaner is diabled by default. It will use a default moan profile if you don't select another profile. 
 
