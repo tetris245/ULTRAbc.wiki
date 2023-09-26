@@ -38,9 +38,9 @@ By default, all the corresponding features are disabled.
 
 _IN NEXT VERSION: * **/carddesk** (desk) to set a specific desk as default desk for the Bondage Club Card Game_
 
-_Available desks: 1 ABDL - 2 Asylum - 3 College - 4 Dominant - 5 Liability - 6 Maid - 7 Porn_
+_Available desks: 1 ABDL - 2 Asylum - 3 College - 4 Dominant - 5 Liability - 6 Maid - 7 Porn - 8 Extra_
 
-_Back to original default with value 0_
+_Back to original default with value 0. Desk 8 includes all extra cards._
 
 _* **/cardfame** (fame) to set the fame level (between 200 and 600) for the high fame mode of the Bondage Club Card Game_
 
