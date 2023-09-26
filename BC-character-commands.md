@@ -13,7 +13,13 @@
 
 ## Inventory commands
 
-Two commands are related to your inventory:
+Several commands are related to your inventory:
+
+_IN NEXT VERSION: * **/cardextra** to get all extra cards in the Bondage Club Card Game_
+
+_* **/cardnoextra** to remove all extra cards in the Bondage Club Card Game_
+
+  _A warning is included, you need to confirm with /cardnoextra yes_
 
 * **/giveeverything** to get all clothes and items, including those you can normally have only after a specific action in the game, or that are hidden
 
