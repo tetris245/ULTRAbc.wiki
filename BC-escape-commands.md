@@ -2,9 +2,9 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 ## Limited help 
 
-* **/boost** to boost your escape and bondage skills during one hour
+* **/boost** to boost all your skills during one hour
 
-  The effect is similar to the maid quarters drink and can be checked in your profile.
+  The effect is similar to some maid quarters items and can be checked in your profile.
 
 * **/quit** (action) to leave a chat room, even if the room is locked or your bondage prevents this action. Action is optional, you can add text corresponding to personal action(s).
 
