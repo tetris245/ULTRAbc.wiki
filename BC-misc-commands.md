@@ -1,18 +1,12 @@
 ## Help commands
 
-* **/bcrastatus** to display current status of main BCAR settings (if you use this add-on - see https://github.com/DrBranestawm/BCAR)
-
-* **/bcrstatus** to display current status of main BC Responsive settings (if you use this add-on - see https://github.com/dDeepLb/BC-Responsive)
-
-* **/bctstatus** to display current status of main BCTweaks settings (if you use this add-on - see https://github.com/agicitag/BCTweaks)
-
 * **/ubc** to display UBC version 
 
  More info is displayed if welcome message in main hall is enabled - see the /welcome command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
 
 * **/uhelp** (category) to display the list of ULTRAbc commands. 
   
-  Available categories: bondage, character, chat, clothing, escape, fun, kd, misc, pleasure, settings), talking, visual, zones. 
+  Available categories: bondage, character, chat, clothing, escape, (_IN NEXT VERSION: extra_), fun, kd, misc, pleasure, settings), talking, visual, zones. 
   These categories correspond to the concerned pages of this wiki.
 
   Use **/uhelp new** to get info about changes in current ULTRAbc version.
