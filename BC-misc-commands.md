@@ -66,3 +66,4 @@ To quit the unrestrict mode, you need to make a page refresh or a complete log o
 
   Besides the /unrestrict soft effects, it allows to be domme and submissive at the same time, so you can act like an unbound person while being bound, and there are so many possibilities: change the item settings, bind other players, remove your bindings, etc...
 
+  Note: this command can trigger a BCX warning. Just ignore it (close the breaking message) and enjoy your goddess powers!
