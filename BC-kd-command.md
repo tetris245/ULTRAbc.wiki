@@ -6,7 +6,7 @@ This command will launch the Kinky Dungeon game from a chat room. You need to us
 
   * **/kd devious** to toggle the Devious Challenge
 
-2 - Use **/kd** without any option to launch the game without cheat
+2 - Use **/kd** TWICE without any option to launch the game without cheat
 
 3 - After launching of the game, you can click on the Exit button to go back to the chatroom and use a command with cheat:
 
