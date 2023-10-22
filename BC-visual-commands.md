@@ -13,11 +13,17 @@ Several commands are related to animations in the game or game background:
 
   It is recommended to enable BCX before loging and using the /bg1 command. By doing that, you will always have the maximum of non-platform backgrounds. 
 
-* **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 86 _(IN NEXT VERSION: 98)_.
+* **/bg2** (number) to use Bondage Brawl backgrounds as standard backgrounds. Number must be between 1 and 98.
 
-  Use /bg2 to get the list of these backgrounds._
+  Use /bg2 to get the list of these backgrounds.
 
   You need to be administrator of the chat room to use this command.
+
+_IN NEXT VERSION: * **/bg3** (number) to use Bondage College backgrounds as custom backgrounds. Number must be between 1 and 32._
+
+  _Use /bg3 to get the list of these backgrounds._
+
+  _You need to be administrator of the chat room to use this command._
 
 * **/blur** (blurlevel) to force a specific blur level, without need to be blindfolded
 
