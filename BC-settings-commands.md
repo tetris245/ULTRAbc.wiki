@@ -16,6 +16,8 @@ Your choice is automatically saved locally. If you need to go back to default se
 
   You can go back to default message by using /message (option) ?
 
+  _IN NEXT VERSION: You can select a silent mode (no message) by using /message (option) !_
+
   Available options for commands used
 
   - on yourself: clothes, lock, naked, pet, randomize, restrain, totalrelease, underwear, unlock, untie
