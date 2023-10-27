@@ -8,7 +8,7 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
 * **/college** to enter college
 
-* **/game** (minigamehere) to launch a minigame 
+* **/game** (minigame) to launch a minigame 
 
   Available minigames: carrot, cleaning, dojo, drinks, hurdle, kidnap, movie1, movie2, puppy, rhythm, training, whippony.
 
@@ -23,6 +23,12 @@ Several commands allow to access specific BC zones while bypassing day/status co
    Important: if you explore a specific level and want to try another level, first logout/login before using /ggts command again.
 
 * **/keydeposit** (hours) to keep your keys safe in the vault. More than 7 days (168 hours) is possible.
+
+_IN NEXT VERSION * **/mission** (mission) to go to infiltration room and force a specific mission_
+
+  _Available missions: burglar, kidnap, rescue, retrieve, sabotage._
+
+  _Full random mission with random._
 
 * **/prison** (minutes) to stay in Pandora prison for a specified time. More than 60 minutes is possible.
 
