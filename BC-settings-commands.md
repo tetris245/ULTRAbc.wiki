@@ -55,6 +55,7 @@ By default, all the corresponding features are disabled.
 _IN NEXT VERSION * **/hotkeys** to enable/disable hotkeys on numeric pad_
 
   _- Numpad Divide (/) = fast leave - corresponds to the /quit command, but without a specific optional text_
+
   _- Numpad Multiply (*) = total release (generally you need to use it twice) - corresponds to the /totalrelease command, but only for yourself_
 
    _More info about the corresponding commands in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands)._
