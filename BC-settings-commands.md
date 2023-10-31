@@ -10,7 +10,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
 ## Message command
 
-* **/message** (option) (message) to create a custom message for a specific command
+* **/message** (option) (message) to create a custom message or select silent mode for a specific command 
 
   The custom message will replace the default message.
 
@@ -54,13 +54,13 @@ By default, all the corresponding features are disabled.
 
 * **/highfame** to enable/disable the high fame mode in Bondage Club Card Game
 
-_IN NEXT VERSION * **/hotkeys** to enable/disable hotkeys on numeric pad_
+* **/hotkeys** to enable/disable hotkeys on numeric pad
 
-  _- Numpad Divide (/) = fast leave - corresponds to the /quit command, but without a specific optional text_
+  - Numpad Divide (/) = fast leave - corresponds to the /quit command, but without a specific optional text
 
-  _- Numpad Multiply (*) = total release (generally you need to use it twice) - corresponds to the /totalrelease command, but only for yourself_
+  - Numpad Multiply (*) = total release (generally you need to use it twice) - corresponds to the /totalrelease command, but only for yourself
 
-   _More info about the corresponding commands in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands)._
+   More info about the corresponding commands in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
 
 * **/magiccheat** to enable/disable cheat mode in Bondage Brawl and Magic School
 
