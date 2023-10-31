@@ -14,10 +14,6 @@ Your choice is automatically saved locally. If you need to go back to default se
 
   The custom message will replace the default message.
 
-  You can go back to default message by using /message (option) ?
-
-  You can select a silent mode (no message) by using /message (option) !
-
   Available options for commands used
 
   - on yourself: clothes, lock, naked, pet, randomize, restrain, totalrelease, underwear, unlock, untie
@@ -29,6 +25,12 @@ Your choice is automatically saved locally. If you need to go back to default se
   If it is a message corresponding to an action on other players, the target name or nickname will be added after the message.
 
   Note: Your custom message for the totalrelease command on yourself will also be used when you click on the FREE button in a chat room.
+
+  Special using:
+
+  - Use ? as message to go back to default message
+
+  - Use ! as message to select silent mode (no message) 
 
 ## Misc settings commands
 
