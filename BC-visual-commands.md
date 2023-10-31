@@ -19,11 +19,11 @@ Several commands are related to animations in the game or game background:
 
   You need to be administrator of the chat room to use this command.
 
-_IN NEXT VERSION: * **/bg3** (number) to use Bondage College backgrounds as custom backgrounds. Number must be between 1 and 32._
+* **/bg3** (number) to use Bondage College backgrounds as custom backgrounds. Number must be between 1 and 32.
 
-  _Use /bg3 to get the list of these backgrounds._
+  Use /bg3 to get the list of these backgrounds.
 
-  _You need to be administrator of the chat room to use this command._
+  You need to be administrator of the chat room to use this command.
 
 * **/blur** (blurlevel) to force a specific blur level, without need to be blindfolded
 
