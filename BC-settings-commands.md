@@ -16,7 +16,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
   You can go back to default message by using /message (option) ?
 
-  _IN NEXT VERSION: You can select a silent mode (no message) by using /message (option) !_
+  You can select a silent mode (no message) by using /message (option) !
 
   Available options for commands used
 
@@ -76,7 +76,7 @@ _IN NEXT VERSION * **/hotkeys** to enable/disable hotkeys on numeric pad_
 
   More info about the corresponding commands in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
 
-  The default message in chat rooms for the FREE button can be replaced by a custom message _(IN NEXT VERSION or an absence of message) _- see the /message command 
+  The default message in chat rooms for the FREE button can be replaced by a custom message or an absence of message) - see the /message command 
 
 * **/welcome** to enable/disable the welcome message in the main hall
 
