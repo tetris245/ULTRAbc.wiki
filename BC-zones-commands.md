@@ -24,11 +24,11 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
 * **/keydeposit** (hours) to keep your keys safe in the vault. More than 7 days (168 hours) is possible.
 
-_IN NEXT VERSION * **/mission** (mission) to go to infiltration room and force a specific mission_
+* **/mission** (mission) to go to infiltration room and force a specific mission
 
-  _Available missions: burglar, kidnap, rescue, retrieve, sabotage._
+  Available missions: burglar, kidnap, rescue, retrieve, sabotage.
 
-  _Full random mission with random._
+  Full random mission with random.
 
 * **/prison** (minutes) to stay in Pandora prison for a specified time. More than 60 minutes is possible.
 
