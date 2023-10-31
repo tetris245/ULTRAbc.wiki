@@ -59,7 +59,7 @@ You can also use
 Notes:  
 
 - If you don't have direct access to the wardrobe, use the /wrobe (target) command. See [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)
-- BCX and FBC options inside the wardrobe are without any effect on QAM export/import.
+- BCX and FBC options inside the wardrobe are without any effect on ULTRAbc export/import.
 - ULTRAbc export/import does not handle the keys, you can use the /lock command (see below)
 - If the outfit code begins with JTVC, it's only for ULTRAbc and BCG. When it begins with Nobw, it's only for BCX, FBC, LSCG and MBS.
 
