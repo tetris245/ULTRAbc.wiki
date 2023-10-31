@@ -68,7 +68,7 @@ By default, all the corresponding features are disabled.
 
 * **/npcpunish** to enable/disable NPC punishments, no matter your game difficulty
 
-* **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room and timer cell _(IN  NEXT VERSION: also in Pandora prison and photographic room)_
+* **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room, Pandora prison, photographic room and timer cell
 
   When enabled, two buttons will be added:
 
