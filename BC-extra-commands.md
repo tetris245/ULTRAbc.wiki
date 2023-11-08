@@ -14,6 +14,6 @@ _- bcar for BCAR (https://github.com/DrBranestawm/BCAR)_
 
 _- bcr for BC Responsive (https://github.com/dDeepLb/BC-Responsive)_
 
-_- bct for BCTweaks (https://github.com/agicitag/BCTweaks)_
+_- bctw for BCTweaks (https://github.com/agicitag/BCTweaks)_
 
 _- ebch for EBCH (https://gitlab.com/e2466/ebch)_
