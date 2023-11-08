@@ -17,3 +17,5 @@ _- bcr for BC Responsive (https://github.com/dDeepLb/BC-Responsive)_
 _- bctw for BCTweaks (https://github.com/agicitag/BCTweaks)_
 
 _- ebch for EBCH (https://gitlab.com/e2466/ebch)_
+
+_- mbs for MBS (https://github.com/bananarama92/MBS)_
