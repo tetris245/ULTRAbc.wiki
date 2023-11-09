@@ -40,6 +40,8 @@ Several commands give a limited or extended help when you are helpless in the Bo
   - futuristic crate
   - wooden rack
 
+_IN NEXT VERSION: * **/timeleft** (target) to reveal remaining time on current timer locks for specified target_
+
 * **/totalrelease** (target) to remove all bindings, collar, harness, chastity, toys on a specified player.
 
   This command can't remove items protected by Lover or Owner locks, except if you use it on yourself or are the lover/owner.  Similar restrictions exist for the Best Friend and Family locks.
