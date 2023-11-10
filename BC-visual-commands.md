@@ -13,7 +13,7 @@ Several commands are related to animations in the game or game background:
 
   It is recommended to enable BCX before loging and using the /bg1 command. By doing that, you will always have the maximum of non-platform backgrounds. 
 
-* **/bg2** (number) to use Bondage Brawl backgrounds as standard backgrounds. Number must be between 1 and 98.
+* **/bg2** (number) to use Bondage Brawl backgrounds as standard backgrounds. Number must be between 1 and 98 _(IN NEXT VERSION: 99)_.
 
   Use /bg2 to get the list of these backgrounds.
 
