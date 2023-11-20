@@ -20,4 +20,4 @@ _- ebch for EBCH (https://gitlab.com/e2466/ebch)_
 
 _- mbs for MBS (https://github.com/bananarama92/MBS)_
 
-_IN NEXT VERSION/ * **/mbslist** (target) to display list of custom options on the MBS wheel of fortune of the specified target_
+_IN NEXT VERSION/ * **/mbsroom** (target) to give infos about MBS wheels of fortune in current chat room_
