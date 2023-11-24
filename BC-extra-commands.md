@@ -20,4 +20,6 @@ _- ebch for EBCH (https://gitlab.com/e2466/ebch)_
 
 _- mbs for MBS (https://github.com/bananarama92/MBS)_
 
+_- thm for Themer (https://github.com/dDeepLb/Themed-BC)_
+
 _IN NEXT VERSION/ * **/mbsroom** to give infos about MBS wheels of fortune in current chat room_
