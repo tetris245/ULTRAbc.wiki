@@ -75,7 +75,7 @@ This command allows to add or change a hint for all current locks with password 
 
 This command allows to change the color of all current bindings. The color code must be in the format #000000.
 
-Note: After use of this command, the items will also be in default settings.
+Note: After use of this command, the items will also be in default settings _(IN NEXT VERSION: the settings will no more be modified by this command)_
 
 ## Lock command
 
