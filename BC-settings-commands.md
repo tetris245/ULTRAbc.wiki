@@ -16,7 +16,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
   Available options for commands used
 
-  - on yourself: clothes, lock, naked, pet, randomize, restrain, totalrelease, underwear, unlock, untie
+  - on yourself: clothes, lock, naked, pet, randomize, restrain, _(IN NEXT VERSION: solidity)_, totalrelease, underwear, unlock, untie
 
   - on other players: tclothes, tlock, tnaked, tpet, trandomize, trestrain, ttotalrelease, tunderwear, tunlock, tuntie
 
