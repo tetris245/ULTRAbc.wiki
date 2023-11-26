@@ -30,11 +30,9 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 * **/pw** (target) to reveal passwords used for current locks with password on specified target
 
-* **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
+* **/solidity** (value) (target) to change the solidity of most current bindings on specified player.
 
-  _IN NEXT VERSION, it will become **/solidity** (value) (target) to change the solidity of most current bindings on specified player_
-
-  Use low values to make escape more easy, because high values will make it impossible!
+  The value must be between 1 and 99. Use low values to make escape more easy, because high values will make it impossible!
 
   Special case: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
 
@@ -42,7 +40,9 @@ Several commands give a limited or extended help when you are helpless in the Bo
   - futuristic crate
   - wooden rack
 
-_IN NEXT VERSION: * **/timeleft** (target) to reveal remaining time on current timer locks for specified target_
+  The default message when escaping these devices or helping another player to escape them can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
+
+* **/timeleft** (target) to reveal remaining time on current timer locks for specified target.
 
 * **/totalrelease** (target) to remove all bindings, collar, harness, chastity, toys on a specified player.
 
