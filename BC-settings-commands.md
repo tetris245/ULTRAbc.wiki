@@ -18,7 +18,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
   - on yourself: clothes, lock, naked, pet, randomize, restrain, solidity, totalrelease, underwear, unlock, untie
 
-  - on other players: tclothes, tlock, tnaked, tpet, trandomize, trestrain, tsolidity), ttotalrelease, tunderwear, tunlock, tuntie
+  - on other players: tclothes, tlock, tnaked, tpet, trandomize, trestrain, tsolidity, ttotalrelease, tunderwear, tunlock, tuntie
 
   When writing your message, don't forget that your name or nickname will be added before the message.
 
