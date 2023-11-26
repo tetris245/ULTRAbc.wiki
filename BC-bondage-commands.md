@@ -20,6 +20,8 @@ Several commands are related to bondage:
 
 * **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
 
+  _IN NEXT VERSION, it will become **/solidity** (value) (target) to change the solidity of most current bindings on specified player_
+
   When low values will make your escape more easy, high values will make it impossible!
 
   Note: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
