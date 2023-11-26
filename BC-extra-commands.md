@@ -1,25 +1,29 @@
-Several commands can give info about current settings of other add-ons:
+Several commands can give info about current settings or features of other add-ons:
 
-* **/bcrstatus** to display current status of main BC Responsive settings (https://github.com/dDeepLb/BC-Responsive)
+* **/mbsroom** to give infos about MBS wheels of fortune in current chat room
 
-* **/bctstatus** to display current status of main BCTweaks settings (https://github.com/agicitag/BCTweaks)
+  For each player, you can have different results:
 
-* **/ebchstatus** to display current status of main EBCH settings (https://gitlab.com/e2466/ebch)
+  - No any wheel of fortune
 
-_IN NEXT VERSION it will be replaced by * **/xstatus** (add-on) to display current status of main settings for a specific add-on_
+  - No MBS wheel of fortune, only the standard BC wheel
 
-_Available options:_
+  - A MBS wheel of fortune without custom options
 
-_- bcar for BCAR (https://github.com/DrBranestawm/BCAR)_
+  - A MBS wheel of fortune with custom options - in this case, the list of custom options is displayed
 
-_- bcr for BC Responsive (https://github.com/dDeepLb/BC-Responsive)_
+* **/xstatus** (add-on) to display current status of main settings for a specific add-on
 
-_- bctw for BCTweaks (https://github.com/agicitag/BCTweaks)_
+  Available options:
 
-_- ebch for EBCH (https://gitlab.com/e2466/ebch)_
+  - bcar for BCAR (https://github.com/DrBranestawm/BCAR)
 
-_- mbs for MBS (https://github.com/bananarama92/MBS)_
+  - bcr for BC Responsive (https://github.com/dDeepLb/BC-Responsive)
 
-_- thm for Themer (https://github.com/dDeepLb/Themed-BC)_
+  - bctw for BCTweaks (https://github.com/agicitag/BCTweaks)
 
-_IN NEXT VERSION/ * **/mbsroom** to give infos about MBS wheels of fortune in current chat room_
+  - ebch for EBCH (https://gitlab.com/e2466/ebch)
+
+  - mbs for MBS (https://github.com/bananarama92/MBS)
+
+  - thm for Themer (https://github.com/dDeepLb/Themed-BC)
