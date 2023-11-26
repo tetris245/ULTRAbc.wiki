@@ -32,11 +32,13 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 * **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
 
-  Use low values to make your escape more easy, because high values will make it impossible!
+  _IN NEXT VERSION, it will become **/solidity** (value) (target) to change the solidity of most current bindings on specified player_
+
+  Use low values to make escape more easy, because high values will make it impossible!
 
   Special case: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
 
-  To bypass this limitation, use the value 1, it will make disappear some special devices in which you are prisoner. Supported devices:
+  To bypass this limitation, use the value 1, it will make disappear some special devices in which the prisoner is. Supported devices:
   - futuristic crate
   - wooden rack
 
