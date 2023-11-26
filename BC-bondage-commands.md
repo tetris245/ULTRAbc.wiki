@@ -28,6 +28,8 @@ Several commands are related to bondage:
   
   If the target does not have a wheel of fortune, a message will inform you.
 
+  Tip: It is recommended to first use the /mbsroom command - see [BC extra commands](https://github.com/tetris245/ULTRAbc/wiki/BC-extra-commands) 
+
 You can also use
 - the several options of the /outfit command, which always include the restraints - see [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)
 - the extra buttons in wardrobe and the /lock command (see below)
