@@ -26,4 +26,4 @@ Several commands can give info about current settings or features of other add-o
 
   - mbs for MBS (https://github.com/bananarama92/MBS)
 
-  - thm for Themer (https://github.com/dDeepLb/Themed-BC)
+  - thm for Themed-BC (https://github.com/dDeepLb/Themed-BC)
