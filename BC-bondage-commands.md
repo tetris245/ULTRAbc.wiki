@@ -18,11 +18,9 @@ Several commands are related to bondage:
 
   The default message can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
 
-* **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
+* **/solidity** (value) (target) to change the solidity of most current bindings on specified player. 
 
-  _IN NEXT VERSION, it will become **/solidity** (value) (target) to change the solidity of most current bindings on specified player_
-
-  When low values will make escape more easy, high values will make it impossible!
+  The value must be between 1 and 99. When low values will make escape more easy, high values will make it impossible!
 
   Note: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
 
@@ -76,8 +74,6 @@ This command allows to add or change a hint for all current locks with password 
 * **/itemcolor** (colorcode) (target)
 
 This command allows to change the color of all current bindings. The color code must be in the format #000000.
-
-Note: After use of this command, the items will also be in default settings _(IN NEXT VERSION: the settings will no more be modified by this command)_
 
 ## Lock command
 
