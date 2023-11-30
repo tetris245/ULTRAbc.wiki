@@ -24,6 +24,8 @@ Several commands can give info about current settings or features of other add-o
 
   - ebch for EBCH (https://gitlab.com/e2466/ebch)
 
+  _IN NEXT VERSION: - lscg for LSCG (https://github.com/littlesera/LSCG)_
+
   - mbs for MBS (https://github.com/bananarama92/MBS)
 
   - thm for Themed-BC (https://github.com/dDeepLb/Themed-BC)
