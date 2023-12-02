@@ -15,12 +15,6 @@
 
 Several commands are related to your inventory:
 
-* **/cardextra** to get all extra cards in the Bondage Club Card Game
-
-* **/cardnoextra** to remove all extra cards in the Bondage Club Card Game
-
-  A warning is included, you need to confirm with /cardnoextra yes
-
 * **/giveeverything** to get all clothes and items, including those you can normally have only after a specific action in the game, or that are hidden
 
   Note: a few interesting items can't normally be used even on yourself: suitcase, wooden maid tray, wooden paddle for example. However, you can use them on yourself with the /unrestrict command - see [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
