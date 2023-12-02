@@ -44,18 +44,15 @@ To quit the unrestrict mode, you need to make a page refresh or a complete log o
 
 * **/unrestrict soft** is the limited version for submissives (but can also be used by dommes).
 
-  It removes the conditions to use items, so you can for example add or remove a toy without removing panties and/or chastity belt.
-
-  When new BC validation is disabled, it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example.
-
-  Other effects of the /unrestrict soft command:
+  Effects of the /unrestrict soft command:
      - all hidden items are added in your inventory
      - when blindfolded, you still can use the examine feature, except if you have selected the Total sensory deprivation setting.
      - special items such as suitcase, wooden maid tray, wooden paddle can be used on yourself - using on another player is only possible if this player also uses ULTRAbc in unrestrict mode
 
-  Note: the only item that can't be used, even in unrestrict mode, is the Sleeping Pill - however, it is partially usable with the /sleep command - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands)
+  Notes: 
+  - the only item that can't be used, even in unrestrict mode, is the Sleeping Pill - however, it is partially usable with the /sleep command - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands)
+  - _IN NEXT VERSION: On request from BC main coder, and because some developers act like the BC 'asset' police, a feature removing conditions (except those related to gender) to use assets is no more included._
      
-
 * **/unrestrict total** is the full version for dommes (especially the switches).
 
   Besides the /unrestrict soft effects, it allows to be domme and submissive at the same time, so you can act like an unbound person while being bound, and there are so many possibilities: change the item settings, bind other players, remove your bindings, etc...
