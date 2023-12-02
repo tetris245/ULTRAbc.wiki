@@ -1,6 +1,6 @@
 Several commands allow to customize your using of ULTRAbc features. 
 
-Your choice is automatically saved locally. If you need to go back to default settings, use the /killpar command.##
+Your choice is automatically saved locally. If you need to go back to default settings, use the /killpar command.
 
 ## Club Card Game commands
 
