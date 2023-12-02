@@ -10,7 +10,15 @@ Your choice is automatically saved locally. If you need to go back to default se
 
   Back to original default with value 0. Desk 8 includes all extra cards.
 
+* **/cardextra** to get all extra cards in the Bondage Club Card Game
+
 * **/cardfame** (fame) to set the fame level (between 200 and 600) for the high fame mode of the Bondage Club Card Game
+
+  Note: To toggle between normal mode (fame 100) and high fame mode, you need to use /highfame _(IN NEXT VERSION: /uset highfame)_
+
+* **/cardnoextra** to remove all extra cards in the Bondage Club Card Game
+
+  A warning is included, you need to confirm with /cardnoextra yes
 
 ## Killpar command
 
