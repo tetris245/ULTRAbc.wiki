@@ -1,6 +1,16 @@
 Several commands allow to customize your using of ULTRAbc features. 
 
-Your choice is automatically saved locally. If you need to go back to default settings, use the /killpar command.
+Your choice is automatically saved locally. If you need to go back to default settings, use the /killpar command.##
+
+## Club Card Game commands
+
+* **/carddesk** (desk) to set a specific desk as default desk for the Bondage Club Card Game
+
+  Available desks: 1 ABDL - 2 Asylum - 3 College - 4 Dominant - 5 Liability - 6 Maid - 7 Porn - 8 Extra
+
+  Back to original default with value 0. Desk 8 includes all extra cards.
+
+* **/cardfame** (fame) to set the fame level (between 200 and 600) for the high fame mode of the Bondage Club Card Game
 
 ## Killpar command
 
@@ -36,17 +46,11 @@ Your choice is automatically saved locally. If you need to go back to default se
 
 By default, all the corresponding features are disabled.
 
+_IN NEXT VERSION: All these commands will be replaced by **/uset** (setting) to toggle a specific UBC setting_
+
 * **/autojoin** to enable/disable Auto-Join feature to enter a full room as soon as it is possible
 
   When enabled, this feature is activated when you click on a chat room, even when the room is full.
-
-* **/carddesk** (desk) to set a specific desk as default desk for the Bondage Club Card Game
-
-  Available desks: 1 ABDL - 2 Asylum - 3 College - 4 Dominant - 5 Liability - 6 Maid - 7 Porn - 8 Extra
-
-  Back to original default with value 0. Desk 8 includes all extra cards.
-
-* **/cardfame** (fame) to set the fame level (between 200 and 600) for the high fame mode of the Bondage Club Card Game
 
 * **/exitmode** to toggle between fast exit and slow exit for the OUT button in the chat room
 
