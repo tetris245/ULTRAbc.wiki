@@ -13,7 +13,7 @@ Several commands are related to animations in the game or game background:
 
   It is recommended to enable BCX before loging and using the /bg1 command. By doing that, you will always have the maximum of non-platform backgrounds. 
 
-* **/bg2** (number) to use Bondage Brawl backgrounds as standard backgrounds. Number must be between 1 and 98 _(IN NEXT VERSION: 99)_.
+* **/bg2** (number) to use Bondage Brawl backgrounds as standard backgrounds. Number must be between 1 and 99.
 
   Use /bg2 to get the list of these backgrounds.
 
@@ -25,7 +25,7 @@ Several commands are related to animations in the game or game background:
 
   You need to be administrator of the chat room to use this command.
 
-* **/blur** (blurlevel) to force a specific blur level, without need to be blindfolded
+* **/blur** (blurlevel) to force a specific global blur level, without need to be blindfolded
 
    Blurlevel is a number between 0 and 4:
 
@@ -57,6 +57,18 @@ Several commands are related to animations in the game or game background:
   - To leave the roof pose, use first /pose2 jump, then /pose2 reset (or /pose baseupper if FBC is enabled)
 
    Note: Many poses are based and/or inspired by the FBC add-on https://sidiousious.gitlab.io/bce/ - the name pose2 has been choosen to avoid conflict with this add-on. 
+
+_IN NEXT VERSION: * **/see** (visionmode) (blurlevel) to force a specified vision mode and optionally a blur effect level, no matter you have items that make you blind or not, or your settings for the blur effect._
+
+  _Visionmode is a number between 0 and 3:_
+  _- 0 normal vision - 1 light blindness - 2 normal blindness - 3 heavy blindness _
+
+  _Blurlevel is a number between 0 and 4:_
+  _- 0 no blur effect - 1 light blur effect - 2 normal blur effect - 3 heavy blur effect - 4 total blur effect_
+
+  _Notes:_
+  _- a full relog is requested to leave this forced vision mode +_
+  _- this command can trigger a BCX warning. Just ignore it (close the breaking message)!_
 
 * **/trsee** (visor) (deafening module) (chin strap) to change the settings of a worn Techno Helmet, even when you are bound
 
