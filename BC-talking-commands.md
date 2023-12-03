@@ -27,6 +27,18 @@ When the no-whisper mode is enabled - see /nowhisper command in [BC misc command
 
 ## Permanent commands
 
+_IN NEXT VERSION: * **/hear** (hearmode) to force a specified hearing mode, no matter you have items that make you deaf or not._
+
+  _Hearmode is a number between 0 and 4:_
+
+  _- 0 normal hearing - 1 light deafness - 2 normal deafness - 3 heavy deafness - 4 total deafness_
+
+  _Notes:_
+
+  _- a full relog is requested to leave this forced hearing mode_
+
+  _- this command can trigger a BCX warning. Just ignore it (close the breaking message)!_
+
 * **/moaner** to apply specific moans when you're horny and stimulated. More info in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
 
 * **/stutter** (stuttermode) to force a specified stuttering mode to talk or whisper, no matter you are vibed or not.
