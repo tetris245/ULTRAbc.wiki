@@ -71,6 +71,7 @@ _IN NEXT VERSION: * **/see** (visionmode) (blurlevel) to force a specified visio
   _Notes:_
 
   _- a full relog is requested to leave this forced vision mode +_
+
   _- this command can trigger a BCX warning. Just ignore it (close the breaking message)!_
 
 * **/trsee** (visor) (deafening module) (chin strap) to change the settings of a worn Techno Helmet, even when you are bound
