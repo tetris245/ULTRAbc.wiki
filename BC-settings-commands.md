@@ -80,7 +80,7 @@ _IN NEXT VERSION: All these commands will be replaced by **/uset** (setting) to 
 
 * **/npcpunish** to enable/disable NPC punishments, no matter your game difficulty
 
-_IN NEXT VERSION: * **/uset outbuttons to display + enable / hide + disable the OUT buttons in chat room, Pandora prison, photographic room and timer cell_
+_IN NEXT VERSION: * **/uset outbuttons** to display + enable / hide + disable the OUT buttons in chat room, Pandora prison, photographic room and timer cell_
 
 _It corresponds to the /quit command, but without a specific optional text_
 
