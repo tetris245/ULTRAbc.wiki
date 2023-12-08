@@ -80,13 +80,19 @@ _IN NEXT VERSION: All these commands will be replaced by **/uset** (setting) to 
 
 * **/npcpunish** to enable/disable NPC punishments, no matter your game difficulty
 
+_IN NEXT VERSION: * **/uset outbuttons to display + enable / hide + disable the OUT buttons in chat room, Pandora prison, photographic room and timer cell_
+
+_It corresponds to the /quit command, but without a specific optional text_
+
+_More info about the corresponding command in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands)._
+
 * **/sosbuttons** to display + enable / hide + disable the emergency buttons in chat room, Pandora prison, photographic room and timer cell
 
   When enabled, two buttons will be added:
 
   - FREE corresponds to the /totalrelease command, but only for yourself
 
-  - OUT corresponds to the /quit command, but without a specific optional text
+  - OUT corresponds to the /quit command, but without a specific optional text _(IN NEXT VERSION: replaced by /uset outbuttons)_
 
   More info about the corresponding commands in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
 
