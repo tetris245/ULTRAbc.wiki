@@ -1,6 +1,6 @@
 ## Help commands
 
-* **/ubc** to display UBC version 
+* **/ubc** to display UBC version (_IN NEXT VERSION: This command will be removed_)
 
  More info is displayed if welcome message in main hall is enabled - see the /welcome command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
 
@@ -9,7 +9,7 @@
   Available categories: bondage, character, chat, clothing, escape, extra, fun, kd, misc, pleasure, settings, talking, visual, zones. 
   These categories correspond to the concerned pages of this wiki.
 
-  Use **/uhelp new** to get info about changes in current ULTRAbc version.
+  Use **/uhelp new** to get info about changes in current ULTRAbc version. (_IN NEXT VERSION: This option will be removed_)
 
   Notes: 
 
