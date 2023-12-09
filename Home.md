@@ -6,7 +6,7 @@ Most of ULTRAbc features are controlled by commands that you can use only in a c
 
 Type first **/uhelp** to get the complete list of available help categories, then explore the categories!
 
-Use **/uhelp new** to get info about changes in current ULTRAbc version.
+Use **/uhelp new** to get info about changes in current ULTRAbc version. (_IN NEXT VERSION: This option will be removed_)
 
 Many commands require parameters. When used without any parameter, they will give you info about their using.
 
