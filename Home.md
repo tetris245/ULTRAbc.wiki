@@ -1,5 +1,7 @@
 Welcome to the ULTRAbc wiki!
 
+For any inquiries, join https://discord.gg/JUvYfSpCmN
+
 ## Commands and features
 
 Most of ULTRAbc features are controlled by commands that you can use only in a chat room.
