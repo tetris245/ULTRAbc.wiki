@@ -54,7 +54,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
 By default, all the corresponding features are disabled.
 
-_IN NEXT VERSION: All these commands will be replaced by **/uset** (setting) to toggle a specific UBC setting_
+_IN NEXT VERSION: The welcome command will be removed and all the other below commands will be replaced by **/uset** (setting) to toggle a specific UBC setting_
 
 * **/autojoin** to enable/disable Auto-Join feature to enter a full room as soon as it is possible
 
