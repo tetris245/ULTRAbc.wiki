@@ -10,6 +10,8 @@ Several commands are related to fun, pain and pleasure:
 
 * **/invisible2** to become completely invisible (glitter mask must be usable, otherwise it will not work)
 
+_IN NEXT VERSION: these commands are replaced by **/invisible** and special items are no more required_
+
 * **/sleep** (target) to use the sleeping pill on yourself or another player.
 
   Note: This command is only for the fun, as in most cases, when used on other players, the sleeping pill will be rejected by the server.
