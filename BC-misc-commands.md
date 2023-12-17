@@ -1,15 +1,9 @@
 ## Help commands
 
-* **/ubc** to display UBC version (_IN NEXT VERSION: This command will be removed_)
-
- More info is displayed if welcome message in main hall is enabled - see the /welcome command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
-
 * **/uhelp** (category) to display the list of ULTRAbc commands. 
   
   Available categories: bondage, character, chat, clothing, escape, extra, fun, kd, misc, pleasure, settings, talking, visual, zones. 
   These categories correspond to the concerned pages of this wiki.
-
-  Use **/uhelp new** to get info about changes in current ULTRAbc version. (_IN NEXT VERSION: This option will be removed_)
 
   Notes: 
 
@@ -25,7 +19,6 @@
 
   Note: for the status of Moaner settings, you need to use /moaner status - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
 
- 
 ## Log commands
 
 Two commands are related to log in/out:
@@ -36,9 +29,7 @@ Two commands are related to log in/out:
 
 ## Unrestrict command
 
-The unrestrict command is the most powerful ULTRAbc command. Its main goal is to make possible what is normally impossible. So many limitations are removed that it gives you a goddess power. It exists also in a limited version (recommended to submissives).
-
-Note that this mode has an effect on the possible sexual actions, because it bypasses barriers.
+The unrestrict command is the most powerful ULTRAbc command. Its main goal is to make possible what is normally impossible, it gives you a goddess power. It exists also in a limited version (recommended to submissives).
 
 To quit the unrestrict mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again). If you use the relog  command, you will stay in this special mode.
 
@@ -51,7 +42,7 @@ To quit the unrestrict mode, you need to make a page refresh or a complete log o
 
   Notes: 
   - the only item that can't be used, even in unrestrict mode, is the Sleeping Pill - however, it is partially usable with the /sleep command - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands)
-  - _IN NEXT VERSION: On request from BC main coder, and because some developers act like the BC 'asset' police, a feature removing conditions (except those related to gender) to use assets is no more included._
+  - On request from BC main coder, and because some developers act like the BC 'asset' police, a feature removing conditions (except those related to gender) to use assets is no more included since version 2.5
      
 * **/unrestrict total** is the full version for dommes (especially the switches).
 
