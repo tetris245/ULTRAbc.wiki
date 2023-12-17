@@ -60,31 +60,31 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        When enabled, this feature is activated when you click on a chat room, even when the room is full.
 
-      - exitmode to toggle between fast exit and slow exit for the OUT button in the chat room
+     - exitmode to toggle between fast exit and slow exit for the OUT button in the chat room
 
-      - fullseed to enable/disable full solution for intricate and high security locks
+     - fullseed to enable/disable full solution for intricate and high security locks
 
-      - highfame to enable/disable the high fame mode in Bondage Club Card Game
+     - highfame to enable/disable the high fame mode in Bondage Club Card Game
 
-      - hotkeys to enable/disable hotkeys on numeric pad:
+     - hotkeys to enable/disable hotkeys on numeric pad:
 
-        Numpad Divide (/) = fast leave - corresponds to the /quit command, but without a specific optional text
+       Numpad Divide (/) = fast leave - corresponds to the /quit command, but without a specific optional text
 
-        Numpad Multiply (*) = total release - corresponds to the /totalrelease command, but only for yourself
+       Numpad Multiply (*) = total release - corresponds to the /totalrelease command, but only for yourself
 
-        More info about the corresponding commands in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
+       More info about the corresponding commands in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
 
-      - magiccheat to enable/disable cheat mode in Bondage Brawl and Magic School
+     - magiccheat to enable/disable cheat mode in Bondage Brawl and Magic School
 
-      - nowhisper to enable/disable the no-whisper mode
+     - nowhisper to enable/disable the no-whisper mode
 
-      - npcpunish to enable/disable NPC punishments, no matter your game difficulty
+     - npcpunish to enable/disable NPC punishments, no matter your game difficulty
 
-      - outbuttons to display + enable / hide + disable the OUT buttons in chat room, Pandora prison, photographic room and timer cell_
+     - outbuttons to display + enable / hide + disable the OUT buttons in chat room, Pandora prison, photographic room and timer cell_
 
-        It corresponds to the /quit command, but without a specific optional text
+       It corresponds to the /quit command, but without a specific optional text
 
-        More info about the corresponding command in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
+       More info about the corresponding command in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
 
      - sosbuttons to display + enable / hide + disable the emergency buttons (FREE) in chat room, Pandora prison, photographic room and timer cell
 
@@ -94,7 +94,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        The default message in chat rooms for the FREE button can be replaced by a custom message or an absence of message) - see the /message command 
 
-For the Moaner settings, see the /moaner command in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
+   For the Moaner settings, see the /moaner command in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
 
 ## Automatic features
 
