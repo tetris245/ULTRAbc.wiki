@@ -50,15 +50,15 @@ Your choice is automatically saved locally. If you need to go back to default se
 
   - Use ! as message to select silent mode (no message) 
 
-## Misc settings commands
+## Misc settings command
 
-By default, all the corresponding features are disabled.
+* **/uset** (setting) to toggle a specific UBC setting
 
-_IN NEXT VERSION: The welcome command will be removed and all the other below commands will be replaced by **/uset** (setting) to toggle a specific UBC setting_
+   - Available options: autojoin, exitmode, fullseed, highfame, hotkeys, magiccheat, nowhisper, npcpunish, outbuttons, sosbuttons
 
-* **/autojoin** to enable/disable Auto-Join feature to enter a full room as soon as it is possible
+     - **autojoin** to enable/disable Auto-Join feature to enter a full room as soon as it is possible
 
-  When enabled, this feature is activated when you click on a chat room, even when the room is full.
+       When enabled, this feature is activated when you click on a chat room, even when the room is full.
 
 * **/exitmode** to toggle between fast exit and slow exit for the OUT button in the chat room
 
@@ -109,6 +109,8 @@ Several automatic features are provided by ULTRAbc:
 * **Auto Alternative Support for OOC Mode** by allowing to use a comma to start a message. The comma is converted into a bracket and another bracket is added at the end of your message.
 
 * **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall and Friendlist, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
+
+* **Auto Extra Buttons in Main Hall** to access changelog and wiki on github
 
 * **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
 
