@@ -60,11 +60,15 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        When enabled, this feature is activated when you click on a chat room, even when the room is full.
 
+
      - exitmode to toggle between fast exit and slow exit for the OUT button in the chat room
+
 
      - fullseed to enable/disable full solution for intricate and high security locks
 
+
      - highfame to enable/disable the high fame mode in Bondage Club Card Game
+
 
      - hotkeys to enable/disable hotkeys on numeric pad:
 
