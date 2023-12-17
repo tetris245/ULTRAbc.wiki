@@ -6,11 +6,7 @@ Several commands are related to fun, pain and pleasure:
 
 * **/cum** to have directly an orgasm, even if you are in edge or deny mode.
 
-* **/invisible1** to become completely invisible (anal hook needs to be allowed, otherwise it wil not work).
-
-* **/invisible2** to become completely invisible (glitter mask must be usable, otherwise it will not work)
-
-_IN NEXT VERSION: these commands are replaced by **/invisible** and special items are no more required_
+* **/invisible** to become completely invisible
 
 * **/sleep** (target) to use the sleeping pill on yourself or another player.
 
