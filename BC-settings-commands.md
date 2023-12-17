@@ -14,7 +14,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
 * **/cardfame** (fame) to set the fame level (between 200 and 600) for the high fame mode of the Bondage Club Card Game
 
-  Note: To toggle between normal mode (fame 100) and high fame mode, you need to use /highfame _(IN NEXT VERSION: /uset highfame)_
+  Note: To toggle between normal mode (fame 100) and high fame mode, you need to use uset highfame
 
 * **/cardnoextra** to remove all extra cards in the Bondage Club Card Game
 
