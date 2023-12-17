@@ -92,7 +92,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        More info about the corresponding command in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
 
-      The default message in chat rooms for the FREE button can be replaced by a custom message or an absence of message) - see the /message command 
+       The default message in chat rooms for the FREE button can be replaced by a custom message or an absence of message) - see the /message command 
 
 For the Moaner settings, see the /moaner command in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
 
