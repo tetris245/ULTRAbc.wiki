@@ -58,21 +58,21 @@ Several commands are related to animations in the game or game background:
 
    Note: Many poses are based and/or inspired by the FBC add-on https://sidiousious.gitlab.io/bce/ - the name pose2 has been choosen to avoid conflict with this add-on. 
 
-_IN NEXT VERSION: * **/see** (visionmode) (blurlevel) to force a specified vision mode and optionally a blur effect level, no matter you have items that make you blind or not, or your settings for the blur effect._
+* **/see** (visionmode) (blurlevel) to force a specified vision mode and optionally a blur effect level, no matter you have items that make you blind or not, or your settings for the blur effect.
 
-  _Visionmode is a number between 0 and 3:_
+  Visionmode is a number between 0 and 3:
 
-  _- 0 normal vision - 1 light blindness - 2 normal blindness - 3 heavy blindness_
+  - 0 normal vision - 1 light blindness - 2 normal blindness - 3 heavy blindness
 
-  _Blurlevel is a number between 0 and 4:_
+  Blurlevel is a number between 0 and 4:
 
-  _- 0 no blur effect - 1 light blur effect - 2 normal blur effect - 3 heavy blur effect - 4 total blur effect_
+  - 0 no blur effect - 1 light blur effect - 2 normal blur effect - 3 heavy blur effect - 4 total blur effect
 
-  _Notes:_
+  Notes:
 
-  _- a full relog is requested to leave this forced vision mode +_
+  - a full relog is requested to leave this forced vision mode +
 
-  _- this command can trigger a BCX warning. Just ignore it (close the breaking message)!_
+  - this command can trigger a BCX warning. Just ignore it (close the breaking message)!
 
 * **/trsee** (visor) (deafening module) (chin strap) to change the settings of a worn Techno Helmet, even when you are bound
 
