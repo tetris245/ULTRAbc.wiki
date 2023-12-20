@@ -80,13 +80,17 @@ Your choice is automatically saved locally. If you need to go back to default se
 
      - npcpunish to enable/disable NPC punishments, no matter your game difficulty
 
-     - outbuttons to display + enable / hide + disable the OUT buttons in chat room, Pandora prison, photographic room and timer cell_
+     - outbuttons to display + enable / hide + disable the OUT buttons in chat room, Pandora prison, photographic room and timer cell
+
+       _IN NEXT VERSION: the position of the OUT button in a chat room is different according the room uses the map feature or not_
 
        It corresponds to the /quit command, but without a specific optional text
 
        More info about the corresponding command in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
 
      - sosbuttons to display + enable / hide + disable the emergency buttons (FREE) in chat room, Pandora prison, photographic room and timer cell
+
+       _IN NEXT VERSION: the position of the FREE button in a chat room is different according the room uses the map feature or not_
 
        It corresponds to the /totalrelease command, but only for yourself
 
