@@ -22,6 +22,16 @@ Several commands give extra features in the chat room:
 
   Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
 
+_IN NEXT VERSION * **/maproom** to give infos about location of players in current mapped chat room_
+
+_ * **/mapx** (x-position) to change your X coordinate in the map
+
+  _The x-position is a number between 0 and 39, it can correspond to a place where you can't move (black tile for example)_
+
+_* **/mapy** (y-position) to change your Y coordinate in the map_
+
+   _The y-position is a number between 0 and 39, it can correspond to a place where you can't move (black tile for example)_
+
 * /**poof** (action) to leave the club very fast by disconnecting directly from the chat room. Action is optional (default = poofs away).
 
 * **/search** (lobby) to open room search when you are in a chat room. 
