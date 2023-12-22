@@ -31,7 +31,7 @@ _IN NEXT VERSION_
 
 _## Map commands_
 
-_* **/maproom** to give infos about location of players in current mapped chat room
+_* **/maproom** to give infos about location of players in current mapped chat room_
 
 ## Unrestrict command
 
