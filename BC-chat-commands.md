@@ -24,7 +24,7 @@ Several commands give extra features in the chat room:
 
 _IN NEXT VERSION * **/maproom** to give infos about location of players in current mapped chat room_
 
-_ * **/mapx** (x-position) to change your X coordinate in the map
+_ * **/mapx** (x-position) to change your X coordinate in the map_
 
   _The x-position is a number between 0 and 39, it can correspond to a place where you can't move (black tile for example)_
 
