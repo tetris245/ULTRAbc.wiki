@@ -27,6 +27,12 @@ Two commands are related to log in/out:
 
 + **/relog** to relog in the current room 
 
+_IN NEXT VERSION_
+
+_## Map commands_
+
+_* **/maproom** to give infos about location of players in current mapped chat room
+
 ## Unrestrict command
 
 The unrestrict command is the most powerful ULTRAbc command. Its main goal is to make possible what is normally impossible, it gives you a goddess power. It exists also in a limited version (recommended to submissives).
