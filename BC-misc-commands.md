@@ -27,9 +27,7 @@ Two commands are related to log in/out:
 
 + **/relog** to relog in the current room 
 
-_IN NEXT VERSION_
-
-_## Map commands_
+_IN NEXT VERSION _## Map commands
 
 _* **/maproom** to give infos about location of players in current mapped chat room_
 
