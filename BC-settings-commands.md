@@ -106,7 +106,7 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto Alternative Support for OOC Mode** by allowing to use a comma to start a message. The comma is converted into a bracket and another bracket is added at the end of your message.
 
-* **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall and Friendlist, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
+* **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall, _(IN NEXT VERSION: Chat Search)_ and Friendlist, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
 
 * **Auto Extra Buttons in Main Hall** to access changelog and wiki on github
 
