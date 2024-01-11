@@ -22,6 +22,10 @@ Several commands give extra features in the chat room:
 
   Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
 
+_IN NEXT VERSION * **/mapfull** to toggle full vision in mapped rooms, even if you are not admin_
+
+ _Note: This feature is automatically disabled if you relog._
+
 _IN NEXT VERSION * **/maproom** to give infos about location of players in current mapped chat room_
 
 _* **/mapx** (x-position) to change your X coordinate in the map_
