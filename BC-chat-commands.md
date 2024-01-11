@@ -1,4 +1,6 @@
-Several commands give extra features in the chat room:
+Several commands give extra features in the chat room.
+
+## Action commands
 
 * **/autokick** to enable/disable an automatic kicking of too recent new players corresponding to 0 day old accounts
 
@@ -8,6 +10,22 @@ Several commands give extra features in the chat room:
 
 * **/erase** to erase the chat. To get the chat icons back, change the zoom of the page.
 
+* **/frlist** (lobby) to have access to friendlist inside a chat room, with clickable links during 15 seconds.
+
+  You need to specify the lobby for which you want to have clickable links - the options are the same as for the search command: asylum, fclub, mclub, xclub
+
+  Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
+
+* /**poof** (action) to leave the club very fast by disconnecting directly from the chat room. Action is optional (default = poofs away).
+
+* **/search** (lobby) to open room search when you are in a chat room. 
+
+  You must specify the lobby (asylum, fclub, mclub, xclub).
+
+  You have 15 seconds to enter a new room, otherwise the search screen will disappear and you will go back to the current chat room.
+
+## Layout commands
+
 * **/font** (new font) (size) to change font type and size used in BC. The effect will be visible in the chat after an automatic relog.
 
   The parameters are specified by a number. Size is optional.
@@ -15,12 +33,12 @@ Several commands give extra features in the chat room:
   Supported fonts: 0 Arial - 1 Times New Roman - 2 Papyrus - 3 Comic Sans - 4 Impact - 5 Helvetica Neue - 6 Verdana - 7 Century Gothic - 8 Georgia - 9 Courrier New - 10 Copperplate
 
   Sizes: 0 Small - 1 Medium - 2 Large
-  
-* **/frlist** (lobby) to have access to friendlist inside a chat room, with clickable links during 15 seconds.
 
-  You need to specify the lobby for which you want to have clickable links - the options are the same as for the search command: asylum, fclub, mclub, xclub
+* **/theme** (number) to change chat color theme after automatic relog. Number must be between 0 and 3.
 
-  Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
+  0 and 2 are light color themes, 1 and 3 are dark color themes.
+
+## Map commands
 
 _IN NEXT VERSION * **/mapfull** to toggle full vision in mapped rooms, even if you are not admin_
 
@@ -35,16 +53,3 @@ _* **/mapx** (x-position) to change your X coordinate in the map_
 _* **/mapy** (y-position) to change your Y coordinate in the map_
 
    _The y-position is a number between 0 and 39, it can correspond to a place where you can't move (black tile for example)_
-
-* /**poof** (action) to leave the club very fast by disconnecting directly from the chat room. Action is optional (default = poofs away).
-
-* **/search** (lobby) to open room search when you are in a chat room. 
-
-  You must specify the lobby (asylum, fclub, mclub, xclub).
-
-  You have 15 seconds to enter a new room, otherwise the search screen will disappear and you will go back to the current chat room.
-
-* **/theme** (number) to change chat color theme after automatic relog. Number must be between 0 and 3.
-
-  0 and 2 are light color themes, 1 and 3 are dark color themes.
-
