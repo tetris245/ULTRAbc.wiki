@@ -48,8 +48,8 @@ Several commands give extra features in the chat room.
 
 * **/mapx** (x-position) to change your X coordinate in the map
 
-  The x-position is a number between 0 and 39, it can correspond to a place where you can't move (black tile for example)
+  The x-position is a number between 0 and 39, but avoid a number corresponding to a place where you can't move (black tile for example)
 
 * **/mapy** (y-position) to change your Y coordinate in the map
 
-   The y-position is a number between 0 and 39, it can correspond to a place where you can't move (black tile for example)
+   The y-position is a number between 0 and 39, but avoid a number corresponding to a place  where you can't move (black tile for example)
