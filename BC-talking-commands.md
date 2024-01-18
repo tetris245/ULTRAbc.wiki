@@ -13,9 +13,9 @@ Note that the different garbling commands have as effect that your messages are 
    - 5 medium gag talk - 6 heavy gag talk - 7 very heavy gag talk - 8 total gag talk
    - 9 real gag talk (the gaglevel is based on worn items)
 
-_IN NEXT VERSION * **/murmur** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target._
+* **/murmur** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target.
 
-_When the no-whisper mode is enabled - see /nowhisper command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands) - the whisper command is not executed_
+  When the no-whisper mode is enabled - see /nowhisper command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands) - the whisper command is not executed.
 
 * **/s1** (stuffhere) to speak once in light stuttering mode
 
@@ -24,12 +24,6 @@ _When the no-whisper mode is enabled - see /nowhisper command in [BC misc comman
 * **/s3** (stuffhere) to speak once in heavy stuttering mode
 
 * **/s4** (stuffhere) to speak once in total stuttering mode
-
-* **/whisper** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target.
-
-When the no-whisper mode is enabled - see /nowhisper command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands) - the whisper command is not executed
-
-_IN NEXT VERSION: Will be replaced by /murmur command_
 
 ## Permanent commands
 
