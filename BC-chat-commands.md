@@ -40,16 +40,16 @@ Several commands give extra features in the chat room.
 
 ## Map commands
 
-_IN NEXT VERSION * **/mapfull** to toggle full vision in mapped rooms, even if you are not admin_
+* **/mapfull** to toggle full vision in mapped rooms, even if you are not admin
 
- _Note: This feature is automatically disabled if you relog._
+  Note: This feature is automatically disabled if you relog.
 
-_IN NEXT VERSION * **/maproom** to give infos about location of players in current mapped chat room_
+* **/maproom** to give infos about location of players in current mapped chat room
 
-_* **/mapx** (x-position) to change your X coordinate in the map_
+* **/mapx** (x-position) to change your X coordinate in the map
 
-  _The x-position is a number between 0 and 39, it can correspond to a place where you can't move (black tile for example)_
+  The x-position is a number between 0 and 39, it can correspond to a place where you can't move (black tile for example)
 
-_* **/mapy** (y-position) to change your Y coordinate in the map_
+* **/mapy** (y-position) to change your Y coordinate in the map
 
-   _The y-position is a number between 0 and 39, it can correspond to a place where you can't move (black tile for example)_
+   The y-position is a number between 0 and 39, it can correspond to a place where you can't move (black tile for example)
