@@ -21,7 +21,16 @@ Several commands require to specify a target. It can be
 With most concerned commands, it's possible not to specify the target. In this case, the command is executed on the player.
 However, specifying the target is mandatory in some commands: /hint, /lock, /spin, /unlock and /whisper.
 
-Note: Be sure to interact with the target before using the command. It can be a kiss, a pet, cuddles, etc... or just a simple click! It is required since conditions related to global items permission have been added.
+Notes: 
+* Be sure to interact with the target before using the command. It can be a kiss, a pet, cuddles, etc... or just a simple click! It is required since conditions related to global items permission have been added.
+
+* If the target has enabled the Uwall protection, the following commands will not be executed and you will be informed about that: 
+
+  clothes - hint - itemcolor - lock - naked - outfit load1 - outfit load2 - outfit load3 - pet - 
+
+  pose2 - randomize - restrain - safeworditem - sleep - spin - totalrelease - underwear -
+
+  unlock - untie - wrobe
 
 ## Wiki and uhelp command
 
