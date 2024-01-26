@@ -18,7 +18,7 @@ Several commands can give info about current settings or features of other add-o
 
   - bcar for BCAR (https://github.com/DrBranestawm/BCAR)
 
-  - bcr for BC Responsive (https://github.com/dDeepLb/BC-Responsive)
+  - bcr for Chinese BC Responsive (https://dynilath.gitlab.io/SaotomeToyStore/en/Plugins/Responsive.html)
 
   - bctw for BCTweaks (https://github.com/agicitag/BCTweaks)
 
@@ -27,5 +27,7 @@ Several commands can give info about current settings or features of other add-o
   - lscg for LSCG (https://github.com/littlesera/LSCG)
 
   - mbs for MBS (https://github.com/bananarama92/MBS)
+
+  - rsp for BC Responsive (https://github.com/dDeepLb/BC-Responsive)
 
   - thm for Themed-BC (https://github.com/dDeepLb/Themed-BC)
