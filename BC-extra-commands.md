@@ -18,7 +18,7 @@ Several commands can give info about current settings or features of other add-o
 
   - bcar for BCAR (https://github.com/DrBranestawm/BCAR)
 
-  - bcr for Chinese BC Responsive (https://dynilath.gitlab.io/SaotomeToyStore/en/Plugins/Responsive.html)
+  - bcr for Chinese BC Responsive (https://dynilath.gitlab.io/SaotomeToyStore/en/Plugins/Responsive)
 
   - bctw for BCTweaks (https://github.com/agicitag/BCTweaks)
 
