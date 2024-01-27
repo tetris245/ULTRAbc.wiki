@@ -28,9 +28,9 @@ Notes:
 
   clothes - hint - itemcolor - lock - naked - outfit load1 - outfit load2 - outfit load3 - pet - 
 
-  pose2 - randomize - restrain - safeworditem - sleep - spin - totalrelease - underwear -
+  pose2 - randomize - restrain - safeworditem - sleep - solidity - spin - totalrelease - 
 
-  unlock - untie - wrobe
+  underwear - unlock - untie - wrobe
 
 ## Wiki and uhelp command
 
