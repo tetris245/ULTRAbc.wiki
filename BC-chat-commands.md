@@ -40,7 +40,7 @@ Several commands give extra features in the chat room.
 
 ## Map commands
 
-* **/mapfull** to toggle full vision in mapped rooms, even if you are not admin
+* **/mapfull** to toggle full vision and hearing in mapped rooms, even if you are not admin
 
   Note: This feature is automatically disabled if you relog.
 
