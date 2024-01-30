@@ -46,6 +46,8 @@ Several commands give extra features in the chat room.
 
 _IN NEXT VERSION: * **/mapkeys** to have all keys for current map room_
 
+* **/mapx** (y-position) to change your X coordinate in the map
+
   The x-position is a number between 0 and 39, but avoid a number corresponding to a place where you can't move (black tile for example)
 
 * **/mapy** (y-position) to change your Y coordinate in the map
