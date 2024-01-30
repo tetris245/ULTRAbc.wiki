@@ -15,7 +15,7 @@ Note that the different garbling commands have as effect that your messages are 
 
 * **/murmur** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target.
 
-  When the no-whisper mode is enabled - see /nowhisper command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands) - the whisper command is not executed.
+  When the no-whisper mode is enabled - see /uset nowhisper command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands) - the whisper command is not executed.
 
 * **/s1** (stuffhere) to speak once in light stuttering mode
 
