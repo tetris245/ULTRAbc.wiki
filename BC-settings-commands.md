@@ -50,7 +50,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
   - Use ! as message to select silent mode (no message) 
 
-## Misc settings command
+## Uset command
 
 * **/uset** (setting) to toggle a specific UBC setting
 
