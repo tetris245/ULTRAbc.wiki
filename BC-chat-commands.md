@@ -44,7 +44,7 @@ _IN NEXT VERSION: * **/mapfog** to enable/disable fog in current map room_
 
   _Note: No visible effect if you have used the /mapfull command to enable full vision and hearing in mapped rooms_
 
-* **/mapfull** to toggle full vision and hearing in mapped rooms, even if you are not admin
+* **/mapfull** to toggle full vision and hearing in mapped rooms
 
   Notes: 
 
