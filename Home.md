@@ -22,6 +22,9 @@ With most concerned commands, it's possible not to specify the target. In this c
 However, specifying the target is mandatory in some commands: /hint, /lock, /spin, /unlock and /whisper.
 
 Notes: 
+
+* _IN NEXT VERSION: The target must be an UBC user, otherwise the command will not be executed._
+
 * Be sure to interact with the target before using the command. It can be a kiss, a pet, cuddles, etc... or just a simple click! It is required since conditions related to global items permission have been added.
 
 * If the target has enabled the Uwall protection, the following commands will not be executed and you will be informed about that: 
