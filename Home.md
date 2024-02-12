@@ -29,9 +29,9 @@ Notes:
 
 * If the target has enabled the Uwall protection, the following commands will not be executed and you will be informed about that: 
 
-  clothes - hint - itemcolor - lock - naked - outfit load1 - outfit load2 - outfit load3 - pet - 
+  clothes - hint - itemcolor - lock - naked - outfit (all load _IN NEXT VERSION and save_ options) -
 
-  pose2 - randomize - restrain - safeworditem - sleep - solidity - spin - totalrelease - 
+  pet - pose2 - randomize - restrain - safeworditem - sleep - solidity - spin - totalrelease - 
 
   underwear - unlock - untie - wrobe
 
