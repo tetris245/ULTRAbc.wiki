@@ -11,7 +11,7 @@
   - 0 Everyone, no exceptions - 1 Everyone, except blacklist - 2 Owner, Lover, whitelist & Dominants
   - 3 Owner, Lover and whitelist only - 4 Owner and Lover only - 5 Owner only
 
-## Inventory commands
+## Inventory command
 
 * **/resetinventory** to remove from your inventory all the clothes and items that are not provided when playing the first time.
 
