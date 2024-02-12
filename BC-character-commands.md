@@ -13,12 +13,6 @@
 
 ## Inventory commands
 
-Several commands are related to your inventory:
-
-* **/giveeverything** to get all clothes and items, including those you can normally have only after a specific action in the game, or that are hidden
-
-  Note: a few interesting items can't normally be used even on yourself: suitcase, wooden maid tray, wooden paddle for example. However, you can use them on yourself with the /unrestrict command - see [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
-
 * **/resetinventory** to remove from your inventory all the clothes and items that are not provided when playing the first time.
 
    A warning is included, you need to confirm with /resetinventory yes
@@ -50,13 +44,9 @@ Two commands are related to the roles you want to play or quit in the Bondage Cl
 
 Several commands allow to increase your stats in the game, the changes can be checked in your profile:
 
-* **/maxstatistics** to get max statistics, especially for your skills, reputation and money.
+* **/maxstatistics** to get max statistics, especially for your skills and reputation.
 
   However, some things need to be changed manually - see the roles commands
-
-* **/money** (valuehere) to change the value corresponding to the money you own. 
-
-  Value can be positive or negative, but in the last case, you will not be able to buy new clothes or items, you will need to work to pay your debts and get enough money to get new things in the shop.
 
 * **/reputation** (reputation) (level) to change the level of a specified reputation
 
