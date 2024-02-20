@@ -40,7 +40,7 @@ Several commands give extra features in the chat room.
 
 ## Map commands
 
-_IN NEXT VERSION: * **/mapfog** to enable/disable fog in current map room_
+* **/mapfog** to enable/disable fog in current map room
 
   _Note: No visible effect if you have used the /mapfull command to enable full vision and hearing in mapped rooms_
 
@@ -48,13 +48,13 @@ _IN NEXT VERSION: * **/mapfog** to enable/disable fog in current map room_
 
   Notes: 
 
-  - _When enabled, this feature also removes the fog._
+  - When enabled, this feature also removes the fog.
 
-  - _When disabled, this feature will also display the fog back, when you don't have disabled it with the /mapfog command._
+  - When disabled, this feature will also display the fog back, when you don't have disabled it with the /mapfog command.
   
   - This feature is automatically disabled if you relog.
 
-_IN NEXT VERSION: * **/mapkeys** to have all keys for current map room_
+* **/mapkeys** to have all keys for current map room
 
 * **/maproom** to give infos about location of players in current mapped chat room
 
