@@ -35,7 +35,7 @@ Notes:
 
   underwear - unlock - untie - wrobe
 
-**## How to disable the Uwall protection?**
+## How to disable the Uwall protection?
 
 **To fully enjoy all the UBC features, you need to disable Uwall, at least when you play with friends.**
 
