@@ -35,7 +35,16 @@ Notes:
 
   underwear - unlock - untie - _IN NEXT VERSION: visible_ - wrobe
 
-## How to disable the Uwall protection?
+
+## About Uwall
+
+   Uwall is very simple mod to protect you from trolls abusing ULTRAbc commands with target. 
+
+   If you use the FBC mod, this protection is enabled by default.
+
+   If you don't use the FBC mod, you install the stand-alone version: https://github.com/tetris245/Uwall
+
+   **How to disable the Uwall protection?**
 
 **To fully enjoy all the UBC features, you need to disable Uwall, at least when you play with friends.**
 
