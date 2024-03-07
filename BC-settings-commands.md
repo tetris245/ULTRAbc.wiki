@@ -54,9 +54,9 @@ Your choice is automatically saved locally. If you need to go back to default se
 
 _IN NEXT VERSION: * **/roomsize** (players) to set maximum players per room  (between 2 and 20) in Chat Search for normal and hybrid rooms_
 
-  _By defaut, it is 20. If you prefer to see all players on an unique screen in normal and hybrid rooms, choose a value between 2 and 10._
+  _By defaut, it is 20. If you prefer to see all players on an unique screen, choose a value between 2 and 10._
 
-  _This setting will also be applied to the map part of the hybrid rooms, but not to the full map rooms._
+  _The rooms that don't respect this maximum will not be displayed in Chat Search, with exception for the full map rooms._
 
 ## Uset command
 
