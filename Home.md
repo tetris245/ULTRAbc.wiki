@@ -42,7 +42,7 @@ Notes:
 
    If you use the FBC mod, this protection is enabled by default.
 
-   If you don't use the FBC mod, you install the stand-alone version: https://github.com/tetris245/Uwall
+   If you don't use the FBC mod, you can install the stand-alone version: https://github.com/tetris245/Uwall
 
    **How to disable the Uwall protection?**
 
