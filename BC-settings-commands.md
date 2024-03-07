@@ -50,9 +50,9 @@ Your choice is automatically saved locally. If you need to go back to default se
 
   - Use ! as message to select silent mode (no message) 
 
-_IN NEXT VERSION: ## Roomsize command_
+## Roomsize command
 
-_* **/roomsize** (players) to set maximum players per room  (between 2 and 20) in Chat Search for normal and hybrid rooms_
+_IN NEXT VERSION: * **/roomsize** (players) to set maximum players per room  (between 2 and 20) in Chat Search for normal and hybrid rooms_
 
   _By defaut, it is 20. If you prefer to see all players on an unique screen in normal and hybrid rooms, choose a value between 2 and 10._
 
