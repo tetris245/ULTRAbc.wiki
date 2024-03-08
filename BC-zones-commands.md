@@ -24,7 +24,7 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
    Important: if you explore a specific level and want to try another level, first logout/login before using /ggts command again.
 
-* **/keydeposit** (hours) to keep your keys safe in the vault. More than 7 days (168 hours) is possible.
+* **/keydeposit** (hours) to keep your keys safe in the vault. It must be at least one hour. More than 7 days (168 hours) is possible.
 
 * **/mission** (mission) to go to infiltration room and force a specific mission
 
@@ -32,8 +32,8 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
   Full random mission with random.
 
-* **/prison** (minutes) to stay in Pandora prison for a specified time. More than 60 minutes is possible.
+* **/prison** (minutes) to stay in Pandora prison for a specified time. It must be at least one minute. More than 60 minutes is possible.
 
 * **/store** to leave chatroom and go to store. You will be able to see and buy hidden items.
  
-* **/timercell** (minutes) to stay in the isolation cell. More than 60 minutes is possible.
+* **/timercell** (minutes) to stay in the isolation cell. It must be at least one minute. More than 60 minutes is possible.
