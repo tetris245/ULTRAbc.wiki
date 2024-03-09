@@ -58,6 +58,10 @@ _IN NEXT VERSION: * **/roomsize** (players) to set maximum players per room  (be
 
   _The rooms that don't respect this maximum will not be displayed in Chat Search, with exception for the full map rooms._
 
+_* **/roomtype** (type) to set the room type you want so see in Chat Search_
+
+  _Type is a number between 0 and 3: 0 = all room types - 1 = normal rooms - 2 = hybrid rooms - 3 = map rooms_
+
 ## Uset command
 
 * **/uset** (setting) to toggle a specific UBC setting
