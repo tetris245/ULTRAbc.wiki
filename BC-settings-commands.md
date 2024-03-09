@@ -52,7 +52,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
 ## Roomsize command
 
-_IN NEXT VERSION: * **/roomsize** (players) to set maximum players per room  (between 2 and 20) in Chat Search for normal and hybrid rooms_
+_IN NEXT VERSION: * **/roomsize** (players) to set maximum players (between 2 and 20) per room in Chat Search for normal and hybrid rooms_
 
   _By defaut, it is 20. If you prefer to see all players on an unique screen, choose a value between 2 and 10._
 
@@ -60,7 +60,7 @@ _IN NEXT VERSION: * **/roomsize** (players) to set maximum players per room  (be
 
 _* **/roomtype** (type) to set the room type you want so see in Chat Search_
 
-  _Type is a number between 0 and 3: 0 = all room types - 1 = normal rooms - 2 = hybrid rooms - 3 = map rooms_
+  _type is a number between 0 and 3: 0 = all room types - 1 = normal rooms - 2 = hybrid rooms - 3 = map rooms_
 
 ## Uset command
 
