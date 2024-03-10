@@ -12,6 +12,8 @@ Several commands can give info about current settings or features of other add-o
 
   - A MBS wheel of fortune with custom options - in this case, the list of custom options is displayed
 
+  _IN NEXT VERSION: In all cases, it also gives info about UBC using and Uwall status, so you know if you can try the spin command or not_
+
 * **/xstatus** (add-on) to display current status of main settings for a specific add-on
 
   Available options:
