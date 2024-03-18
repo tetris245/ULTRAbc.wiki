@@ -29,11 +29,11 @@ Notes:
 
 * If the target has enabled the Uwall protection, the following commands will not be executed and you will be informed about that: 
 
-  clothes - hint - _IN NEXT VERSION: invisible_ - itemcolor - lock - naked - outfit (all load and save options) -
+  clothes - hint - invisible - itemcolor - lock - naked - outfit (all load and save options) -
 
   pet - pose2 - randomize - restrain - safeworditem - sleep - solidity - spin - totalrelease - 
 
-  underwear - unlock - untie - _IN NEXT VERSION: visible_ - wrobe
+  underwear - unlock - untie - visible - wrobe
 
 
 ## About Uwall
