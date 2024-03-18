@@ -58,7 +58,7 @@ Several commands give extra features in the chat room.
 
 * **/maproom** to give infos about location of players in current mapped chat room
 
-   _IN NEXT VERSION: In all cases, it also gives info about UBC using and Uwall status_
+   In all cases, it also gives info about UBC using and Uwall status
 
 * **/mapx** (y-position) to change your X coordinate in the map
 
