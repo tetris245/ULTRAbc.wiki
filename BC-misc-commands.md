@@ -15,7 +15,7 @@
 
     Commands from other add-ons (for example FBC - https://sidiousious.gitlab.io/bce/) can also be displayed in this list.
 
-_IN NEXT VERSION: * **/uroom** to dispay infos about UBC users and Uwall protection in current room_
+* **/uroom** to dispay infos about UBC users and Uwall protection in current room
 
 * **/ustatus** to display current status of main UBC settings - see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands). 
 
