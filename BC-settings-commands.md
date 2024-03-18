@@ -34,9 +34,9 @@ Your choice is automatically saved locally. If you need to go back to default se
 
   Available options for commands used
 
-  - on yourself: clothes, _IN NEXT VERSION: invisible_, lock, naked, pet, randomize, restrain, solidity, totalrelease, underwear, unlock, untie, _IN NEXT VERSION: visible_
+  - on yourself: clothes, invisible, lock, naked, pet, randomize, restrain, solidity, totalrelease, underwear, unlock, untie, visible
 
-  - on other players: tclothes, _IN NEXT VERSION: tinvisible_, tlock, tnaked, tpet, trandomize, trestrain, tsolidity, ttotalrelease, tunderwear, tunlock, tuntie, _IN NEXT VERSION: tvisible_
+  - on other players: tclothes, tinvisible, tlock, tnaked, tpet, trandomize, trestrain, tsolidity, ttotalrelease, tunderwear, tunlock, tuntie, tvisible
 
   When writing your message, don't forget that your name or nickname will be added before the message.
 
@@ -50,17 +50,17 @@ Your choice is automatically saved locally. If you need to go back to default se
 
   - Use ! as message to select silent mode (no message) 
 
-## Roomsize command
+## Room commands
 
-_IN NEXT VERSION: * **/roomsize** (players) to set maximum players (between 2 and 20) per room in Chat Search for normal and hybrid rooms_
+* **/roomsize** (players) to set maximum players (between 2 and 20) per room in Chat Search for normal and hybrid rooms_
 
-  _By defaut, it is 20. If you prefer to see all players on an unique screen, choose a value between 2 and 10._
+  By defaut, it is 20. If you prefer to see all players on an unique screen, choose a value between 2 and 10.
 
-  _The rooms that don't respect this maximum will not be displayed in Chat Search, with exception for the full map rooms._
+  The rooms that don't respect this maximum will not be displayed in Chat Search, with exception for the full map rooms.
 
-_* **/roomtype** (type) to set the room type you want to see in Chat Search_
+* **/roomtype** (type) to set the room type you want to see in Chat Search
 
-  _type is a number between 0 and 3: 0 = all room types - 1 = normal rooms - 2 = hybrid rooms - 3 = map rooms_
+  type is a number between 0 and 3: 0 = all room types - 1 = normal rooms - 2 = hybrid rooms - 3 = map rooms
 
 ## Uset command
 
@@ -118,7 +118,7 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto Alternative Support for OOC Mode** by allowing to use a comma to start a message. The comma is converted into a bracket and another bracket is added at the end of your message.
 
-_IN NEXT VERSION: * **Auto Better Chat Search** by addition of room types buttons in Chat Search_
+* **Auto Better Chat Search** by addition of room types buttons in Chat Search
 
 * **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall, Chat Search and Friendlist, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
 
