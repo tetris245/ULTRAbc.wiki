@@ -68,17 +68,27 @@ Your choice is automatically saved locally. If you need to go back to default se
 
    Available options: 
 
-     - autojoin to enable/disable Auto-Join feature to enter a full room as soon as it is possible
+     - _autojoin_ to enable/disable Auto-Join feature to enter a full room as soon as it is possible
 
        When enabled, this feature is activated when you click on a chat room, even when the room is full.
 
-     - exitmode to toggle between fast exit and slow exit for the OUT button in the chat room
+     - _doubletalk_ to enable/disable the double talk (and whisper) mode
 
-     - fullseed to enable/disable full solution for intricate and high security locks
+       When enabled, babytalk or gagtalk is displayed as an action with both versions of message
 
-     - highfame to enable/disable the high fame mode in Bondage Club Card Game
+       The 'permanent' garbling level needs to be set with the talk command (also without any gag!)
 
-     - hotkeys to enable/disable hotkeys on numeric pad:
+       if you want to base the garbling level on your current situation, use /talk -2 each time there are changes (or the RGL button)
+
+       More info in [BC talking commands](https://github.com/tetris245/ULTRAbc/wiki/BC-talking-commands).
+
+     - _exitmode_ to toggle between fast exit and slow exit for the OUT button in the chat room
+
+     - _fullseed_ to enable/disable full solution for intricate and high security locks
+
+     - _highfame_ to enable/disable the high fame mode in Bondage Club Card Game
+
+     - _hotkeys_ to enable/disable hotkeys on numeric pad:
 
        Numpad Divide (/) = fast leave - corresponds to the /quit command, but without a specific optional text
 
@@ -86,25 +96,25 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        More info about the corresponding commands in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
 
-     - magiccheat to enable/disable cheat mode in Bondage Brawl and Magic School
+     - _magiccheat_ to enable/disable cheat mode in Bondage Brawl and Magic School
 
-     - nowhisper to enable/disable the no-whisper mode
+     - _nowhisper_ to enable/disable the no-whisper mode
 
-     - npcpunish to enable/disable NPC punishments, no matter your game difficulty
+     - _npcpunish_ to enable/disable NPC punishments, no matter your game difficulty
 
-     - outbuttons to display + enable / hide + disable the OUT buttons in chat room, Pandora prison, photographic room and timer cell
+     - _outbuttons_ to display + enable / hide + disable the OUT buttons in chat room, Pandora prison, photographic room and timer cell
 
        It corresponds to the /quit command, but without a specific optional text
 
        More info about the corresponding command in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
 
-     - rglbuttons to display + enable / hide + disable the RGL (Real Garbling Level) in chat room
+     - _rglbuttons_ to display + enable / hide + disable the RGL (Real Garbling Level) in chat room
 
-       It corresponds to the /talk -2 command, and is especially useful in the 'double talk' mode.
+       It corresponds to the /talk -2 command, and is especially useful in the double talk (and whisper) mode.
 
        More info about the corresponding command in [BC talking commands](https://github.com/tetris245/ULTRAbc/wiki/BC-talking-commands).
 
-     - sosbuttons to display + enable / hide + disable the emergency buttons (FREE) in chat room, Pandora prison, photographic room and timer cell
+     - _sosbuttons_ to display + enable / hide + disable the emergency buttons (FREE) in chat room, Pandora prison, photographic room and timer cell
 
        It corresponds to the /totalrelease command, but only for yourself
 
@@ -112,7 +122,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        The default message in chat rooms for the FREE button can be replaced by a custom message or an absence of message) - see the /message command 
  
-   For the Moaner settings, see the /moaner command in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
+   **For the Moaner settings, see the /moaner command** in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
 
 ## Automatic features
 
