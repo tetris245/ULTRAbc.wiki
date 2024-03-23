@@ -94,22 +94,24 @@ Your choice is automatically saved locally. If you need to go back to default se
 
      - outbuttons to display + enable / hide + disable the OUT buttons in chat room, Pandora prison, photographic room and timer cell
 
-       The position of the OUT button in a chat room is different according the room uses the map feature or not.
-
        It corresponds to the /quit command, but without a specific optional text
 
        More info about the corresponding command in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
 
-     - sosbuttons to display + enable / hide + disable the emergency buttons (FREE) in chat room, Pandora prison, photographic room and timer cell
+     - rglbuttons to display + enable / hide + disable the RGL (Real Garbling Level) in chat room
 
-       The position of the FREE button in a chat room is different according the room uses the map feature or not.
+       It corresponds to the /talk -2 command, and is especially useful in the 'double talk' mode.
+
+       More info about the corresponding command in [BC talking commands](https://github.com/tetris245/ULTRAbc/wiki/BC-talking-commands).
+
+     - sosbuttons to display + enable / hide + disable the emergency buttons (FREE) in chat room, Pandora prison, photographic room and timer cell
 
        It corresponds to the /totalrelease command, but only for yourself
 
        More info about the corresponding command in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
 
        The default message in chat rooms for the FREE button can be replaced by a custom message or an absence of message) - see the /message command 
-
+ 
    For the Moaner settings, see the /moaner command in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
 
 ## Automatic features
