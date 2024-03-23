@@ -8,10 +8,15 @@ Note that the different garbling commands have as effect that your messages are 
 
 * **/gtalk** (talkmode) (stuffhere) to speak once in gag talk 
 
-   Talkmode is a number between 1 and 9:
-   - 1 very light gag talk - 2 light gag talk - 3 easy gag talk - 4 normal gag talk 
-   - 5 medium gag talk - 6 heavy gag talk - 7 very heavy gag talk - 8 total gag talk
-   - 9 real gag talk (the gaglevel is based on worn items)
+   Talkmode is a number between 0 and 9:
+
+   - 0 real gag talk with garbling level based on the currently worn gags and other items restraining talking (including LSCG collar and spells)
+   - 1 almost no gag talk
+   - 2 very light gag talk - 3 light gag talk - 4 easy gag talk - 5 normal gag talk 
+   - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
+   
+    (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103)
+   
 
 * **/murmur** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target.
 
@@ -49,14 +54,20 @@ Note that the different garbling commands have as effect that your messages are 
 
 * **/talk** (talkmode) to enable a specific talk or whisper mode, no matter you are gagged or not.
 
-  Talkmode is a number between -1 and 9:
+  Talkmode is a number between -2 and 9:
 
-  - -1 baby talk - 0 normal talk - 1 very light gag talk - 2 light gag talk - 3 easy gag talk
-  - 4 normal gag talk - 5 medium gag talk - 6 heavy gag talk - 7 very heavy gag talk - 8 total gag talk
-  - 9 real gag talk (the gaglevel is based on worn items) 
+  - -2 real gag talk with garbling level based on the currently worn gags and other items restraining talking (including LSCG collar and spells)
+  - -1 baby talk
+  - 0 normal talk
+  - 1 almost no gag talk - 2 very light gag talk - 3 light gag talk - 4 easy gag talk
+  - 5 normal gag talk - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
+   
+   (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103)
 
-   Notes:
+   Notes about the /talk -2 command:
 
-  - The /talk 9 command needs to be used again when gagging items have been added or removed.
+  - It needs to be used again when gagging items have been added or removed.
 
-  - The effect will be doubled in real baby talk (but not in real baby whispers) when using /talk 9.
+  - For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level after a change in your gagging items.
+
+  - The effect will be doubled in real baby talk (but not in real baby whispers) when using this command
