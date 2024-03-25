@@ -82,6 +82,8 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        More info in [BC talking commands](https://github.com/tetris245/ULTRAbc/wiki/BC-talking-commands).
 
+       Note: If you like moans, it is recommended to use the Moaner, included in UBC. There are other mods to produce moans, but **only the Moaner works correctly in UBC double talk mode** - all info in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands) 
+
      - _exitmode_ to toggle between fast exit and slow exit for the OUT button in the chat room
 
      - _fullseed_ to enable/disable full solution for intricate and high security locks
