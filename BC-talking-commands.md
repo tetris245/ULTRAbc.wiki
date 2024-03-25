@@ -6,7 +6,7 @@ Note that the different garbling commands have as effect that your messages are 
 
 * **/btalk** (stuffhere) to speak once as a baby 
 
-* **/gtalk** (talkmode) (stuffhere) to speak once in gag talk 
+* **/gtalk** (talkmode) (stuffhere) to speak once in gag talk. If you are gagged, only higher garbling levels to the level produced by the gag can become effective this way.
 
    Talkmode is a number between 0 and 9:
 
@@ -52,7 +52,7 @@ Note that the different garbling commands have as effect that your messages are 
 
   - 0 no stuttering - 1 light stuttering - 2 normal stuttering - 3 heavy stuttering - 4 total stuttering
 
-* **/talk** (talkmode) to enable a specific talk or whisper mode, no matter you are gagged or not.
+* **/talk** (talkmode) to enable a specific talk or whisper mode, no matter you are gagged or not. If you are gagged, only higher garbling levels to the level produced by the gag can become effective this way.
 
   Talkmode is a number between -2 and 9:
 
