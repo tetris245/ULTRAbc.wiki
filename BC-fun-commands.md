@@ -75,7 +75,7 @@ This command generally requires one or two parameters:
 * **/moaner profile** to display the profiles help
 * **/moaner profile** (profilename) to select a moaning profile (7 profiles are available: default, dog, fox, mouse, neko, pig, wildfox)
 
-It is also possible to only partially use this script:
+It is also possible to only partially use this script with these options (all enabled by default, except xvibe):
 
 * **/moaner orgasm** to toggle moans when you cum
 
