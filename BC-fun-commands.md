@@ -58,7 +58,7 @@ Several commands are related to fun, pain and pleasure:
 
 The moaner command corresponds to a script written by Myrhanda and maintained by Kimei - see https://github.com/kimei-nishimura/moaner Thanks for the permission :) - This script applies moans in your chat when you're horny and stimulated. It also makes you moan when you're made to orgasm, whatever you want to be discreet or not. 
 
-Note: There are other mods to produce moans. **Only the Moaner works correctly in UBC double talk mode** - info about this mode: see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands) 
+Note: There are other mods to produce moans. **Only the Moaner works correctly in UBC double talk mode** - info about this mode: see the /uset doubletalk command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands) 
 
 The Moaner is diabled by default. It will use a default moan profile if you don't select another profile. 
 
