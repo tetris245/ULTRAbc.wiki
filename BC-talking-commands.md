@@ -1,6 +1,8 @@
 Several commands are related to talking or whispering.
 
-Note that the different garbling commands have as effect that your messages are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool. However, you can use the double talk mode - info about this mode: see the /uset doubletalk command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
+Note that the different garbling commands have as effect that your messages are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool. 
+
+However, you can use the double talk mode - info about this mode: see the /uset doubletalk command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
 
 ## Temporary commands
 
