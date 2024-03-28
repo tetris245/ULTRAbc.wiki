@@ -1,6 +1,6 @@
 Several commands are related to talking or whispering.
 
-Note that the different garbling commands have as effect that your messages are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool.
+Note that the different garbling commands have as effect that your messages are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool. However, you can use the double talk mode 
 
 ## Temporary commands
 
@@ -45,6 +45,8 @@ Note that the different garbling commands have as effect that your messages are 
   - this command can trigger a BCX warning. Just ignore it (close the breaking message)!
 
 * **/moaner** to apply specific moans when you're horny and stimulated. More info in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
+
+   Note: If you like moans, it is recommended to use the Moaner, included in UBC. There are other mods to produce moans, but **only the Moaner works correctly in UBC double talk mode** - info about this mode: see the /uset doubletalk command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
 
 * **/stutter** (stuttermode) to force a specified stuttering mode to talk or whisper, no matter you are vibed or not.
  
