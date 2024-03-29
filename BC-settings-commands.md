@@ -84,7 +84,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        If you like moans, it is recommended to use the Moaner, included in UBC. There are other mods to produce moans, but **only the Moaner works correctly in UBC double talk mode** - all info in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands) 
 
-       The 'double talk' mode is not supported by the /w and /whisper commands. Use the click under the character or the UBC /murmur command.
+       The 'double talk' mode is not supported by the standard /whisper and FBC /w commands. Use the click under the character or the UBC /murmur command.
 
      - _exitmode_ to toggle between fast exit and slow exit for the OUT button in the chat room
 
