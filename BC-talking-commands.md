@@ -20,9 +20,9 @@ However, you can use the double talk mode - info about this mode: see the /uset 
     (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103)
    
 
-* **/murmur** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target.
+* **/murmur** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target. 
 
-  When the no-whisper mode is enabled - see /uset nowhisper command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands) - the whisper command is not executed.
+  Contrary to the standard /whisper and FBC /w commands, the /murmur command supports the  'double talk' mode.  When the no-whisper mode is enabled, the /murmur command is not executed. For more info, see /uset command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
 
 * **/s1** (stuffhere) to speak once in light stuttering mode
 
