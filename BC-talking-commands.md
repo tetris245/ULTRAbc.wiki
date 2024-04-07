@@ -79,8 +79,8 @@ Note that the different garbling commands have as effect that your messages and 
 
    Notes about the /talk -2 command:
 
-  - It needs to be used again when gagging items have been added or removed.
+  - It needs to be used again when gagging items or spells have been added or removed.
 
-  - For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level after a change in your gagging items.
+  - For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level after a change in your gagging predicament.
 
-  - The effect will be doubled in real baby talk (but not in real baby whispers) when using this command
+  - The effect will be doubled in real baby talk (but not in real baby whispers) when using this command.
