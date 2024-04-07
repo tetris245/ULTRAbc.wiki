@@ -76,15 +76,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        When enabled, babytalk or gagtalk is displayed as an action with both versions of message
 
-       The 'permanent' garbling level needs to be set with the talk command (also without any gag!)
-
-       if you want to base the garbling level on your current situation, use /talk -2 each time there are changes (or the RGL button)
-
        More info in [BC talking commands](https://github.com/tetris245/ULTRAbc/wiki/BC-talking-commands).
-
-       If you like moans, it is recommended to use the Moaner, included in UBC. There are other mods to produce moans, but **only the Moaner works correctly in UBC double talk mode** - all info in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands) 
-
-       The 'double talk' mode is not supported by the standard /whisper and FBC /w commands. Use the click under the character or the UBC /murmur command.
 
      - _exitmode_ to toggle between fast exit and slow exit for the OUT button in the chat room
 
