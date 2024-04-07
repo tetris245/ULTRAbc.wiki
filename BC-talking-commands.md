@@ -4,7 +4,7 @@ Note that the different garbling commands have as effect that your messages and 
 
 ## Double talk (and whisper) mode
 
-   To switch betwen normal and double modes, use the command **/uset doubletalk**. When enabled, babytalk or gagtalk is displayed as an action with both versions of message or whisper.
+   To switch betwen normal and double modes, use the command **/uset doubletalk**. When the double mode is enabled, babytalk or gagtalk is displayed as an action with both versions of message or whisper.
 
    The 'permanent' garbling level needs to be set with the **/talk** command (see below). It is recommended to base the garbling level on your current situation, use therefore **/talk -2** or the RGL button every time there are changes with items or spells that restrain talking.
 
