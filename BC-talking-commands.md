@@ -1,8 +1,17 @@
 Several commands are related to talking or whispering.
 
-Note that the different garbling commands have as effect that your messages are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool. 
+Note that the different garbling commands have as effect that your messages and whispers are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool. However, you can use the double talk (and whisper) mode.
 
-However, you can use the double talk mode - info about this mode: see the /uset doubletalk command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
+## Double talk (and whisper) mode
+
+   To switch betwen normal and double modes, use the command **/uset doubletalk**. When enabled, babytalk or gagtalk is displayed as an action with both versions of message or whisper.
+
+   The 'permanent' garbling level needs to be set with the **/talk** command (see below). It is recommended to base the garbling level on your current situation, use therefore **/talk -2** or the RGL button every time there are changes with items or spells that restrain talking.
+
+   The 'double talk' mode is not supported by the standard /whisper and FBC /w commands. Use the click under the character or the UBC **/murmur** command (see below).
+
+   If you like moans, it is recommended to use the Moaner, included in UBC. There are other mods to produce moans, but **only the Moaner works correctly in UBC double talk mode** - all info in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands) 
+
 
 ## Temporary commands
 
