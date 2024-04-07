@@ -1,5 +1,6 @@
 Several commands are related to animations in the game or game background:
 
+## Backgroud commands
 
 * **/bg1** to extend the list of backgrounds that can be used to create or change a chat room in the main part of the game. It includes the asylum backgrounds and many hidden backgrounds such as the Pandora backgrounds. However, the Platform backgrounds can't be used with this command.
 
@@ -25,6 +26,27 @@ Several commands are related to animations in the game or game background:
 
   You need to be administrator of the chat room to use this command.
 
+## Pose2 command
+
+* **/pose2** (posehere) (target) to change the pose of any player
+
+  This command is also used for a series of poses with the exercise option. Some poses can be used only on yourself.
+
+  Availables poses are:
+  - armsfree, belly, boxtied, cuffed, elbowtied, kneel1, kneel2, legsclosed, legsopen
+  - pet, spreadarms1, spreadarms2, spreadeagle1, spreadeagle2, spreadlegs, stand, suspension, tapedhands
+  - Only on yourself: exercise, jump, roof
+
+  Tips:
+  - Use /pose2 reset (target) to go back to neutral pose - if it fails on yourself when FBC ie enabled, use /pose baseupper
+  - To leave the roof pose, use first /pose2 jump, then /pose2 reset (or /pose baseupper if FBC is enabled)
+
+   Note: Many poses are based and/or inspired by the FBC add-on https://sidiousious.gitlab.io/bce/ - the name pose2 has been choosen to avoid conflict with this add-on. 
+
+
+
+## Visual commands
+
 * **/blur** (blurlevel) to force a specific global blur level, without need to be blindfolded
 
    Blurlevel is a number between 0 and 4:
@@ -42,21 +64,6 @@ Several commands are related to animations in the game or game background:
   - eyes
   - hair
   - reset or stop to stop the animation - note: the color does not back to its default value.
-
-* **/pose2** (posehere) (target) to change the pose of any player
-
-  This command is also used for a series of poses with the exercise option. Some poses can be used only on yourself.
-
-  Availables poses are:
-  - armsfree, belly, boxtied, cuffed, elbowtied, kneel1, kneel2, legsclosed, legsopen
-  - pet, spreadarms1, spreadarms2, spreadeagle1, spreadeagle2, spreadlegs, stand, suspension, tapedhands
-  - Only on yourself: exercise, jump, roof
-
-  Tips:
-  - Use /pose2 reset (target) to go back to neutral pose - if it fails on yourself when FBC ie enabled, use /pose baseupper
-  - To leave the roof pose, use first /pose2 jump, then /pose2 reset (or /pose baseupper if FBC is enabled)
-
-   Note: Many poses are based and/or inspired by the FBC add-on https://sidiousious.gitlab.io/bce/ - the name pose2 has been choosen to avoid conflict with this add-on. 
 
 * **/see** (visionmode) (blurlevel) to force a specified vision mode and optionally a blur effect level, no matter you have items that make you blind or not, or your settings for the blur effect.
 
