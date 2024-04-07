@@ -79,6 +79,8 @@ Note that the different garbling commands have as effect that your messages and 
 
    Notes about the /talk -2 command:
 
+  - It is recommended in double talk (and whisper) mode, but can also be used in normal mode (like any other option or command related to talking).
+
   - It needs to be used again when gagging items or spells have been added or removed.
 
   - For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level after a change in your gagging predicament.
