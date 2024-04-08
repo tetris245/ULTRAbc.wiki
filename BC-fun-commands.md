@@ -85,7 +85,7 @@ It is also possible to only partially use this script with these options (all en
 
 * **/moaner tickle** to toggle moans when you are tickled
 
-* **/moaner vibe** to toggle moans when your vibes settings change (also when fingered, fisted, masturbated, or when your ears are caressed, kissed, licked, nibbled)
+* **/moaner vibe** to toggle moans when your vibes settings change (also when fingered, fisted, masturbated, or when your ears are caressed, kissed, licked, nibbled - _IN NEXT VERSION: also when using LSCG aphrodisiac injector, drink, respirator_)
 
 * **/moaner xvibe** to toggle moans when vibes settings of other players change (the only condition is an arousal level higher or equal to 10)
 
