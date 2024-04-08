@@ -73,3 +73,25 @@ Several commands allow to increase your stats in the game, the changes can be ch
   - ladyluck, littleone, magician, magus, maid, majesticalicorn, masterkidnapper, mistress, mole,
   - nawashi, nurse, operative, oracle, patient, permanentpatient, patron, puppy, sage, shiningunicorn
   - sorcerer, succubus, superspy, switch, warlock, warmbloodhorse, wildmustang, wizard, witch
+
+_IN NEXT VERSION: Will be replaced by the /title1 and /title2 commands_
+
+_* **/title1**  to choose a new title (from A to K) without using the title menu. The change can be checked in your profile._
+
+_This command also changes required parameters to get the specified title._
+
+_Available titles:_
+  _- agent, alien, angel, baby, bondage baby, bondage maid, brat, bunny, captain, clubslave, coldbloodhorse_
+  _- collegestudent, concubus, demon, diaperlover, doctor, doll, drone, duchess, duke, escapedpatient_
+  _- farmhorse, femboy, flyingpegasus, foal, foxy, goodboy, goodone, goodgirl, goodslave, goodslaveboy_
+  _- goodslavegirl, headmaid,hotbloodhorse, houdini, incubus, infiltrator, kidnapper, kitten_
+
+_* **/title2**  to choose a new title (from L to Z) without using the title menu. The change can be checked in your profile._
+
+_This command also changes required parameters to get the specified title._
+
+_Available titles:_
+  _- ladyluck, liege, littleone, lordfortune, magician, magus, maid, majesticalicorn, majesty, master_
+  _- masterkidnapper, missy, mistree, mistress, mole, nawashi, nurse, operative, oracle, patient, patron_
+  _- permanentpatient, pet, prince, princess, puppy, sage, shiningunicorn, sissy, sorcerer_
+  _- succubus, superspy, switch, tomboy, warmbloodhorse, warlock, wildmustang, witch, wizard_
