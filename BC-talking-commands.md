@@ -64,7 +64,7 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
 
 * **/moaner** to apply specific moans when you're horny and stimulated. More info in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
 
-   Note: If you like moans, it is recommended to use the Moaner, included in UBC. There are other mods to produce moans, but **only the Moaner works correctly in UBC double talk mode** - info about this mode: see the /uset doubletalk command in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
+   Note: If you like moans, it is recommended to use the Moaner, included in UBC. There are other mods to produce moans, but **only the Moaner works correctly in UBC double talk mode**.
 
 * **/stutter** (stuttermode) to force a specified stuttering mode to talk or whisper, no matter you are vibed or not.
  
