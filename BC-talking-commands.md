@@ -2,6 +2,12 @@ Several commands are related to talking or whispering.
 
 Note that the different garbling commands have as effect that your messages and whispers are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool. However, you can use the double talk (and whisper) mode.
 
+_IN NEXT VERSION: ## Doll talk (and whisper) mode_
+
+   _Use the **/uset dolltalk** command to enable/disable this mode._
+
+   _When enabled, maximum 5 words by message or whisper, and you can't use words with more than 6 characters_
+ 
 ## Double talk (and whisper) mode
 
    To switch betwen normal and double modes, use the command **/uset doubletalk**. When the double mode is enabled, babytalk or gagtalk is displayed as an action with both versions of message or whisper.
