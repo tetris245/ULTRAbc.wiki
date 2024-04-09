@@ -6,7 +6,7 @@ Note that the different garbling commands have as effect that your messages and 
 
    To switch betwen normal and double modes, use the command **/uset doubletalk**. When the double mode is enabled, babytalk or gagtalk is displayed as an action with both versions of message or whisper.
 
-   The 'permanent' garbling level needs to be set with the **/talk** command (see below). It is recommended to base the garbling level on your current situation, use therefore **/talk -2** or the RGL (Real Garbling Level) button every time there are changes with items or spells that restrain talking.
+   The 'permanent' garbling level needs to be set with the **/talk** command (see below). It is recommended to base the garbling level on your current situation, use therefore **/talk -2** or the RGL (Real Garbling Level) button every time there are changes with items or spells that restrain or prevent talking.
 
    The 'double talk' mode is not supported by the standard /whisper and FBC /w commands. Use the click under the character or the UBC **/murmur** command (see below).
 
