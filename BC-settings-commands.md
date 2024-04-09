@@ -72,7 +72,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        When enabled, this feature is activated when you click on a chat room, even when the room is full.
 
-     - _IN NEXT VERSION: _doubletalk_ to enable/disable the doll talk (and whisper) mode_
+     - _IN NEXT VERSION: _dolltalk_ to enable/disable the doll talk (and whisper) mode_
 
        _When enabled, maximum 5 words by message or whisper, and you can't use words with more than 6 characters_
 
