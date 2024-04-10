@@ -134,6 +134,8 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall, Chat Search and Friendlist, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
 
+* **Auto Extension of Emotes to Whispers** (messages starting with * or **). If you are in whisper mode, you need to first leave this mode if you want to send an emote as normal talk.
+
 * **Auto Extra Buttons in Main Hall** to access changelog and wiki on github
 
 * **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
