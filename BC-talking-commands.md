@@ -8,7 +8,7 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
 
    _When enabled, maximum 5 words by message or whisper, and you can't use words with more than 6 characters._
 
-   _The respect of these rules is checked in the original version of your message, before its altering by stuttering, the Moaner, babytalk, gagtalk or double talk mode._
+   _The respect of these rules is checked in the original version of your message or whisper, before its altering by stuttering, the Moaner, babytalk, gagtalk or double talk mode._
  
 ## Double talk (and whisper) mode
 
