@@ -86,7 +86,7 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
   - 1 almost no gag talk - 2 very light gag talk - 3 light gag talk - 4 easy gag talk
   - 5 normal gag talk - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
    
-   (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103)
+   (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103) - This garbling level will be applied in all cases, even if you are in rp difficulty and have checked the case to ignore garbling.
 
    Notes about the /talk -2 command:
 
