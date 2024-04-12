@@ -28,7 +28,9 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
 
 * **/btalk** (stuffhere) to speak once as a baby 
 
-* **/gtalk** (talkmode) (stuffhere) to speak once in gag talk. If you are gagged, only higher garbling levels to the level produced by the gag can become effective this way.
+* **/gtalk** (talkmode) (stuffhere) to speak once in gag talk. 
+
+   If you are gagged, only higher garbling levels to the level produced by the gag can become effective this way. The garbling level will be applied in all cases, even if you are in rp difficulty and have checked the case to ignore garbling.
 
    Talkmode is a number between 0 and 9:
 
@@ -76,7 +78,9 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
 
   - 0 no stuttering - 1 light stuttering - 2 normal stuttering - 3 heavy stuttering - 4 total stuttering
 
-* **/talk** (talkmode) to enable a specific talk or whisper mode, no matter you are gagged or not. If you are gagged, only higher garbling levels to the level produced by the gag can become effective this way.
+* **/talk** (talkmode) to enable a specific talk or whisper mode, no matter you are gagged or not. 
+
+   If you are gagged, only higher garbling levels to the level produced by the gag can become effective this way. The garbling level will be applied in all cases, even if you are in rp difficulty and have checked the case to ignore garbling.
 
   Talkmode is a number between -2 and 9:
 
@@ -86,7 +90,7 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
   - 1 almost no gag talk - 2 very light gag talk - 3 light gag talk - 4 easy gag talk
   - 5 normal gag talk - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
    
-   (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103) - This garbling level will be applied in all cases, even if you are in rp difficulty and have checked the case to ignore garbling.
+   (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103) 
 
    Notes about the /talk -2 command:
 
