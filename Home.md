@@ -4,7 +4,7 @@ For any inquiries, join https://discord.gg/JUvYfSpCmN
 
 ## Commands and features
 
-Most of ULTRAbc features are controlled by commands that you can use only in a chat room.
+Most ULTRAbc features are controlled by commands that you can use only in a chat room.
 
 Type first **/uhelp** to get the complete list of available help categories, then explore the categories!
 
