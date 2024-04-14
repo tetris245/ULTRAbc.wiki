@@ -100,8 +100,6 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
 
   - It needs to be used again when gagging items or spells have been added or removed
 
-  - Special case: if you use the alternative MBS garbling and are in normal mode, you need also to use it when you switch to whispers or go back to public messages
-
   - For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level
 
   - The effect will be doubled in real baby talk (but not in real baby whispers) when using this command.
