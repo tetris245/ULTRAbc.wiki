@@ -24,6 +24,17 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
 
    Note: There is also a toggle command for the RGL button: **/uset rglbuttons**
 
+## RGL button and talk -2 command
+
+   In normal talk mode, their using is only required to garble the whispers
+
+   In double talk mode, their using is mandatory to garble messages and whispers
+
+   They need to be used again when gagging items or spells have been added or removed
+
+   For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level
+
+   
 ## Temporary commands
 
 * **/btalk** (stuffhere) to speak once as a baby 
@@ -91,15 +102,3 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
   - 5 normal gag talk - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
    
    (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103) 
-
-  **Notes about the /talk -2 command and the RGL button**
-
-  - In normal talk mode, its using is only required to garble the whispers
-
-  - In double talk mode, its using is mandatory to garble messages and whispers
-
-  - It needs to be used again when gagging items or spells have been added or removed
-
-  - For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level
-
-  - The effect will be doubled in real baby talk (but not in real baby whispers) when using this command.
