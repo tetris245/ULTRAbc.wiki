@@ -92,7 +92,7 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
    
    (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103) 
 
-   Notes about the /talk -2 command and the RGL button
+  ** Notes about the /talk -2 command and the RGL button**
 
   - In normal talk mode, its using is only required to garble the whispers
 
