@@ -92,12 +92,16 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
    
    (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103) 
 
-   Notes about the /talk -2 command:
+   Notes about the /talk -2 command and the RGL button
 
-  - It is recommended in double talk (and whisper) mode, but can also be used in normal mode (like any other option or command related to talking).
+  - In normal talk mode, its using is only required to garble the whispers
 
-  - It needs to be used again when gagging items or spells have been added or removed.
+  - In double talk mode, its using is mandatory to garble messages and whispers
 
-  - For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level after a change in your gagging predicament.
+  - It needs to be used again when gagging items or spells have been added or removed
+
+  - Special case: if you use the alternative MBS garbling and are in normal mode, you need also to use it when you switch to whispers or go back to public messages
+
+  - For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level
 
   - The effect will be doubled in real baby talk (but not in real baby whispers) when using this command.
