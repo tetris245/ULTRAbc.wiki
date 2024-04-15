@@ -36,37 +36,6 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
 
    For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level.
 
-   
-## Temporary commands
-
-* **/btalk** (stuffhere) to speak once as a baby 
-
-* **/gtalk** (talkmode) (stuffhere) to speak once in gag talk. 
-
-   If you are gagged, only higher garbling levels to the level produced by the gag can become effective this way. The garbling level will be applied in all cases, even if you are in rp difficulty and have checked the case to ignore garbling.
-
-   Talkmode is a number between 0 and 9:
-
-   - 0 real gag talk with garbling level based on the currently worn gags and other items restraining talking (including LSCG collar and spells)
-   - 1 almost no gag talk
-   - 2 very light gag talk - 3 light gag talk - 4 easy gag talk - 5 normal gag talk 
-   - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
-   
-    (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103)
-   
-
-* **/murmur** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target. 
-
-  Contrary to the standard /whisper and FBC /w commands, the /murmur command supports the  'double talk' mode.  When the no-whisper mode is enabled, the /murmur command is not executed. For more info, see /uset doubletalk and /uset nowhisper commands in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
-
-* **/s1** (stuffhere) to speak once in light stuttering mode
-
-* **/s2** (stuffhere) to speak once in normal stuttering mode
-
-* **/s3** (stuffhere) to speak once in heavy stuttering mode
-
-* **/s4** (stuffhere) to speak once in total stuttering mode
-
 ## Permanent commands
 
 * **/hear** (hearmode) to force a specified hearing mode, no matter you have items that make you deaf or not.
@@ -104,3 +73,33 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
   - 5 normal gag talk - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
    
    (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103) 
+
+## Temporary commands
+
+* **/btalk** (stuffhere) to speak once as a baby 
+
+* **/gtalk** (talkmode) (stuffhere) to speak once in gag talk. 
+
+   If you are gagged, only higher garbling levels to the level produced by the gag can become effective this way. The garbling level will be applied in all cases, even if you are in rp difficulty and have checked the case to ignore garbling.
+
+   Talkmode is a number between 0 and 9:
+
+   - 0 real gag talk with garbling level based on the currently worn gags and other items restraining talking (including LSCG collar and spells)
+   - 1 almost no gag talk
+   - 2 very light gag talk - 3 light gag talk - 4 easy gag talk - 5 normal gag talk 
+   - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
+   
+    (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103)
+   
+
+* **/murmur** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target. 
+
+  Contrary to the standard /whisper and FBC /w commands, the /murmur command supports the  'double talk' mode.  When the no-whisper mode is enabled, the /murmur command is not executed. For more info, see /uset doubletalk and /uset nowhisper commands in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
+
+* **/s1** (stuffhere) to speak once in light stuttering mode
+
+* **/s2** (stuffhere) to speak once in normal stuttering mode
+
+* **/s3** (stuffhere) to speak once in heavy stuttering mode
+
+* **/s4** (stuffhere) to speak once in total stuttering mode
