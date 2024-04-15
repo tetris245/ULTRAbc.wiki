@@ -26,13 +26,15 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
 
 ## RGL button and talk -2 command
 
-   In normal talk mode, their using is only required to garble the whispers
+   **RGL** means Real Garbling Level. This button and the equivalent command **/talk -2** allows to update in real time your garbling level based on the currently worn gags and other items restraining talking (including LSCG collar and spells).
 
-   In double talk mode, their using is mandatory to garble messages and whispers
+   In normal talk mode, their using is only required to garble the whispers.
 
-   They need to be used again when gagging items or spells have been added or removed
+   In double talk mode, their using is mandatory to garble messages and whispers.
 
-   For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level
+   They need to be used again when gagging items or spells have been added or removed.
+
+   For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level.
 
    
 ## Temporary commands
