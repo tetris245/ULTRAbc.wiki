@@ -11,5 +11,3 @@ Several automatic features are provided by ULTRAbc:
 * **Auto Extra Buttons in Main Hall** to access changelog and wiki on github
 
 * **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
-
-* **Auto More Items Are Craftable** - Contrary to BC, you can also craft the items in ItemMisc. However, only a few extra items such as serving tray can be fully used. For locks and keys, you need to pretend you have a crafted version and rp! Also, don't forget that some items require the ULTRAbc unrestrict mode to be used.
