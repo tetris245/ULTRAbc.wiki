@@ -56,7 +56,7 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
 
 * **/murmur** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target. 
 
-  Contrary to the standard /whisper and FBC /w commands, the /murmur command supports the  'double talk' mode.  When the no-whisper mode is enabled, the /murmur command is not executed. For more info, see /uset doubletalk and /uset nowhisper commands in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
+  Contrary to the standard /whisper and FBC /w commands, the /murmur command supports the  'double talk' mode.  When the no-whisper mode is enabled, the /murmur command is not executed. 
 
 * **/stutter** (stuttermode) to force a specified stuttering mode to talk or whisper, no matter you are vibed or not.
  
