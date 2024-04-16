@@ -36,6 +36,10 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
 
    For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level.
 
+## No-whisper mode
+
+   Use the toggle command **/uset nowhisper** to enable/disable this mode that will prevent you to whisper.
+
 ## Permanent commands
 
 * **/hear** (hearmode) to force a specified hearing mode, no matter you have items that make you deaf or not.
