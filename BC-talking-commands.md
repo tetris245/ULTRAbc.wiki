@@ -54,6 +54,10 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
 
    Note: If you like moans, it is recommended to use the Moaner, included in UBC. There are other mods to produce moans, but **only the Moaner works correctly in UBC double talk mode**.
 
+* **/murmur** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target. 
+
+  Contrary to the standard /whisper and FBC /w commands, the /murmur command supports the  'double talk' mode.  When the no-whisper mode is enabled, the /murmur command is not executed. For more info, see /uset doubletalk and /uset nowhisper commands in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
+
 * **/stutter** (stuttermode) to force a specified stuttering mode to talk or whisper, no matter you are vibed or not.
  
   Stuttermode is a number between 0 and 4:
@@ -90,12 +94,7 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
    - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
    
     (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103)
-   
-
-* **/murmur** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target. 
-
-  Contrary to the standard /whisper and FBC /w commands, the /murmur command supports the  'double talk' mode.  When the no-whisper mode is enabled, the /murmur command is not executed. For more info, see /uset doubletalk and /uset nowhisper commands in [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
-
+  
 * **/s1** (stuffhere) to speak once in light stuttering mode
 
 * **/s2** (stuffhere) to speak once in normal stuttering mode
