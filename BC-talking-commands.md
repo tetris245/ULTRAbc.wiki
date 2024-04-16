@@ -1,8 +1,6 @@
-Several commands are related to talking or whispering.
+## Talking modes
 
-Note that the different garbling commands have as effect that your messages and whispers are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool. However, you can use the double talk (and whisper) mode.
-
-_IN NEXT VERSION: ## Doll talk (and whisper) mode_
+_IN NEXT VERSION: ### Doll talk (and whisper) mode_
 
    _Use the **/uset dolltalk** command to enable/disable this mode._
 
@@ -10,7 +8,7 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
 
    _The respect of these rules is checked in the original version of your message or whisper, before its altering by stuttering, the Moaner, babytalk, gagtalk or double talk mode._
  
-## Double talk (and whisper) mode
+### Double talk (and whisper) mode
 
    To switch betwen normal and double modes, use the command **/uset doubletalk**. When the double mode is enabled, babytalk or gagtalk is displayed as an action with both versions of message or whisper.
 
@@ -22,7 +20,7 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
 
    If you like moans, it is recommended to use the Moaner, included in UBC. There are other mods to produce moans, but **only the Moaner works correctly in UBC double talk mode** - all info in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands) 
 
-## RGL button and talk -2 command
+### RGL button and talk -2 command
 
    **RGL** means Real Garbling Level. You can enable/disable the RGL button with the toggle command **/uset rglbuttons**.
 
@@ -36,11 +34,17 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
 
    For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level.
 
-## No-whisper mode
+### No-whisper mode
 
    Use the toggle command **/uset nowhisper** to enable/disable this mode that will prevent you to whisper.
 
-## Permanent commands
+
+## Commands
+Several commands are related to talking or whispering.
+
+Note that the different garbling commands have as effect that your messages and whispers are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool. However, you can use the double talk (and whisper) mode.
+
+### Permanent commands
 
 * **/hear** (hearmode) to force a specified hearing mode, no matter you have items that make you deaf or not.
 
@@ -82,7 +86,7 @@ _IN NEXT VERSION: ## Doll talk (and whisper) mode_
    
    (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103) 
 
-## Temporary commands
+### Temporary commands
 
 * **/btalk** (stuffhere) to speak once as a baby 
 
