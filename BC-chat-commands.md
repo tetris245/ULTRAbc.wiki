@@ -54,13 +54,13 @@ Several commands give extra features in the chat room.
   
   - This feature is automatically disabled if you relog.
 
-  - _IN NEXT VERSION: if you want to get a general scrolling everywhere in the map, also through the walls, trees, etc, you need to use the /unrestrict command - see [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands)_
+  - if you want to get a general scrolling everywhere in the map, also through the walls, trees, etc, you need to use the /unrestrict command - see [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands)
 
 * **/mapkeys** to have all keys for current map room
 
 * **/maproom** to give infos about location of players in current mapped chat room 
 
-   _IN NEXT VERSION: it also determines if the UBC users are active in the map when a room is hybrid_
+   It also determines if the UBC users are active in the map when a room is hybrid
 
    In all cases, it also gives info about UBC using and Uwall status
 
