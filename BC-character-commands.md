@@ -17,7 +17,7 @@
 
    A warning is included, you need to confirm with /resetinventory yes
 
-## Roles commands
+## Role commands
 
 Two commands are related to the roles you want to play or quit in the Bondage Club, the changes can be checked in your profile:
 
