@@ -41,7 +41,7 @@ To quit the unrestrict mode, you need to make a page refresh or a complete log o
      - all hidden items are added in your inventory
      - when blindfolded, you still can use the examine feature, except if you have selected the Total sensory deprivation setting.
      - special items such as suitcase, wooden maid tray, wooden paddle can be used on yourself - using on another player is only possible if this player also uses ULTRAbc in unrestrict mode
-     - _IN NEXT VERSION: in the map rooms, you get general scrolling everywhere in the map, also through the walls, trees, etc._
+     - in the map rooms, you get general scrolling everywhere in the map, also through the walls, trees, etc.
 
   Notes: 
   - the only item that can't be used, even in unrestrict mode, is the Sleeping Pill - however, it is partially usable with the /sleep command - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands)
