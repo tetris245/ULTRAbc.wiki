@@ -1,12 +1,12 @@
 ## Talking modes
 
-_IN NEXT VERSION: ### Doll talk (and whisper) mode_
+### Doll talk (and whisper) mode
 
-   _Use the **/uset dolltalk** command to enable/disable this mode._
+    Use the **/uset dolltalk** command to enable/disable this mode.
 
-   _When enabled, maximum 5 words by message or whisper, and you can't use words with more than 6 characters._
+    When enabled, maximum 5 words by message or whisper, and you can't use words with more than 6 characters.
 
-   _The respect of these rules is checked in the original version of your message or whisper, before its altering by stuttering, the Moaner, babytalk, gagtalk or double talk mode._
+    The respect of these rules is checked in the original version of your message or whisper, before its altering by stuttering, the Moaner, babytalk, gagtalk or double talk mode.
  
 ### Double talk (and whisper) mode
 
@@ -84,8 +84,6 @@ Note that the different garbling commands have as effect that your messages and 
   - 1 almost no gag talk - 2 very light gag talk - 3 light gag talk - 4 easy gag talk
   - 5 normal gag talk - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
    
-   (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103) 
-
 ### Temporary commands
 
 * **/btalk** (stuffhere) to speak once as a baby 
@@ -101,8 +99,6 @@ Note that the different garbling commands have as effect that your messages and 
    - 2 very light gag talk - 3 light gag talk - 4 easy gag talk - 5 normal gag talk 
    - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
    
-    (In R102 - 1 to 8 corresponds to what be 2 to 9 in R103)
-  
 * **/s1** (stuffhere) to speak once in light stuttering mode
 
 * **/s2** (stuffhere) to speak once in normal stuttering mode
