@@ -8,7 +8,7 @@ Several commands give extra features in the chat room.
 
 * **/bio** (target) to have direct access to the profile description of any player in the chat room
 
-* **/erase** to erase the chat. To get the chat icons back, change the zoom of the page.
+* **/erase** to erase the chat. 
 
 * **/frlist** (lobby) to have access to friendlist inside a chat room, with clickable links during 15 seconds.
 
