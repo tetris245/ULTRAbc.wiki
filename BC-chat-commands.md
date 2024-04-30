@@ -16,8 +16,6 @@ Several commands give extra features in the chat room.
 
   Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
 
-* /**poof** (action) to leave the club very fast by disconnecting directly from the chat room. Action is optional (default = poofs away).
-
 * **/search** (lobby) to open room search when you are in a chat room. 
 
   You must specify the lobby (asylum, fclub, mclub, xclub).
@@ -26,7 +24,7 @@ Several commands give extra features in the chat room.
 
 ## Layout commands
 
-* **/font** (new font) (size) to change font type and size used in BC. The effect will be visible in the chat after an automatic relog.
+* **/font** (new font) (size) to change font type and size used in BC. 
 
   The parameters are specified by a number. Size is optional.
  
@@ -34,7 +32,7 @@ Several commands give extra features in the chat room.
 
   Sizes: 0 Small - 1 Medium - 2 Large
 
-* **/theme** (number) to change chat color theme after automatic relog. Number must be between 0 and 3.
+* **/theme** (number) to change chat color theme. Number must be between 0 and 3.
 
   0 and 2 are light color themes, 1 and 3 are dark color themes.
 
