@@ -98,9 +98,19 @@ Your choice is automatically saved locally. If you need to go back to default se
 
      - _magiccheat_ to enable/disable cheat mode in Bondage Brawl and Magic School
 
+     _- _nogarble_ to enable/disable ungarbling in default BC talk mode, no matter your game difficulty_
+
+       _Note that this setting overrides the corresponding setting in BC (made directly or by another mod)._
+
+     _- _nostuggle_ to enable/disable automatic struggle in mini-games, no matter your game difficulty_
+
+       _Note that this setting overrides the corresponding setting in BC (made directly or by another mod)._
+
      - _nowhisper_ to enable/disable the no-whisper mode
 
      - _npcpunish_ to enable/disable NPC punishments, no matter your game difficulty
+
+       Note that this setting overrides the corresponding setting in BC (made directly or by another mod).
 
      - _outbuttons_ to display + enable / hide + disable the OUT buttons in chat room, Pandora prison, photographic room and timer cell
 
