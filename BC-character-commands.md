@@ -67,9 +67,9 @@ Several commands allow to increase your stats in the game, the changes can be ch
   This command also changes required parameters to get the specified title
 
   Available titles:
-   - agent, alien, angel, baby, bondage baby, bondage maid, brat, bunny, captain, clubslave, coldbloodhorse
+   - _IN NEXT VERSION: admiral, agent, alien, angel, baby, bondagebaby, bondagemaid, brat, bunny, captain, clubslave
 
-   - collegestudent, concubus, demon, diaperlover, doctor, doll, drone, duchess, duke, escapedpatient
+   - coldbloodhorse, collegestudent, concubus, demon, diaperlover, doctor, doll, drone, duchess, duke, escapedpatient
 
    - farmhorse, femboy, flyingpegasus, foal, foxy, goodboy, goodone, goodgirl, goodslave, goodslaveboy
 
