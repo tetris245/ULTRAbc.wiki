@@ -24,15 +24,11 @@
 
    **RGL** means Real Garbling Level. You can enable/disable the RGL button with the toggle command **/uset rglbuttons**.
 
-   This button and the equivalent command **/talk -2** allows to update in real time your garbling level based on the currently worn gags and other items restraining talking (including LSCG collar and spells).
+   This button and the equivalent command **/talk -2** allows to update in real time your garbling level based on the currently worn gags and other items restraining talking (including LSCG collar and spells). 
 
-   In normal talk mode, their using is only required to garble the whispers.
+   In double talk mode, they need to be used when gagging items or spells have been added or removed. For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level.
 
-   In double talk mode, their using is mandatory to garble messages and whispers.
-
-   They need to be used again when gagging items or spells have been added or removed.
-
-   For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level.
+   _IN NEXT VERSION: This update is automatically made when using the */uset doubletalk* command or the emergency buttons, hotkeys or commands to release yourself_
 
 ### No-whisper mode
 
