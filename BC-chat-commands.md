@@ -62,6 +62,8 @@ Several commands give extra features in the chat room.
 
    In all cases, it also gives info about UBC using and Uwall status
 
+_IN NEXT VERSION: * **/maptrap* to toggle traps when you 'walk' on devices in map rooms (available trap: bondage bench)_
+
 * **/mapx** (y-position) to change your X coordinate in the map
 
   The x-position is a number between 0 and 39, but avoid a number corresponding to a place where you can't move (black tile for example)
