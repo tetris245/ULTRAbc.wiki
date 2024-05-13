@@ -100,11 +100,11 @@ Your choice is automatically saved locally. If you need to go back to default se
 
      _- _nogarble_ to enable/disable ungarbling in default BC talk mode, no matter your game difficulty_
 
-     _Note that this setting overrides the corresponding setting in BC (set directly or by another mod)._
+     _Note that this setting is automatically replaced by the similar FBC setting if it exists._
 
      _- _nostruggle_ to enable/disable automatic struggle in mini-games, no matter your game difficulty_
 
-     _Note that this setting overrides the corresponding setting in BC (set directly or by another mod)._
+     _Note that this setting is automatically replaced by the similar FBC setting if it exists._
 
      - _nowhisper_ to enable/disable the no-whisper mode
 
