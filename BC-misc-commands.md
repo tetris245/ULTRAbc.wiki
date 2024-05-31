@@ -15,7 +15,7 @@
 
     Commands from other add-ons can also be displayed in this list.
 
-* **/uroom** to dispay infos about UBC users and Uwall protection in current room
+* **/uroom** to display infos about UBC users and Uwall protection in current room
 
 * **/ustatus** to display current status of main UBC settings - see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands). 
 
