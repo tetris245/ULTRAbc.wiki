@@ -28,7 +28,7 @@
 
    In double talk mode, they need to be used when gagging items or spells have been added or removed. For your comfort, using the RGL button in chat rooms is recommended to update in real time your garbling level.
 
-  This update is automatically made when using the */uset doubletalk* command or the emergency buttons, hotkeys or commands to release yourself.
+  This update is automatically made when using the **/uset doubletalk** command or the emergency buttons, hotkeys or commands to release yourself.
 
 ### No-whisper mode
 
