@@ -29,7 +29,7 @@ Notes:
 
 * Be sure to interact with the target before using the command. It can be a kiss, a pet, cuddles, etc... or just a simple click! It is required since conditions related to global items permission have been added.
 
-* If the target has enabled the Uwall protection, the following commands will not be executed and you will be informed about that: 
+* If the target has enabled the Uwall protection and does not have added you to his/her Ulist, the following commands will not be executed and you will be informed about that: 
 
   clothes - hint - invisible - itemcolor - lock - naked - outfit (all load and save options) -
 
@@ -37,7 +37,8 @@ Notes:
 
   underwear - unlock - untie - visible - wrobe
 
-
+  For info about the Ulist commands, see [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands). 
+ 
 ## About Uwall
 
    Uwall is very simple mod to protect you from trolls abusing ULTRAbc commands with target. 
