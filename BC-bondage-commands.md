@@ -38,7 +38,7 @@ You can also use
 
 4 extra buttons in the wardrobe give easy access to options previously available as commands
 
-When used in the wardrobe of another player, the target must be an UBC user without the Uwall protection enabled, otherwise these buttons will not work.
+When used in the wardrobe of another player, the target must be an UBC user without the Uwall protection enabled or allowed to be bypassed, otherwise these buttons will not work.
 
   * Export button to get the code corresponding to an outfit, including the restraints (click on the button, then leave the wardrobe, you will find the code in the chat and you can copy it in a file and/or the clipboard.
 
