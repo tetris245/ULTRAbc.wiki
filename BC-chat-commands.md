@@ -62,7 +62,7 @@ Several commands give extra features in the chat room.
 
    In all cases, it also gives info about UBC using and Uwall status
 
-* **/maptrap* to toggle traps when you 'walk' on devices in map rooms (current available traps: Bondage Bench, Kennel, Locker, X-Cross)
+* **/maptrap** to toggle traps when you 'walk' on devices in map rooms (current available traps: Bondage Bench, Kennel, Locker, X-Cross)
 
   Notes:
 
@@ -77,3 +77,5 @@ Several commands give extra features in the chat room.
 * **/mapy** (y-position) to change your Y coordinate in the map
 
    The y-position is a number between 0 and 39, but avoid a number corresponding to a place  where you can't move (black tile for example)
+
+* **/mapz** (target) to give coordinates in the map for specified target (yourself when not specified)
