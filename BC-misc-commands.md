@@ -29,6 +29,14 @@ Two commands are related to log in/out:
 
 + **/relog** to relog in the current room 
 
+## Ulist commands
+
+* **/ulistadd** (membernumber) to add a player to the list allowing to bypass Uwall
+
+* **/ulistremove** (membernumber) to remove a player from the list allowing to bypass Uwall
+
+* **/ulistshow** to display the list of players allowed to bypass Uwall
+
 ## Unrestrict command
 
 The unrestrict command is the most powerful ULTRAbc command. Its main goal is to make possible what is normally impossible, it gives you a goddess power. It exists also in a limited version (recommended to submissives).
