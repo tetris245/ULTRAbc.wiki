@@ -68,7 +68,7 @@ Several commands give extra features in the chat room.
 
   - these traps don't remove locked chastity items or locked toys in private zones
 
-  - they will not add toys under locked chastity except if you have enabled the 'magictoys' mode with the **/uset magictoys** commmand
+  - they will not add toys under locked chastity except if you have enabled the 'magictoys' mode with the **/uset magictoys** commmand - see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands). 
 
 * **/mapx** (y-position) to change your X coordinate in the map
 
