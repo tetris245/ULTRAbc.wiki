@@ -106,7 +106,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        Note that this setting is automatically replaced by the similar WCE settings if they are enabled.
 
-      - _nostruggle_ to enable/disable automatic struggle in mini-games, no matter your game difficulty
+     - _nostruggle_ to enable/disable automatic struggle in mini-games, no matter your game difficulty
 
        Note that this setting is automatically replaced by the similar WCE setting if it is enabled.
 
