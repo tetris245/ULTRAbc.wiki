@@ -62,7 +62,13 @@ Several commands give extra features in the chat room.
 
    In all cases, it also gives info about UBC using and Uwall status
 
-_IN NEXT VERSION: * **/maptrap* to toggle traps when you 'walk' on devices in map rooms (current available traps: Bondage Bench, Kennel, Locker, X-Cross)_
+* **/maptrap* to toggle traps when you 'walk' on devices in map rooms (current available traps: Bondage Bench, Kennel, Locker, X-Cross)
+
+  Notes:
+
+  - these traps don't remove locked chastity items or locked toys in private zones
+
+  - they will not add toys under locked chastity except if you have enabled the 'magictoys' mode with the **/uset magictoys** commmand
 
 * **/mapx** (y-position) to change your X coordinate in the map
 
