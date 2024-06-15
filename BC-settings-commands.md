@@ -98,6 +98,10 @@ Your choice is automatically saved locally. If you need to go back to default se
 
      - _magiccheat_ to enable/disable cheat mode in Bondage Brawl and Magic School
 
+     - _magictoys_ to enable/disable addition of vibes under locked chastity for trap mode in map rooms 
+
+       For more info, see **/maptrap** command in [BC chat commands](https://github.com/tetris245/ULTRAbc/wiki/BC-chat-commands).
+
      _- _nogarble_ to enable/disable ungarbling in default BC talk mode, no matter your game difficulty_
 
      _Note that this setting is automatically replaced by the similar FBC settings if they are enabled._
