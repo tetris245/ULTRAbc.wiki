@@ -102,13 +102,13 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        For more info, see **/maptrap** command in [BC chat commands](https://github.com/tetris245/ULTRAbc/wiki/BC-chat-commands).
 
-     _- _nogarble_ to enable/disable ungarbling in default BC talk mode, no matter your game difficulty_
+     - _nogarble_ to enable/disable ungarbling in default BC talk mode, no matter your game difficulty
 
-     _Note that this setting is automatically replaced by the similar FBC settings if they are enabled._
+       Note that this setting is automatically replaced by the similar WCE settings if they are enabled.
 
-     _- _nostruggle_ to enable/disable automatic struggle in mini-games, no matter your game difficulty_
+      - _nostruggle_ to enable/disable automatic struggle in mini-games, no matter your game difficulty
 
-     _Note that this setting is automatically replaced by the similar FBC setting if it is enabled._
+       Note that this setting is automatically replaced by the similar WCE setting if it is enabled.
 
      - _nowhisper_ to enable/disable the no-whisper mode
 
