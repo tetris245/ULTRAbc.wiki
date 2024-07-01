@@ -1,4 +1,4 @@
-You need to be administrator of the chat room to use these commands.@@
+You need to be administrator of the chat room to use these commands.
 
 ## Autokick command
 
