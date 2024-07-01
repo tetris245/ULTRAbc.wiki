@@ -2,10 +2,6 @@ Several commands give extra features in the chat room.
 
 ## Action commands
 
-* **/autokick** to enable/disable an automatic kicking of too recent new players corresponding to 0 day old accounts
-
-  You need to be administrator of the chat room to use this command.
-
 * **/bio** (target) to have direct access to the profile description of any player in the chat room
 
 * **/erase** to erase the chat. 
