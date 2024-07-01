@@ -28,7 +28,35 @@
 
   If you are successful, the item priority will be changed, otherwise you need to retry.
 
+## Layer commands
 
+* **/layerset1** (layernumber) (colorcode) to change a layer color for the worn item in the Item Slot previously saved by using **/layershow1**.
+
+  The layernumber needs to be one of the numbers displayed with /layershow1, or -1 if you want to change the color of all layers at the same time.
+
+  The color code must be in the format #000000.
+
+* **/layerset2** (layernumber) (priority) to change a layer priority for the worn item in the Item Slot previously saved by using **/layershow2** 
+
+  The layernumber needs to be one of the numbers displayed with /layershow2.
+
+  The priority must be a number between -99 and 99.
+
+* **/layershow1** to get layer color info about worn item in a slot selected by mouse click + save the selected Item Slot.
+
+  You have 5 seconds to click on yourself and select a slot with a worn item.
+
+  If you are successful, info about layer colors are displayed and the Item Slot is saved, otherwise you need to retry.
+
+  In case of modular items, only info about the currently used layers according your settings will be provided.
+
+* **/layershow2** to get layer priority info about worn item in a slot selected by mouse click + save the selected Item Slot.
+
+  You have 5 seconds to click on yourself and select a slot with a worn item.
+
+  If you are successful, info about layer priorities are displayed and the Item Slot is saved, otherwise you need to retry.
+
+  In case of modular items, only info about the currently used layers according your settings will be provided.
 
 
 ## Pose2 command
