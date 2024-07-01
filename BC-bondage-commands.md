@@ -79,7 +79,7 @@ This command allows to add or change a hint for all current locks with password 
 
 This command allows to change the color of all current bindings. The color code must be in the format #000000.
 
-More specific commmands related to color and priority can be found in [BC visual commands](https://github.com/tetris245/ULTRAbc/wiki/BC-visual-commands).
+More specific commmands related to color and priority and limited to the player can be found in [BC visual commands](https://github.com/tetris245/ULTRAbc/wiki/BC-visual-commands).
 
 ## Lock command
 
