@@ -30,13 +30,13 @@
 
 ## Layer commands
 
-* **/layerset1** (layernumber) (colorcode) to change a layer color for the worn item in the Item Slot previously saved by using **/layershow1**.
+* **/layerset1** (layernumber) (colorcode) to change a layer color for the worn item in the Item Slot previously saved by using /layershow1.
 
   The layernumber needs to be one of the numbers displayed with /layershow1, or -1 if you want to change the color of all layers at the same time.
 
   The color code must be in the format #000000.
 
-* **/layerset2** (layernumber) (priority) to change a layer priority for the worn item in the Item Slot previously saved by using **/layershow2** 
+* **/layerset2** (layernumber) (priority) to change a layer priority for the worn item in the Item Slot previously saved by using /layershow2. 
 
   The layernumber needs to be one of the numbers displayed with /layershow2.
 
