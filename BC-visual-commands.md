@@ -10,7 +10,7 @@
 
   If you are successful, the item color will be changed, otherwise you need to retry.
 
-* **/itempriority** (colorcode) to change the globalitem priority for the worn item in a slot selected by mouse click.
+* **/itempriority** (priority) to change the global item priority for the worn item in a slot selected by mouse click.
   
   The priority must be a number between -99 and 99 and you have 5 seconds to click on yourself and select a slot with a worn item.
 
