@@ -1,4 +1,23 @@
-Several commands are related to visual aspects of the game.
+ Several commands are related to visual aspects of the game.
+
+## Item commands
+
+* **/itemcolor1** (colorcode) (target) to change the color of all current bindings. The color code must be in the format #000000.
+
+* **/itemcolor2** (colorcode) to change the global item color for the worn item in a slot selected by mouse click.
+  
+  The color code must be in the format #000000 and you have 5 seconds to click on yourself and select a slot with a worn item.
+
+  If you are successful, the item color will be changed, otherwise you need to retry.
+
+* **/itempriority** (colorcode) to change the globalitem priority for the worn item in a slot selected by mouse click.
+  
+  The priority must be a number between -99 and 99 and you have 5 seconds to click on yourself and select a slot with a worn item.
+
+  If you are successful, the item priority will be changed, otherwise you need to retry.
+
+
+
 
 ## Pose2 command
 
