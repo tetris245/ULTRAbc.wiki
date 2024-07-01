@@ -73,11 +73,13 @@ Notes:
 
 This command allows to add or change a hint for all current locks with password on the specified target.
 
-## Itemcolor command
+## Itemcolor1 command
 
-* **/itemcolor** (colorcode) (target)
+* **/itemcolor1** (colorcode) (target)
 
 This command allows to change the color of all current bindings. The color code must be in the format #000000.
+
+More specific commmands related to color and priority can be found in [BC visual commands](https://github.com/tetris245/ULTRAbc/wiki/BC-visual-commands).
 
 ## Lock command
 
