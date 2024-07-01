@@ -12,8 +12,8 @@ Several commands are related to visual aspects of the game.
   - Only on yourself: exercise, jump, roof
 
   Tips:
-  - Use /pose2 reset (target) to go back to neutral pose - if it fails on yourself when FBC ie enabled, use /pose baseupper
-  - To leave the roof pose, use first /pose2 jump, then /pose2 reset (or /pose baseupper if FBC is enabled)
+  - Use /pose2 reset (target) to go back to neutral pose - if it fails on yourself when FBC/WCDE ie enabled, use /pose baseupper
+  - To leave the roof pose, use first /pose2 jump, then /pose2 reset (or /pose baseupper if FBC/WCE is enabled)
 
 ## Visual commands
 
