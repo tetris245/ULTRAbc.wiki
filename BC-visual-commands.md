@@ -1,4 +1,4 @@
-Several commands are related to animations in the game or game background:
+Several commands are related to visual aspects of the game.
 
 ## Pose2 command
 
