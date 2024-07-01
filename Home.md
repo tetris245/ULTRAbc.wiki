@@ -63,6 +63,8 @@ This wiki will guide you in the exploration and using of these commands and feat
  
 The extra buttons in wardrobe are mentioned in the bondage page, the automatic features are mentioned in a specific page.
 
+* [BC admin commands](https://github.com/tetris245/ULTRAbc/wiki/BC-admin-commands)
+
 * [BC automatic features](https://github.com/tetris245/ULTRAbc/wiki/BC-automatic-features)
 
 * [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands) - info by using **/uhelp bondage**
