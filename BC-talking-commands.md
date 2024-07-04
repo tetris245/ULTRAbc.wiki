@@ -18,8 +18,6 @@
 
    It is recommended to base the garbling level on your current situation, use therefore the **/talk -2** command or the **RGL (Real Garbling Level) button** after each change with items or spells that restrain or prevent talking.
 
-   The 'double talk' mode is not supported by the standard /whisper and FBC /w commands. Use the click under the character or the UBC **/murmur** command (see below).
-
    If you like moans, it is recommended to use the Moaner, included in UBC. There are other mods to produce moans, but **only the Moaner works correctly in UBC double talk mode** - all info in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands) 
 
 ### RGL button and talk -2 command
