@@ -6,7 +6,7 @@
 
    When enabled, maximum 5 words by message or whisper, and you can't use words with more than 6 characters.
 
-   The respect of these rules is checked in the original version of your message or whisper, before its altering by stuttering, the Moaner, babytalk, gagtalk or double talk mode.
+   The respect of these rules is checked in the original version of your message or whisper, before its altering by stuttering, the Moaner, babytalk, gagtalk.
  
 ### Double talk (and whisper) mode
 
