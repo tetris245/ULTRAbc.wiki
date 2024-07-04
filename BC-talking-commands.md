@@ -58,10 +58,6 @@ Note that the different garbling commands have as effect that your messages and 
 
    Note: If you like moans, it is recommended to use the Moaner, included in UBC. There are other mods to produce moans, but **only the Moaner works correctly in UBC double talk mode**.
 
-* **/murmur** (target) (message) to sends whisper to specified target. If you don't add a message, it will only set whisper target. 
-
-  Contrary to the standard /whisper and FBC /w commands, the /murmur command supports the  'double talk' mode.  When the no-whisper mode is enabled, the /murmur command is not executed. 
-
 * **/stutter** (stuttermode) to force a specified stuttering mode to talk or whisper, no matter you are vibed or not.
  
   Stuttermode is a number between 0 and 4:
