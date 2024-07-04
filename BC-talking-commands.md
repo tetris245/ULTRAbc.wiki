@@ -1,3 +1,11 @@
+### RGL button and talk -2 command
+
+   **RGL** means Real Garbling Level. You can enable/disable the RGL button with the toggle command **/uset rglbuttons**.
+
+   This button and the equivalent command **/talk -2** allows to get info about your current garbling level at any moment. This garbling level is based on the currently worn gags and other items restraining talking (including LSCG collar and spells).
+
+  This info is automatically given when using the emergency buttons, hotkeys or commands to release yourself.
+
 ## Talking modes
 
 ### Doll talk (and whisper) mode
@@ -20,18 +28,9 @@
 
    If you like moans, it is recommended to use the Moaner, included in UBC. There are other mods to produce moans, but **only the Moaner works correctly in UBC double talk mode** - all info in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands) 
 
-### RGL button and talk -2 command
-
-   **RGL** means Real Garbling Level. You can enable/disable the RGL button with the toggle command **/uset rglbuttons**.
-
-   This button and the equivalent command **/talk -2** allows to get info about your current garbling level at any moment. This garbling level is based on the currently worn gags and other items restraining talking (including LSCG collar and spells).
-
-  This info is automatically given when using the emergency buttons, hotkeys or commands to release yourself.
-
 ### No-whisper mode
 
    Use the toggle command **/uset nowhisper** to enable/disable this mode that will prevent you to whisper.
-
 
 ## Commands
 Several commands are related to talking or whispering.
