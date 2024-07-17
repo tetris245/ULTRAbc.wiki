@@ -6,6 +6,8 @@
 
   This info is automatically given when using the emergency buttons, hotkeys or commands to release yourself.
 
+  You can also use this button as emergency button if you can't talk while not being gagged, in some cases.
+
 ## Talking modes
 
 ### Doll talk (and whisper) mode
