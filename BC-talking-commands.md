@@ -16,18 +16,6 @@
 
    The respect of these rules is checked in the original version of your message or whisper, before its altering by stuttering, the Moaner, babytalk, gagtalk.
  
-### Double talk (and whisper) mode
-
-   _This experimental mode will be removed in next version_
-
-   To switch betwen normal and double modes, use the command **/uset doubletalk**. When the double mode is enabled, babytalk or gagtalk is displayed as an action with both versions of message or whisper.
-
-   The 'permanent' garbling level needs to be set with the **/talk** command (see below).  This garbling level will be applied in all cases, even if you are in rp difficulty and have checked the case to ignore garbling.
-
-   It is recommended to base the garbling level on your current situation, use therefore the **/talk -2** command or the **RGL (Real Garbling Level) button** after each change with items or spells that restrain or prevent talking.
-
-   If you like moans, it is recommended to use the Moaner, included in UBC. There are other mods to produce moans, but **only the Moaner works correctly in UBC double talk mode** - all info in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands) 
-
 ### No-whisper mode
 
    Use the toggle command **/uset nowhisper** to enable/disable this mode that will prevent you to whisper.
