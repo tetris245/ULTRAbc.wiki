@@ -2,6 +2,8 @@ Several commands allow to customize your using of ULTRAbc features.
 
 Your choice is automatically saved locally. If you need to go back to default settings, use the /killpar command.
 
+**For the Moaner settings, see the /moaner command** in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
+
 ## Club Card Game commands
 
 * **/carddesk** (desk) to set a specific desk as default desk for the Bondage Club Card Game
@@ -130,7 +132,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        The default message in chat rooms for the FREE button can be replaced by a custom message or an absence of message) - see the /message command 
  
-   **For the Moaner settings, see the /moaner command** in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
+  
 
 
 
