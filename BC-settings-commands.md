@@ -76,12 +76,6 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        When enabled, maximum 5 words by message or whisper, and you can't use words with more than 6 characters
 
-     - _doubletalk_ to enable/disable the double talk (and whisper) mode
-
-       When enabled, babytalk or gagtalk is displayed as an action with both versions of message
-
-       More info in [BC talking commands](https://github.com/tetris245/ULTRAbc/wiki/BC-talking-commands).
-
      - _exitmode_ to toggle between fast exit and slow exit for the OUT button in the chat room
 
      - _fullseed_ to enable/disable full solution for intricate and high security locks
