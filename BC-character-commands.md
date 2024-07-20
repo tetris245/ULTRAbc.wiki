@@ -67,23 +67,23 @@ Several commands allow to increase your stats in the game, the changes can be ch
   This command also changes required parameters to get the specified title
 
   Available titles:
-   - _IN NEXT VERSION: admiral_, agent, alien, angel, baby, bondagebaby, bondagemaid, brat, bunny, captain, clubslave
+   - admiral, agent, alien, angel, baby, bondagebaby, bondagemaid, brat, bunny, captain, clubslave
 
    - coldbloodhorse, collegestudent, concubus, demon, diaperlover, doctor, doll, drone, duchess, duke, escapedpatient
 
    - farmhorse, femboy, flyingpegasus, foal, foxy, goodboy, goodone, goodgirl, goodslave, goodslaveboy
 
-   - goodslavegirl, headmaid,hotbloodhorse, houdini, incubus, infiltrator, kidnapper, kitten
+   - goodslavegirl, headmaid, hotbloodhorse, houdini, incubus, infiltrator, kidnapper, kitten
 
 * **/title2**  to choose a new title (from L to Z) without using the title menu. The change can be checked in your profile.
 
   This command also changes required parameters to get the specified title._
 
-  Available titles:_
-   - ladyluck, liege, littleone, lordfortune, magician, magus, maid, majesticalicorn, majesty, master
+  Available titles:
+   - ladyluck, liege, littleone, lordfortune, magician, magus, maid, majesticalicorn, majesty, master, masterkidnapper
 
-   - masterkidnapper, missy, mistree, mistress, mole, nawashi, nurse, operative, oracle, patient, patron
+   - missy, mistree, mistress, mole, nawashi, nurse, operative, oracle, patient, patron, permanentpatient, pet
 
-   - permanentpatient, pet, prince, princess, puppy, sage, shiningunicorn, sissy, sorcerer
+   - prince, princess, puppy, sage, shiningunicorn, sissy, sorcerer, succubus, superhero, superheroine
 
-   - succubus, superspy, switch, tomboy, warmbloodhorse, warlock, wildmustang, witch, wizard
+   - superspy, switch, tomboy, warlock, warmbloodhorse, wildmustang, witch, wizard
