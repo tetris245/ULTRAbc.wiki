@@ -102,7 +102,7 @@ _This command does not override the 'permanent' animal talk mode, forced witb th
 
 * **/s4** (stuffhere) to speak once in total stuttering mode
 
-_IN NEXT VERSION: the /s1, /s2, /s3 and /s4 commands will be replaced by a command that mderges them:_
+_IN NEXT VERSION: the /s1, /s2, /s3 and /s4 commands will be replaced by a command that merges them:_
 
 _**/stalk** (stuttermode) (words) to speak once in a specified stuttering mode_
 
