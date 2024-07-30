@@ -106,6 +106,8 @@ Your choice is automatically saved locally. If you need to go back to default se
 
        Note that this setting is automatically replaced by the similar WCE setting if it is enabled.
 
+     _IN NEXT VERSION notimeout to enable/disable the time-out for BC help provided by TAB key_
+
      - _nowhisper_ to enable/disable the no-whisper mode
 
      - _npcpunish_ to enable/disable NPC punishments, no matter your game difficulty
