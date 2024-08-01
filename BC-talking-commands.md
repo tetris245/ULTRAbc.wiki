@@ -1,4 +1,4 @@
-### RGL button and talk -2 command
+## RGL button and talk -2 command
 
    **RGL** means Real Garbling Level. You can enable/disable the RGL button with the toggle command **/uset rglbuttons**.
 
