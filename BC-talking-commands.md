@@ -94,7 +94,7 @@ Note that the different garbling commands have as effect that your messages and 
    - 2 very light gag talk - 3 light gag talk - 4 easy gag talk - 5 normal gag talk 
    - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
    
-* **/stalk** (stuttermode) (words) to speak once in a specified stuttering mode
+* **/stalk** (stuttermode) (stuffhere) to speak once in a specified stuttering mode
 
   Stuttermode is a number between 0 and 4
 
