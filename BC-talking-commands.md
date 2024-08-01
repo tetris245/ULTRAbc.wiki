@@ -45,13 +45,13 @@ Note that the different garbling commands have as effect that your messages and 
 
 * **/ptalk** (animal) to force a specific animal talk (or whisper) mode
 
-Available animals:
+  Available animals:
 
-1 bunny - 2 cow - 3 fox - 4 kitty - 5 mouse - 6 pig - 7 pony - 8 puppy
+  1 bunny - 2 cow - 3 fox - 4 kitty - 5 mouse - 6 pig - 7 pony - 8 puppy
 
-Use 0 to go back to human talk mode
+  Use 0 to go back to human talk mode
 
-Remark about whispers: use the click on the other character, or select it by /whisper without message, or use the FBC/WCE /w command to stay in the animal whisper mode
+  Remark about whispers: use the click on the other character, or select it by /whisper without message, or use the FBC/WCE /w command to stay in the animal whisper mode
 
 * **/stutter** (stuttermode) to force a specified stuttering mode to talk or whisper, no matter you are vibed or not.
  
@@ -75,11 +75,11 @@ Remark about whispers: use the click on the other character, or select it by /wh
 
 * **/atalk** (animal) (stuffhere) to speak once as a specified animal
 
-Available animals:
+  Available animals:
 
-1 bunny - 2 cow - 3 fox - 4 kitty - 5 mouse - 6 pig - 7 pony - 8 puppy
+  1 bunny - 2 cow - 3 fox - 4 kitty - 5 mouse - 6 pig - 7 pony - 8 puppy
 
-This command does not override the 'permanent' animal talk mode, forced witb the /ptalk command. That's why it is recommended to use /atalk only when you are in human talk mode.
+  This command does not override the 'permanent' animal talk mode, forced witb the /ptalk command. That's why it is recommended to use /atalk only when you are in human talk mode.
 
 * **/btalk** (stuffhere) to speak once as a baby 
 
@@ -96,8 +96,8 @@ This command does not override the 'permanent' animal talk mode, forced witb the
    
 * **/stalk** (stuttermode) (words) to speak once in a specified stuttering mode
 
-Stuttermode is a number between 0 and 4
+  Stuttermode is a number between 0 and 4
 
-0 no stuttering - 1 light stuttering - 2 normal stuttering - 3 heavy stuttering - 4 total stuttering
+  0 no stuttering - 1 light stuttering - 2 normal stuttering - 3 heavy stuttering - 4 total stuttering
 
-This command can only be used when you are not in a 'permanent' stuttering mode, forced by the /stutter command
+  This command can only be used when you are not in a 'permanent' stuttering mode, forced by the /stutter command
