@@ -43,15 +43,15 @@ Note that the different garbling commands have as effect that your messages and 
 
 * **/moaner** to apply specific moans when you're horny and stimulated. More info in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
 
-_IN NEXT VERSION: **/ptalk** (animal) to force a specific animal talk (or whisper) mode_
+* **/ptalk** (animal) to force a specific animal talk (or whisper) mode
 
-_Available animals:_
+Available animals:
 
-_1 bunny - 2 cow - 3 fox - 4 kitty - 5 mouse - 6 pig - 7 pony - 8 puppy_
+1 bunny - 2 cow - 3 fox - 4 kitty - 5 mouse - 6 pig - 7 pony - 8 puppy
 
-_Use 0 to go back to human talk mode_
+Use 0 to go back to human talk mode
 
-_Remark about whispers: use the click on the other character, or select it by /whisper without message, or use the FBC/WCE /w command to stay in the animal whisper mode_ 
+Remark about whispers: use the click on the other character, or select it by /whisper without message, or use the FBC/WCE /w command to stay in the animal whisper mode
 
 * **/stutter** (stuttermode) to force a specified stuttering mode to talk or whisper, no matter you are vibed or not.
  
@@ -73,13 +73,13 @@ _Remark about whispers: use the click on the other character, or select it by /w
    
 ### Temporary commands
 
-_IN NEXT VERSION: **/atalk** (animal) (stuffhere) to speak once as a specified animal_ 
+* **/atalk** (animal) (stuffhere) to speak once as a specified animal
 
-_Available animals:_
+Available animals:
 
-_1 bunny - 2 cow - 3 fox - 4 kitty - 5 mouse - 6 pig - 7 pony - 8 puppy_
+1 bunny - 2 cow - 3 fox - 4 kitty - 5 mouse - 6 pig - 7 pony - 8 puppy
 
-_This command does not override the 'permanent' animal talk mode, forced witb the /ptalk command. That's why it is recommended to use /atalk only when you are in human talk mode._
+This command does not override the 'permanent' animal talk mode, forced witb the /ptalk command. That's why it is recommended to use /atalk only when you are in human talk mode.
 
 * **/btalk** (stuffhere) to speak once as a baby 
 
@@ -94,20 +94,10 @@ _This command does not override the 'permanent' animal talk mode, forced witb th
    - 2 very light gag talk - 3 light gag talk - 4 easy gag talk - 5 normal gag talk 
    - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
    
-* **/s1** (stuffhere) to speak once in light stuttering mode
+* **/stalk** (stuttermode) (words) to speak once in a specified stuttering mode
 
-* **/s2** (stuffhere) to speak once in normal stuttering mode
+Stuttermode is a number between 0 and 4
 
-* **/s3** (stuffhere) to speak once in heavy stuttering mode
+0 no stuttering - 1 light stuttering - 2 normal stuttering - 3 heavy stuttering - 4 total stuttering
 
-* **/s4** (stuffhere) to speak once in total stuttering mode
-
-_IN NEXT VERSION: the /s1, /s2, /s3 and /s4 commands will be replaced by a command that merges them:_
-
-_**/stalk** (stuttermode) (words) to speak once in a specified stuttering mode_
-
-_Stuttermode is a number between 0 and 4_
-
-_0 no stuttering - 1 light stuttering - 2 normal stuttering - 3 heavy stuttering - 4 total stuttering_
-
-_This command can only be used when you are not in a 'permanent' stuttering mode, forced by the /stutter command_
+This command can only be used when you are not in a 'permanent' stuttering mode, forced by the /stutter command
