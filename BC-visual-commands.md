@@ -47,16 +47,12 @@
   You have 5 seconds to click on yourself and select a slot with a worn item.
 
   If you are successful, info about layer colors are displayed and the Item Slot is saved, otherwise you need to retry.
-
-  In case of modular items, only info about the currently used layers according your settings will be provided.
-
+ 
 * **/layershow2** to get layer priority info about worn item in a slot selected by mouse click + save the selected Item Slot.
 
   You have 5 seconds to click on yourself and select a slot with a worn item.
 
   If you are successful, info about layer priorities are displayed and the Item Slot is saved, otherwise you need to retry.
-
-  In case of modular items, only info about the currently used layers according your settings will be provided.
 
 
 ## Pose2 command
