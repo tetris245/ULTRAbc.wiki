@@ -48,7 +48,7 @@ Several commands give extra features in the chat room.
   
   - This feature is automatically disabled if you relog.
 
-  - if you want to get a general scrolling everywhere in the map, also through the walls, trees, etc, you need to use the /unrestrict command - see [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands)
+  - if you want to get a general scrolling everywhere in the map, also through the walls, trees, etc, you need to use the /unrestrict command - see [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc)
 
 * **/mapkeys** to have all keys for current map room
 
