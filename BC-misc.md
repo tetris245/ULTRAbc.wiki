@@ -49,7 +49,7 @@ _They allow to get clickable links in another lobby you have access if you are i
 
 _F = female club - G = mixed club - H = male club - J = asylum_
 
-They can be used only when you are only in the list of current online friends
+_They can be used only when you are only in the list of current online friends_
 
 _Note that they will not work if  you are in the search input or send beep zone._
 
