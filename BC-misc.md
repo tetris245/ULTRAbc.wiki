@@ -43,7 +43,7 @@ Several hotkeys can be enabled/disabled with UBC - for more info about the optio
 
 ### In friendlist (IN NEXT VERSION)
 
-_Toggle commmand: /uset frkeys_  
+_Toggle commmand: **/uset frkeys**_  
 
 _They allow to get clickable links in another lobby you have access if you are in a lobby (not in a room):_
 
@@ -55,7 +55,7 @@ _Note that they will not work if  you are in the search input or send beep zone.
 
 ### On numeric pad
 
-Toggle commmand: /uset hotkeys 
+Toggle commmand: **/uset hotkeys** 
 
 Numpad Divide (/) = fast leave - corresponds to the /quit command, but without a specific optional text
 
