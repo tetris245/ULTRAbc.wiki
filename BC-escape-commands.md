@@ -40,7 +40,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
   - futuristic crate
   - wooden rack
 
-  The default message when escaping these devices or helping another player to escape them can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
+  The default message when escaping these devices or helping another player to escape them can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
 * **/timeleft** (target) to reveal remaining time on current timer locks for specified target.
 
@@ -50,11 +50,11 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   It can't remove the slave collar.
 
-  The default message can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
+  The default message can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
 * **/unlock** (target) (locktype) to remove all locks or only a specified type of lock on yourself or another player. The lock type is specified by a number between 1 and 20. Specifying the target is mandatory.
 
-  The default message can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
+  The default message can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
   Available lock types:
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner 
@@ -70,6 +70,6 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   This command can't remove items protected by Lover or Owner locks, except if you use it on yourself or are the lover/owner.  Similar restrictions exist for the Best Friend and Family locks.
 
-  The default message can be replaced by a custom message - see the /message command in [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
+  The default message can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
-Note: The /unrestrict command can also help you to escape - see [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
+Note: The /unrestrict command can also help you to escape - see [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
