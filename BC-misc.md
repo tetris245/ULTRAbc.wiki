@@ -37,6 +37,32 @@ Several automatic features are provided by ULTRAbc:
 
   Note: for the status of Moaner settings, you need to use /moaner status - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
 
+## Hotkeys
+
+Several hotkeys can be enabled/disabled with UBC - for more info about the options of the /uset command, see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
+
+### In friendlist (IN NEXT VERSION)
+
+_Toggle commmand: /uset frkeys_  
+
+_They allow to get clickable links in another lobby you have access if you are in a lobby (not in a room):_
+
+_F = female club - G = mixed club - H = male club - J = asylum_
+
+They can be used only when you are only in the list of current online friends
+
+_Note that they will not work if  you are in the search input or send beep zone._
+
+### On numeric pad
+
+Toggle commmand: /uset hotkeys 
+
+Numpad Divide (/) = fast leave - corresponds to the /quit command, but without a specific optional text
+
+Numpad Multiply (*) = total release - corresponds to the /totalrelease command, but only for yourself
+
+More info about the corresponding commands in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
+
 ## Log commands
 
 Two commands are related to log in/out:
