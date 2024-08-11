@@ -82,11 +82,11 @@ Your choice is automatically saved locally. If you need to go back to default se
 
      _IN NEXT VERSION: - _frkeys_ to enable/disable hotkeys in the Friendlist, only on the list of current online friends:_
         
-        _They allow to get clickable links in another lobby you have access if you are in a lobby (not in a room):_
+     _They allow to get clickable links in another lobby you have access if you are in a lobby (not in a room):_
 
-        _F = female club - G = mixed club - H = male club - J = asylum_
+     _F = female club - G = mixed club - H = male club - J = asylum_
 
-        _Note that they will not work if  you are in the search input or send beep zone._
+     _Note that they will not work if  you are in the search input or send beep zone._
 
      - _fullseed_ to enable/disable full solution for intricate and high security locks
 
