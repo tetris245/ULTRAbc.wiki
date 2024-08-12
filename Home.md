@@ -21,7 +21,7 @@ Several commands require to specify a target. It can be
 - **the Member Number** - this way is safe, no risk of a failed command.
 
 With most concerned commands, it's possible not to specify the target. In this case, the command is executed on the player.
-However, specifying the target is mandatory in some commands: /hint, /lock, /spin, /unlock and /whisper.
+However, specifying the target is mandatory in some commands: /hint, /lock, /spin, /unlock.
 
 Notes: 
 
