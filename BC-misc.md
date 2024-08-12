@@ -6,7 +6,7 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto Better Chat Search** by addition of room types buttons in Chat Search
 
-* **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall, Chat Search and Friendlist, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
+* **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall and Chat Search, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
 
 * **Auto Extension of Emotes to Whispers** (messages starting with * or **). If you are in whisper mode, you need to first leave this mode if you want to send a public emote, that will be seen by every player in the chat room. Other solution: use /me or /action (standard BC commands).
 
