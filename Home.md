@@ -81,7 +81,7 @@ The extra buttons in wardrobe are mentioned in the bondage page, the automatic f
 
 * [BC kd command](https://github.com/tetris245/ULTRAbc/wiki/BC-kd-command) - info by using **/uhelp kd**
 
-* [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands) - info about misc commands by using **/uhelp misc** - includes automatic features and hotkeys
+* [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands) - info about misc commands by using **/uhelp misc** - the wiki page also includes info about automatic features and hotkeys
 
 * [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands) - info by using **/uhelp settings**
 
