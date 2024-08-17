@@ -25,7 +25,7 @@
 ## Commands
 Several commands are related to talking or whispering.
 
-Note that the different garbling commands have as effect that your messages and whispers are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool. However, you can use the double talk (and whisper) mode.
+Note that the different garbling commands have as effect that your messages and whispers are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool. 
 
 ### Permanent commands
 
