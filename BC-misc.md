@@ -41,17 +41,17 @@ Several automatic features are provided by ULTRAbc:
 
 Several hotkeys can be enabled/disabled with UBC - for more info about the options of the /uset command, see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands).
 
-### In friendlist (IN NEXT VERSION)
+### In friendlist
 
-_Toggle commmand: **/uset frkeys**_  
+Toggle commmand: **/uset frkeys** 
 
-_They allow to get clickable links in another lobby you have access if you are in a lobby (not in a room):_
+They allow to get clickable links in another lobby you have access if you are in a lobby (not in a room):
 
-_F = female club - G = mixed club - H = male club - J = asylum_
+F = female club - G = mixed club - H = male club - J = asylum
 
-_They can be used only when you are only in the list of current online friends_
+They can be used only when you are only in the list of current online friends
 
-_Note that they will not work if  you are in the search input or send beep zone._
+Note that they will not work if  you are in the search input or send beep zone.
 
 ### On numeric pad
 
