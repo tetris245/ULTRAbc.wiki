@@ -24,7 +24,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
 * **/bglist** to display the list of all available standard backgrounds (between 0 and a maximum that can vary)
   
-  Note: there are also background commands that can only be used if you are administrator of a chat room - see [BC admin commands](https://github.com/tetris245/ULTRAbc/wiki/BC-admin-commands), especially the above mentioned **/bg1** command
+Note: there are also background commands that can only be used if you are administrator of a chat room - see [BC admin commands](https://github.com/tetris245/ULTRAbc/wiki/BC-admin-commands), especially the above mentioned **/bg1** command
 
 ## Club Card Game commands
 
