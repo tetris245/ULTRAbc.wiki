@@ -76,7 +76,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 
      - _bgall_ to use all available standard backgrounds with the buttons in Private Room (SP) instead of only 43 backgrounds
 
-      Note: Besides the existing buttons to change background of Main Hall and Private Rom (SP), UBC adds 2 extra buttons to change background of Friend List and Timer Cell
+       Note: Besides the existing buttons to change background of Main Hall and Private Rom (SP), UBC adds 2 extra buttons to change background of Friend List and Timer Cell
 
      - _dolltalk_ to enable/disable the doll talk (and whisper) mode
 
