@@ -75,7 +75,7 @@ This command generally requires one or two parameters:
 * **/moaner status** to display the current status of the moaner script
 
 * **/moaner profile** to display the profiles help
-* **/moaner profile** (profilename) to select a moaning profile (10 profiles are available: default, bunny, cow, dog, fox, mouse, neko, pig, puppy, wildfox)
+* **/moaner profile** (profilename) to select a moaning profile (11 profiles are available: default, bunny, cow, dog, fox, mouse, neko, pig, puppy, wildfox, wolfy)
 
 It is also possible to only partially use this script with these options (all enabled by default, except xvibe):
 
