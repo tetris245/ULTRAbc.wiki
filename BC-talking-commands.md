@@ -47,7 +47,7 @@ Note that the different garbling commands have as effect that your messages and 
 
   Available animals:
 
-  1 bunny - 2 cow - 3 fox - 4 kitty - 5 mouse - 6 pig - 7 pony - 8 puppy
+  1 bunny - 2 cow - 3 fox - 4 kitty - 5 mouse - 6 pig - 7 pony - 8 puppy - 9 wolfy
 
   Use 0 to go back to human talk mode
 
@@ -77,7 +77,7 @@ Note that the different garbling commands have as effect that your messages and 
 
   Available animals:
 
-  1 bunny - 2 cow - 3 fox - 4 kitty - 5 mouse - 6 pig - 7 pony - 8 puppy
+  1 bunny - 2 cow - 3 fox - 4 kitty - 5 mouse - 6 pig - 7 pony - 8 puppy - 9 wolfy
 
   This command does not override the 'permanent' animal talk mode, forced witb the /ptalk command. That's why it is recommended to use /atalk only when you are in human talk mode.
 
