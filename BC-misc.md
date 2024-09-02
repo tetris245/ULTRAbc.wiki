@@ -12,6 +12,8 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto Extra Buttons in Main Hall** to access changelog and wiki on github
 
+* **Auto Extra Buttons in Private Room (SP)** to change background of Friend List and Timer Cell
+
 * **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
 
 ## Help commands
