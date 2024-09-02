@@ -22,10 +22,9 @@ You need to be administrator of the chat room to use these commands.
 
   Use /bg2 to get the list of these backgrounds.
 
-
 * **/bg3** (number) to use Bondage College backgrounds as custom backgrounds. Number must be between 1 and 32.
 
   Use /bg3 to get the list of these backgrounds.
 
-  
+Note: there are also background commands that can be used even if you are not administrator of a chat room - see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
 
