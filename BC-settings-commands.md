@@ -1,8 +1,30 @@
 Several commands allow to customize your using of ULTRAbc features. 
 
-Your choice is automatically saved locally. If you need to go back to default settings, use the /killpar command.
+Your choice is automatically saved locally. If you need to go back to default settings, use the **/killpar** command.
 
 **For the Moaner settings, see the /moaner command** in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
+
+## Background commands
+
+* **/bg4** (screen) (background) to select a standard background for the Friend List, the Main Hall, the Private Room (SP) or the Timer Cell
+
+  The bg4 command must be followed by two numbers:
+ 
+  - a number for the concerned screen: 0 = Friend List - 1 = Main Hall - 2 = Private Room (SP) - 3 = Timer Cell
+ 
+  - a number between -1 and a maximum that can vary:
+ 
+    If you don't use BCX: 0 to 164 for official BC backgrounds, 165 to 259 are added if you use the **/bg1** command.
+ 
+    If you don't use BCX: 0 to 164 for official BC backgrounds, 165 for 257 are added by BCX, 258 and 259 are added if you use the **/bg1 **command.
+ 
+    Use -1 to go back to the default background.
+
+    To know which number corresponds to a background that you like, use the **/bglist** command
+
+* **/bglist** to display the list of all available standard backgrounds (between 0 and a maximum that can vary)
+  
+  Note: there are also background commands that can only be used if you are administrator of a chat room - see [BC admin commands](https://github.com/tetris245/ULTRAbc/wiki/BC-admin-commands), especially the above mentioned /bg1 command
 
 ## Club Card Game commands
 
