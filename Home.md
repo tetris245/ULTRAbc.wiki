@@ -55,7 +55,7 @@ Notes:
 
 **If you don't use FBC/WCE, but only the Uwall mod, you need to use the toggle /uwall command**
 
-As alernative, you can add your friends to your Ulist - For info about the Ulist commands, see [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc). 
+As alternative, you can add your friends to your Ulist - For info about the Ulist commands, see [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc). 
 
 ## Wiki and uhelp command
 
