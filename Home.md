@@ -43,6 +43,10 @@ Notes:
 
    Uwall is very simple mod to protect you from trolls abusing ULTRAbc commands with target. 
 
+   Also protected by Uwall: 
+   - the green UBC buttons in the wardrobe (Export/Import)
+   - a specific feature in the unrestrict total mode
+
    If you use the FBC/WCE mod, this protection is enabled by default.
 
    If you don't use the FBC/WCE mod, you can install the stand-alone version: https://github.com/tetris245/Uwall
