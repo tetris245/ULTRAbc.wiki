@@ -105,4 +105,4 @@ To quit the unrestrict mode, you need to make a page refresh or a complete log o
 
   Notes: 
   - this command can trigger a BCX warning. Just ignore it (close the breaking message) and enjoy your goddess powers!
-  - to prevent some abuses, a feature of this unrestrict total mode can be blocked by Uwall and allowed by Ulist
+  - to prevent some abuses, a feature of this unrestrict total mode can be blocked by Uwall and allowed by Ulist: simulation that the player has always the appropriate keys
