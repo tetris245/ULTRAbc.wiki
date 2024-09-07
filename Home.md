@@ -45,7 +45,7 @@ Notes:
 
    Also protected by Uwall: 
    - the green UBC buttons in the wardrobe (Export/Import)
-   - a specific feature in the unrestrict total mode
+   - a specific feature in the unrestrict total mode: simulation that the player has always the appropriate keys
 
    If you use the FBC/WCE mod, this protection is enabled by default.
 
