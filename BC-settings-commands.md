@@ -16,7 +16,7 @@ Your choice is automatically saved locally. If you need to go back to default se
  
     If you don't use BCX: 0 to 164 for official BC backgrounds, 165 to 259 are added if you use the **/bg1** command.
  
-    If you don't use BCX: 0 to 164 for official BC backgrounds, 165 for 257 are added by BCX, 258 and 259 are added if you use the **/bg1** command.
+    If you use BCX: 0 to 164 for official BC backgrounds, 165 to 257 are added by BCX, 258 and 259 are added if you use the **/bg1** command.
  
     Use -1 to go back to the default background.
 
