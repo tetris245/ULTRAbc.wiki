@@ -8,7 +8,7 @@ This command will launch the Kinky Dungeon game from a chat room. You need to us
 
 2 - Use **/kd** TWICE without any option to launch the game without cheat
 
-3 - After launching of the game, you can click on the Exit button to go back to the chatroom and use a command with cheat:
+3 - After launching and starting of the game, you can click on the Exit button to go back to the chatroom and use a command with cheat:
 
   * **/kd maxstats** to get high stats and many potions
 
