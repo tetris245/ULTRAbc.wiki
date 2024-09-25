@@ -33,3 +33,5 @@ Several commands can give info about current settings or features of other add-o
   - rsp for Responsive (https://github.com/dDeepLb/BC-Responsive)
 
   - thm for Themed-BC (https://github.com/dDeepLb/Themed-BC)
+
+  - _IN NEXT VERSION: wce for WCE_ (https://github.com/KittenApps/WCE)
