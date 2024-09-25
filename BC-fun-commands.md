@@ -8,6 +8,8 @@ Several commands are related to fun, pain and pleasure:
 
 * **/invisible** to become completely invisible
 
+  _IN NEXT VERSION: The extra slots added by Echo's items/clothes mod are also supported_
+
 * /**poof** (action) to leave the club very fast by disconnecting directly from the chat room. Action is optional (default = poofs away).
 
 * **/sleep** (target) to use the sleeping pill on yourself or another player.
