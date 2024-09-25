@@ -99,12 +99,13 @@ Note: there are also background commands that can only be used if you are admini
      - _bgall_ to use all available standard backgrounds with the buttons in Private Room (SP) instead of only 43 backgrounds
 
        Note: Besides the existing buttons to change background of Main Hall and Private Rom (SP), UBC adds 2 extra buttons to change background of Friend List and Timer Cell
-
-     - _dolltalk_ to enable/disable the doll talk (and whisper) mode
-
-       When enabled, maximum 5 words by message or whisper, and you can't use words with more than 6 characters
+        When enabled, maximum 5 words by message or whisper, and you can't use words with more than 6 characters
 
      - _exitmode_ to toggle between fast exit and slow exit for the OUT button in the chat room
+
+     - _IN NEXT VERSION: extbuttons_ to display + enable / hide + disable the EXT button in chat room for direct access to the Extensions menu_
+
+       _It corresponds to the /xmenu command_ - see [BC extra commands](https://github.com/tetris245/ULTRAbc/wiki/BC-extra-commands).
 
      - _frkeys_ to enable/disable hotkeys in the Friendlist, only on the list of current online friends:
         
@@ -154,7 +155,7 @@ Note: there are also background commands that can only be used if you are admini
 
        More info about the corresponding command in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands).
 
-     - _rglbuttons_ to display + enable / hide + disable the RGL (Real Garbling Level) in chat room
+     - _rglbuttons_ to display + enable / hide + disable the RGL (Real Garbling Level) button in chat room
 
        It corresponds to the /talk -2 command, and is especially useful in the double talk (and whisper) mode.
 
