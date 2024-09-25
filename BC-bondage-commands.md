@@ -62,6 +62,7 @@ When used in the wardrobe of another player, the target must be an UBC user with
 
 Notes:  
 
+- _IN NEXT VERSION: The extra slots added by Echo's items/clothes mod are also supported_
 - If you don't have direct access to the wardrobe, use the /wrobe (target) command. See [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)
 - BCX and FBC options inside the wardrobe are without any effect on ULTRAbc export/import.
 - ULTRAbc export/import does not handle the keys, you can use the /lock command (see below)
