@@ -94,9 +94,11 @@ The syntax is different according the used lock, as all concerned parameters (ex
 * **/lock** (target) (locktype) for these 10 locks:
 
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner
-  - 17 Best Friend (*) - 19 Family
+  - 17 Best Friend (*) - 19 Family - _IN NEXT VERSION: 21 Lewd Crest_ (**)
 
   (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
+
+  (**) This lock requires Echo's items/clothes mod - see https://github.com/emdsa2/-mod
 
 * **/lock** (target) (locktype) (r) for this lock: 9 Five Minutes
 
