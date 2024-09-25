@@ -14,6 +14,8 @@ Several commands can give info about current settings or features of other add-o
 
   In all cases, it also gives info about UBC using and Uwall status, so you know if you can try the spin command or not
 
+* _IN NEXT VERSION: **/xmenu** for direct access to the Extensions menu_
+
 * **/xstatus** (add-on) to display current status of main settings for a specific add-on
 
   Available options:
