@@ -62,7 +62,7 @@ When used in the wardrobe of another player, the target must be an UBC user with
 
 Notes:  
 
-- _IN NEXT VERSION: The extra slots added by Echo's items/clothes mod are also supported_
+- The extra slots added by Echo's items/clothes mod are also supported
 - If you don't have direct access to the wardrobe, use the /wrobe (target) command. See [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)
 - BCX and FBC options inside the wardrobe are without any effect on ULTRAbc export/import.
 - ULTRAbc export/import does not handle the keys, you can use the /lock command (see below)
@@ -95,7 +95,7 @@ The syntax is different according the used lock, as all concerned parameters (ex
 * **/lock** (target) (locktype) for these 10 locks:
 
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner
-  - 17 Best Friend (*) - 19 Family - _IN NEXT VERSION: 21 Lewd Crest_ (**)
+  - 17 Best Friend (*) - 19 Family -  21 Lewd Crest (**)
 
   (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
 
