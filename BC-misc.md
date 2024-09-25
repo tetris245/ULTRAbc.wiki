@@ -18,6 +18,8 @@ Several automatic features are provided by ULTRAbc:
 
 ## Help commands
 
+* _IN NEXT VERSION: **/pmenu** for direct access to the Preferences menu_
+
 * **/uhelp** (category) to display the list of ULTRAbc commands. 
   
   Available categories: bondage, character, chat, clothing, escape, extra, fun, kd, misc, pleasure, settings, talking, visual, zones. 
