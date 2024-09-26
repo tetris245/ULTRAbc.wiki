@@ -103,7 +103,7 @@ Note: there are also background commands that can only be used if you are admini
 
      - _exitmode_ to toggle between fast exit and slow exit for the OUT button in the chat room
 
-     - _extbuttons_ to display + enable / hide + disable the EXT button in chat room for direct access to the Extensions menu_
+     - _extbuttons_ to display + enable / hide + disable the EXT button in chat room for direct access to the Extensions menu
 
        It corresponds to the /xmenu command - see [BC extra commands](https://github.com/tetris245/ULTRAbc/wiki/BC-extra-commands).
 
