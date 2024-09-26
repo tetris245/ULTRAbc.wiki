@@ -103,9 +103,9 @@ Note: there are also background commands that can only be used if you are admini
 
      - _exitmode_ to toggle between fast exit and slow exit for the OUT button in the chat room
 
-     - _IN NEXT VERSION: extbuttons_ to display + enable / hide + disable the EXT button in chat room for direct access to the Extensions menu_
+     - _extbuttons_ to display + enable / hide + disable the EXT button in chat room for direct access to the Extensions menu_
 
-       _It corresponds to the /xmenu command_ - see [BC extra commands](https://github.com/tetris245/ULTRAbc/wiki/BC-extra-commands).
+       It corresponds to the /xmenu command - see [BC extra commands](https://github.com/tetris245/ULTRAbc/wiki/BC-extra-commands).
 
      - _frkeys_ to enable/disable hotkeys in the Friendlist, only on the list of current online friends:
         
