@@ -99,6 +99,9 @@ Note: there are also background commands that can only be used if you are admini
      - _bgall_ to use all available standard backgrounds with the buttons in Private Room (SP) instead of only 43 backgrounds
 
        Note: Besides the existing buttons to change background of Main Hall and Private Rom (SP), UBC adds 2 extra buttons to change background of Friend List and Timer Cell
+
+     - _dolltalk_ to enable/disable the doll talk (and whisper) mode
+
         When enabled, maximum 5 words by message or whisper, and you can't use words with more than 6 characters
 
      - _exitmode_ to toggle between fast exit and slow exit for the OUT button in the chat room
