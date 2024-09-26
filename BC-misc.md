@@ -18,7 +18,7 @@ Several automatic features are provided by ULTRAbc:
 
 ## Help commands
 
-* _IN NEXT VERSION: **/pmenu** for direct access to the Preferences menu_
+* **/pmenu** for direct access to the Preferences menu
 
 * **/uhelp** (category) to display the list of ULTRAbc commands. 
   
