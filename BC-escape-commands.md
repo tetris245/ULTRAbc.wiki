@@ -48,6 +48,8 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   This command can't remove items protected by Lover or Owner locks, except if you use it on yourself or are the lover/owner.  Similar restrictions exist for the Best Friend and Family locks.
 
+  Removing of items protected by Devious locks with this command is possible only if the locked player uses a modified version of the DOGS mod, as these locks are normally protected from cheats.
+
   It can't remove the slave collar.
 
   The default message can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
@@ -60,17 +62,21 @@ Several commands give a limited or extended help when you are helpless in the Bo
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner 
   - 9 Five Minutes - 10 Combination - 11 Safeword - 12 Password - 13 Mistress Timer - 14 Lover Timer 
   - 15 Owner Timer - 16 Timer Password - 17 Best Friend* - 18 Best Friend Timer* - 19 Family
-  - 20 Portal Link - 21 Lewd Crest**
+  - 20 Portal Link - 21 Lewd Crest** - IN NEXT VERSION: _22 Devious Padlock*** (when enabled)_
 
   (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
 
   (**) This lock requires Echo's items/clothes mod - see https://github.com/emdsa2/-mod
+
+  (***) This lock requires that the locked player uses a modified version of the DOGS mod, as it is normally protected from cheats - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff
 
   This command can't remove Lover or Owner locks, except if you use it on yourself or are the lover/owner. Similar restrictions exist for the Best Friend and Family locks.
 
 * **/untie** (target) to remove all bindings on a specified player.
 
   This command can't remove items protected by Lover or Owner locks, except if you use it on yourself or are the lover/owner.  Similar restrictions exist for the Best Friend and Family locks.
+
+  Removing of items protected by Devious locks with this command is possible only if the locked player uses a modified version of the DOGS mod, as these locks are normally protected from cheats.
 
   The default message can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
