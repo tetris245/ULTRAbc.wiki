@@ -4,13 +4,15 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto Alternative Support for OOC Mode** by allowing to use a comma to start a message. The comma is converted into a bracket and another bracket is added at the end of your message.
 
+* _IN NEXT VERSION: **Auto BACK button in all Preferences screens**  (except the screens added by extensions), so you can fastly go back to the chat room, the Main Hall or the Asylum Entrance_
+
 * **Auto Better Chat Search** by addition of room types buttons in Chat Search
 
 * **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall and Chat Search, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
 
 * **Auto Extension of Emotes to Whispers** (messages starting with * or **). If you are in whisper mode, you need to first leave this mode if you want to send a public emote, that will be seen by every player in the chat room. Other solution: use /me or /action (standard BC commands).
 
-* **Auto Extra Buttons in Main Hall** to access changelog and wiki on github
+* **Auto Extra Buttons in Main Hall** to access changelog and wiki on github (+ _IN NEXT VERSION: direct access to the "Main" Preferences screen and the Extensions screen_)
 
 * **Auto Extra Buttons in Private Room (SP)** to change background of Friend List and Timer Cell
 
