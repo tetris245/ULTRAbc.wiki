@@ -108,5 +108,6 @@ To quit the unrestrict mode, you need to make a page refresh or a complete log o
   Besides the /unrestrict soft effects, it allows to be domme and submissive at the same time, so you can act like an unbound person while being bound, and there are so many possibilities: change the item settings, bind other players, remove your bindings, etc...
 
   Notes: 
-  - this command can trigger a BCX warning. Just ignore it (close the breaking message) and enjoy your goddess powers!
-  - to prevent some abuses, a feature of this unrestrict total mode can be blocked by Uwall and allowed by Ulist: simulation that the player has always the appropriate keys
+  - Removing of items protected by Devious locks with this command is possible only if the locked player uses a modified version of the DOGS mod, as these locks are normally protected from cheats.
+  - This command can trigger a BCX warning. Just ignore it (close the breaking message) and enjoy your goddess powers!
+  - To prevent some abuses, a feature of this unrestrict total mode can be blocked by Uwall and allowed by Ulist: simulation that the player has always the appropriate keys
