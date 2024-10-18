@@ -95,7 +95,7 @@ The syntax is different according the used lock, as all concerned parameters (ex
 * **/lock** (target) (locktype) for these 11 locks:
 
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner
-  - 17 Best Friend (*) - 19 Family -  21 Lewd Crest (**) - IN NEXT VERSION: _22 Devious Padlock (***)_
+  - 17 Best Friend* - 19 Family -  21 Lewd Crest** - IN NEXT VERSION: _22 Devious*** (when enabled)_
 
   (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
 
