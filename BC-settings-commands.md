@@ -110,7 +110,7 @@ Note: there are also background commands that can only be used if you are admini
 
        It corresponds to the /xmenu command - see [BC extra commands](https://github.com/tetris245/ULTRAbc/wiki/BC-extra-commands).
 
-     - _IN NEXT VERSION: _fixperm_ to enable/disable automatic change of your general item permission when using the BC safeword command or the revert option in the safeword menu_
+     - _fixperm_ to enable/disable automatic change of your general item permission when using the BC safeword command or the revert option in the safeword menu
 
      - _frkeys_ to enable/disable hotkeys in the Friendlist, only on the list of current online friends:
         
