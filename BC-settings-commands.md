@@ -76,7 +76,7 @@ Note: there are also background commands that can only be used if you are admini
 
 ## Room commands
 
-* **/roomsize** (players) to set maximum players (between 2 and 20) per room in Chat Search for normal and hybrid rooms_
+* **/roomsize** (players) to set maximum players (between 2 and 20) per room in Chat Search for normal and hybrid rooms
 
   By defaut, it is 20. If you prefer to see all players on an unique screen, choose a value between 2 and 10.
 
