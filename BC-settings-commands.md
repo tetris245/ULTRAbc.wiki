@@ -162,7 +162,7 @@ Note: there are also background commands that can only be used if you are admini
 
      - _rglbuttons_ to display + enable / hide + disable the RGL (Real Garbling Level) button in chat room
 
-       It corresponds to the /talk -2 command, and is especially useful in the double talk (and whisper) mode.
+       It corresponds to the /talk -2 command.
 
        More info about the corresponding command in [BC talking commands](https://github.com/tetris245/ULTRAbc/wiki/BC-talking-commands).
 
