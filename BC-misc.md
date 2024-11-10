@@ -4,7 +4,7 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto Alternative Support for OOC Mode** by allowing to use a comma to start a message. The comma is converted into a bracket and another bracket is added at the end of your message.
 
-* **Auto BACK button in all Preferences screens**  (except the screens added by extensions), so you can fastly go back to the chat room, the Main Hall or the Asylum Entrance
+* **Auto BACK button in all Preferences screens**  (except the screens added by extensions), so you can fastly go back to the chat room, the Main Hall or the Asylum Entrance (or any other starting screen)
 
 * **Auto Better Chat Search** by addition of room types buttons in Chat Search
 
