@@ -1,8 +1,6 @@
-Several commands allow to customize your using of ULTRAbc features. 
+Several commands allow to customize your using of ULTRAbc features. _IN NEXT VERSION: You will find many settings with info in the GUI_
 
 Your choice is automatically saved locally. If you need to go back to default settings, use the **/killpar** command.
-
-**For the Moaner settings, see the /moaner command** in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
 
 ## Background commands
 
@@ -27,6 +25,8 @@ Your choice is automatically saved locally. If you need to go back to default se
 Note: there are also background commands that can only be used if you are administrator of a chat room - see [BC admin commands](https://github.com/tetris245/ULTRAbc/wiki/BC-admin-commands), especially the above mentioned **/bg1** command
 
 ## Club Card Game commands
+
+_IN NEXT VERSION: these commands will be removed as the corresponding settings can be found in the GUI_
 
 * **/carddesk** (desk) to set a specific desk as default desk for the Bondage Club Card Game
 
@@ -91,6 +91,8 @@ Note: there are also background commands that can only be used if you are admini
 * **/uset** (setting) to toggle a specific UBC setting
 
    Available options: 
+        
+       _IN NEXT VERSION: most of these options will be removed as the corresponding settings can be found in the GUI_
 
      - _autojoin_ to enable/disable Auto-Join feature to enter a full room as soon as it is possible
 
