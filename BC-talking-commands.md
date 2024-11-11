@@ -41,7 +41,7 @@ Note that the different garbling commands have as effect that your messages and 
 
   - this command can trigger a BCX warning. Just ignore it (close the breaking message)!
 
-* **/moaner** to apply specific moans when you're horny and stimulated. More info in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands).
+* **/moaner** to apply specific moans when you're horny and stimulated. More info in [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands). _IN NEXT VERSION: this command will be removed as the corresponding settings can be found in the GUI_
 
 * **/ptalk** (animal) to force a specific animal talk (or whisper) mode
 
