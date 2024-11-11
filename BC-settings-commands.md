@@ -92,7 +92,7 @@ _IN NEXT VERSION: these commands will be removed as the corresponding settings c
 
    Available options: 
         
-       _IN NEXT VERSION: most of these options will be removed as the corresponding settings can be found in the GUI_
+  _IN NEXT VERSION: most of these options will be removed as the corresponding settings can be found in the GUI_
 
      - _autojoin_ to enable/disable Auto-Join feature to enter a full room as soon as it is possible
 
