@@ -22,7 +22,7 @@ You need to be administrator of the chat room to use these commands.
 
   Use /bg2 to get the list of these backgrounds.
 
-* **/bg3** (number) to use Bondage College backgrounds as custom backgrounds. Number must be between 1 and 32.
+* **/bg3** (number) to use Bondage College or Bondage Teacher backgrounds as custom backgrounds. Number must be between 1 and 32 _(35 IN NEXT VERSION)_
 
   Use /bg3 to get the list of these backgrounds.
 
