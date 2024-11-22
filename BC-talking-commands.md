@@ -27,6 +27,8 @@ Several commands are related to talking or whispering.
 
 Note that the different garbling commands have as effect that your messages and whispers are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool. 
 
+**You can also use the Moaner, available in the UBC GUI.**
+
 ### Permanent commands
 
 * **/hear** (hearmode) to force a specified hearing mode, no matter you have items that make you deaf or not.
