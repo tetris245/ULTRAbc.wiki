@@ -58,3 +58,4 @@ Several commands are related to fun, pain and pleasure:
                     
   Available orgasm modes: 0 Allow - 1 Punish
 
+  **You can also use the Moaner, available in the UBC GUI.**
