@@ -20,7 +20,7 @@ Several automatic features are provided by ULTRAbc:
 
 ## Help commands
 
-_IN NEXT VERSION * **/mstatus** to display current status of the Moaner_ 
+* **/mstatus** to display current status of the Moaner
 
 * **/pmenu** for direct access to the Preferences menu
 
