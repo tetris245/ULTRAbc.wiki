@@ -1,6 +1,6 @@
 ## RGL button and talk -2 command
 
-   **RGL** means Real Garbling Level. You can enable/disable the RGL button with the toggle command **/uset rglbuttons**.
+   **RGL** means Real Garbling Level. You can enable/disable the RGL button in the UBC GUI.
 
    This button and the equivalent command **/talk -2** allows to get info about your current garbling level at any moment. This garbling level is based on the currently worn gags and other items restraining talking (including LSCG collar and spells).
 
