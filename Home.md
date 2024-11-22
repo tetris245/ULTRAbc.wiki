@@ -2,17 +2,17 @@ Welcome to the ULTRAbc wiki!
 
 For any inquiries, join https://discord.gg/JUvYfSpCmN
 
-_IN NEXT VERSION ## Graphical user interface (GUI)_
+## Graphical user interface (GUI)
 
-_Since version 4.0, ULTRAbc comes with a GUI with many settings._
+Since version 4.0, ULTRAbc comes with a GUI with many settings.
 
-_This GUI is based on the BCTweaks GUI and is under GPLv3 license (thanks to agicitag for this powerful code!)._
+This GUI is based on the BCTweaks GUI and is under GPLv3 license (thanks to agicitag for this powerful code!).
 
-_First version of this GUI for UBC comes with the following options: Buttons, Cards, Cheats, Hotkeys, Misc, Moaner._
+Current version of this GUI for UBC comes with the following options: Buttons, Cards, Cheats, Hotkeys, Misc, Moaner.
 
-_Each option has its own page with several settings. You can get more info about a setting by clicking on it._
+Each option has its own page with several settings. You can get more info about a setting by clicking on it.
 
-_It means more comfort for the UBC users and also that details about these settings don't need to be explained in this wiki._
+It means more comfort for the UBC users and also that details about these settings don't need to be explained in this wiki.
 
 ## Commands and features
 
