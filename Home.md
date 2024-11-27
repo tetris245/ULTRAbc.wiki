@@ -59,17 +59,17 @@ Notes:
    - the green UBC buttons in the wardrobe (Export/Import)
    - a specific feature in the unrestrict total mode: simulation that the player has always the appropriate keys
 
-   If you use the FBC/WCE mod, this protection is enabled by default.
+   If you use the WCE mod, this protection is enabled by default.
 
-   If you don't use the FBC/WCE mod, you can install the stand-alone version: https://github.com/tetris245/Uwall
+   If you don't use the WCE mod, you can install the stand-alone version: https://github.com/tetris245/Uwall
 
    **How to disable the Uwall protection?**
 
 **To fully enjoy all the UBC features, you need to disable Uwall, at least when you play with friends.**
 
-**If you use the FBC/WCE mod, you need to unselect the case in Immersion Settings**
+**If you use the WCE mod, you need to unselect the case in Immersion Settings**
 
-**If you don't use FBC/WCE, but only the Uwall mod, you need to use the toggle /uwall command**
+**If you don't use WCE, but only the Uwall mod, you need to use the toggle /uwall command**
 
 As alternative, you can add your friends to your Ulist - For info about the Ulist commands, see [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc). 
 
