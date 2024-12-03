@@ -1,3 +1,6 @@
+_NEXT VERSION: With exception of the 'temporary commands', all features of this page are integrated in the GUI_
+
+
 ## RGL button and talk -2 command
 
    **RGL** means Real Garbling Level. You can enable/disable the RGL button in the UBC GUI.
