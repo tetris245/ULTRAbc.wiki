@@ -24,7 +24,7 @@ Many commands require parameters. When used without any parameter, they will giv
 
 Special case: To know how to use the /kd command (access to Kinky Dungeon), you need to use **/uhelp kd**.
 
-Note: Some UBC features are automatic - see [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands)
+Note: Some UBC features are automatic - see [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc)
 
 ## Commands with target
 
@@ -97,7 +97,7 @@ The extra buttons in wardrobe are mentioned in the bondage page, the automatic f
 
 * [BC kd command](https://github.com/tetris245/ULTRAbc/wiki/BC-kd-command) - info by using **/uhelp kd**
 
-* [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands) - info about misc commands by using **/uhelp misc** - the wiki page also includes info about automatic features
+* [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc) - info about misc commands by using **/uhelp misc** - the wiki page also includes info about automatic features
 
 * [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands) - info by using **/uhelp settings**
 
