@@ -1,4 +1,4 @@
-Several commands allow to customize your using of ULTRAbc features. _IN NEXT VERSION: You will find many settings with info in the GUI_
+Several commands allow to customize your using of ULTRAbc features. Note: Since version 4.0, many settings are available in the GUI and the old commands have been removed.
 
 Your choice is automatically saved locally. If you need to go back to default settings, use the **/killpar** command.
 
