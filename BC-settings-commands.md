@@ -9,6 +9,8 @@ Your choice is automatically saved locally. If you need to go back to default se
   The bg4 command must be followed by two numbers:
  
   - a number for the concerned screen: 0 = Friend List - 1 = Main Hall - 2 = Private Room (SP) - 3 = Timer Cell
+
+    _IN NEXT VERSION: 0 = Club Card Game - 1 = Friend List - 2 = Main Hall - 3 = Private Room (SP) - 4 = Timer Cell_
  
   - a number between -1 and a maximum that can vary:
  
