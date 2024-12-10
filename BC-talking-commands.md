@@ -1,29 +1,6 @@
-_NEXT VERSION: With exception of the 'temporary commands', all features of this page are integrated in the GUI_
+With exception of the 'temporary commands', all talking features are integrated in the GUI since version 4.1. 
 
-
-## RGL button and talk -2 command
-
-   **RGL** means Real Garbling Level. You can enable/disable the RGL button in the UBC GUI.
-
-   This button and the equivalent command **/talk -2** allows to get info about your current garbling level at any moment. This garbling level is based on the currently worn gags and other items restraining talking (including LSCG collar and spells).
-
-  This info is automatically given when using the emergency buttons, hotkeys or commands to release yourself.
-
-  You can also use this button as emergency button if you can't talk while not being gagged, in some cases.
-
-## Talking modes
-
-### Doll talk (and whisper) mode
-
-   Use the **/uset dolltalk** command to enable/disable this mode.
-
-   When enabled, maximum 5 words by message or whisper, and you can't use words with more than 6 characters.
-
-   The respect of these rules is checked in the original version of your message or whisper, before its altering by stuttering, the Moaner, babytalk, gagtalk, animal talk.
- 
-### No-whisper mode
-
-   Use the toggle command **/uset nowhisper** to enable/disable this mode that will prevent you to whisper.
+Check also the Buttons option for a basic or extended use of the RGL button, synchronized with the forced gagtalk/whisper level.
 
 ## Commands
 Several commands are related to talking or whispering.
@@ -32,48 +9,8 @@ Note that the different garbling commands have as effect that your messages and 
 
 **You can also use the Moaner, available in the UBC GUI.**
 
-### Permanent commands
+### Permanent commands - see the GUI
 
-* **/hear** (hearmode) to force a specified hearing mode, no matter you have items that make you deaf or not.
-
-  Hearmode is a number between 0 and 4:
-
-  - 0 normal hearing - 1 light deafness - 2 normal deafness - 3 heavy deafness - 4 total deafness
-
-  Notes:
-
-  - a full relog is requested to leave this forced hearing mode
-
-  - this command can trigger a BCX warning. Just ignore it (close the breaking message)!
-
-* **/ptalk** (animal) to force a specific animal talk (or whisper) mode
-
-  Available animals:
-
-  1 bunny - 2 cow - 3 fox - 4 kitty - 5 mouse - 6 pig - 7 pony - 8 puppy - 9 wolfy
-
-  Use 0 to go back to human talk mode
-
-  Remark about whispers: use the click on the other character, or select it by /whisper without message, or use the FBC/WCE /w command to stay in the animal whisper mode
-
-* **/stutter** (stuttermode) to force a specified stuttering mode to talk or whisper, no matter you are vibed or not.
- 
-  Stuttermode is a number between 0 and 4:
-
-  - 0 no stuttering - 1 light stuttering - 2 normal stuttering - 3 heavy stuttering - 4 total stuttering
-
-* **/talk** (talkmode) to enable a specific talk or whisper mode, no matter you are gagged or not. 
-
-   If you are gagged, only higher garbling levels to the level produced by the gag can become effective this way. The garbling level will be applied in all cases, even if you are in rp difficulty and have checked the case to ignore garbling.
-
-  Talkmode is a number between -2 and 9:
-
-  - -2 real gag talk with garbling level based on the currently worn gags and other items restraining talking (including LSCG collar and spells)
-  - -1 baby talk
-  - 0 normal talk
-  - 1 almost no gag talk - 2 very light gag talk - 3 light gag talk - 4 easy gag talk
-  - 5 normal gag talk - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
-   
 ### Temporary commands
 
 * **/atalk** (animal) (stuffhere) to speak once as a specified animal
