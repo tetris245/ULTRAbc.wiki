@@ -8,9 +8,9 @@ Your choice is automatically saved locally. If you need to go back to default se
 
   The bg4 command must be followed by two numbers:
  
-  - a number for the concerned screen: 0 = Friend List - 1 = Main Hall - 2 = Private Room (SP) - 3 = Timer Cell
+  - a number for the concerned screen: 
 
-    _IN NEXT VERSION: 0 = Club Card Game - 1 = Friend List - 2 = Main Hall - 3 = Private Room (SP) - 4 = Timer Cell_
+    0 = Club Card Game - 1 = Friend List - 2 = Main Hall - 3 = Private Room (SP) - 4 = Timer Cell
  
   - a number between -1 and a maximum that can vary:
  
@@ -78,15 +78,11 @@ Note: there are also background commands that can only be used if you are admini
 
        When enabled, this feature is activated when you click on a chat room, even when the room is full.
 
-     - _dolltalk_ to enable/disable the doll talk (and whisper) mode _IN NEXT VERSION: Will be integrated in the GUI_
-
-        When enabled, maximum 5 words by message or whisper, and you can't use words with more than 6 characters
-
      - _magictoys_ to enable/disable addition of vibes under locked chastity for trap mode in map rooms 
 
        For more info, see **/maptrap** command in [BC chat commands](https://github.com/tetris245/ULTRAbc/wiki/BC-chat-commands).
 
-     - _nowhisper_ to enable/disable the no-whisper mode _IN NEXT VERSION: Will be integrated in the GUI_
+
 
      
   
