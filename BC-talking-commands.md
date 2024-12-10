@@ -1,13 +1,13 @@
 With exception of the 'temporary commands', all talking features are integrated in the GUI since version 4.1. 
 
-Check also the Buttons option for a basic or extended use of the RGL button, synchronized with the forced gagtalk/whisper level.
+Check the Buttons option of the GUI for a basic or extended use of the RGL button, synchronized with the forced gagtalk/whisper level.
+
+**You can also use the Moaner, available in the UBC GUI.**
 
 ## Commands
 Several commands are related to talking or whispering.
 
 Note that the different garbling commands have as effect that your messages and whispers are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool. 
-
-**You can also use the Moaner, available in the UBC GUI.**
 
 ### Permanent commands 
 
