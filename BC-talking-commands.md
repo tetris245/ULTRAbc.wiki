@@ -29,12 +29,11 @@ See the GUI
 
    If you are gagged, only higher garbling levels to the level produced by the gag can become effective this way. The garbling level will be applied in all cases, even if you are in rp difficulty and have checked the case to ignore garbling.
 
-   Talkmode is a number between 0 and 9:
+   Talkmode is a number between 0 and 10:
 
    - 0 real gag talk with garbling level based on the currently worn gags and other items restraining talking (including LSCG collar and spells)
-   - 1 almost no gag talk
-   - 2 very light gag talk - 3 light gag talk - 4 easy gag talk - 5 normal gag talk 
-   - 6 medium gag talk - 7 heavy gag talk - 8 very heavy gag talk - 9 total gag talk
+   - 1 almost no gag talk - 2 very light gag talk - 3 light gag talk - 4 easy gag talk - 5 normal gag talk 
+   - 6 medium gag talk - 7 heavy gag talk - 8 better heavy gag talk - 9 very heavy gag talk - 10 total gag talk
    
 * **/stalk** (stuttermode) (stuffhere) to speak once in a specified stuttering mode
 
