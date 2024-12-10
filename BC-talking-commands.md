@@ -9,7 +9,9 @@ Note that the different garbling commands have as effect that your messages and 
 
 **You can also use the Moaner, available in the UBC GUI.**
 
-### Permanent commands - see the GUI
+### Permanent commands 
+
+See the GUI
 
 ### Temporary commands
 
