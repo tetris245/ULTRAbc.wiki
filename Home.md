@@ -8,7 +8,7 @@ Since version 4.0, ULTRAbc comes with a GUI with many settings.
 
 This GUI is based on the BCTweaks GUI and is under GPLv3 license (thanks to agicitag for this powerful code!).
 
-Current version of this GUI for UBC comes with the following options: Buttons, Cards, Cheats, Hotkeys, Misc, Moaner.
+Current version of this GUI for UBC comes with the following options: Buttons, Cards, Cheats, Hotkeys, Misc, Moaner, Talking.
 
 Each option has its own page with several settings. You can get more info about a setting by clicking on it.
 
