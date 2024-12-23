@@ -24,6 +24,8 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 ## Extended help
 
+* _NEXT VERSION: the code, ptcode, pw and timeleft commands are replaced by /infolock to give info (code, password, time left) for lock used on worn item in slot selected by clicking on yourself or another player - An option in GUI gives access to this command_
+
 * **/code** (target) to reveal codes used for current combination locks on specified target
 
 * **/ptcode** (target) to reveal codes used on items controlled by portal link on specified target
