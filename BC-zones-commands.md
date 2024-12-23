@@ -32,9 +32,9 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
   Full random mission with random.
 
-* **/prison** (minutes) to stay in Pandora prison for a specified time. It must be at least one minute. More than 60 minutes is possible. _NEXT VERSION renamed as prison1_
+* **/prison1** (minutes) to stay in Pandora prison for a specified time. It must be at least one minute. More than 60 minutes is possible. 
 
-* _NEXT VERSION: prison2 (minutes) to be sent to online Pandora prison, after an automatic relog. More than 1 day (1440 minutes) is possible. If you don't automatically enter a Pandora prison after the relog, leave the current room and/or click on Exit in Chat Search._
+* **/prison2** (minutes) to be sent to online Pandora prison, after an automatic relog. More than 1 day (1440 minutes) is possible. If you don't automatically enter a Pandora prison after the relog, leave the current room and/or click on Exit in Chat Search.
 
 * **/store** to leave chatroom and go to store. You will be able to see and buy hidden items.
  
