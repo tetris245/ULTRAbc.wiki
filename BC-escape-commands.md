@@ -24,13 +24,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 ## Extended help
 
-* _NEXT VERSION: the code, ptcode, pw and timeleft commands are replaced by /infolock to give info (code, password, time left) for lock used on worn item in slot selected by clicking on yourself or another player - An option in GUI gives access to this command_
-
-* **/code** (target) to reveal codes used for current combination locks on specified target
-
-* **/ptcode** (target) to reveal codes used on items controlled by portal link on specified target
-
-* **/pw** (target) to reveal passwords used for current locks with password on specified target
+* **/infolock** to give info (code, password, time left) for lock used on worn item in slot selected by clicking on yourself or another player. An option in the GUI gives access to this command.
 
 * **/solidity** (value) (target) to change the solidity of most current bindings on specified player.
 
@@ -44,7 +38,6 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   The default message when escaping these devices or helping another player to escape them can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
-* **/timeleft** (target) to reveal remaining time on current timer locks for specified target.
 
 * **/totalrelease** (target) to remove all bindings, collar, harness, chastity, toys on a specified player.
 
