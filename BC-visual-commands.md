@@ -72,7 +72,7 @@
 
 ## Visual commands
 
-* **/blur** (blurlevel) to force a specific global blur level, without need to be blindfolded
+* **/blur** (blurlevel) to force a specific global blur level, without need to be blindfolded _NEXT VERSION Will be replaced by option in GUI_
 
    Blurlevel is a number between 0 and 4:
 
@@ -80,7 +80,7 @@
 
     Note that all will be blurred, also your own character!
 
-* **/see** (visionmode) (blurlevel) to force a specified vision mode and optionally a blur effect level, no matter you have items that make you blind or not, or your settings for the blur effect.
+* **/see** (visionmode) (blurlevel) to force a specified vision mode and optionally a blur effect level, no matter you have items that make you blind or not, or your settings for the blur effect. _NEXT VERSION Will be replaced by option in GUI_
 
   Visionmode is a number between 0 and 3:
 
