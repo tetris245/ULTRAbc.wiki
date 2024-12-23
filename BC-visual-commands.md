@@ -72,29 +72,7 @@
 
 ## Visual commands
 
-* **/blur** (blurlevel) to force a specific global blur level, without need to be blindfolded _NEXT VERSION Will be replaced by option in GUI_
-
-   Blurlevel is a number between 0 and 4:
-
-   - 0 no forced blur effect - 1 light blur effect - 2 normal blur effect - 3 heavy  blur effect - 4 total blur effect
-
-    Note that all will be blurred, also your own character!
-
-* **/see** (visionmode) (blurlevel) to force a specified vision mode and optionally a blur effect level, no matter you have items that make you blind or not, or your settings for the blur effect. _NEXT VERSION Will be replaced by option in GUI_
-
-  Visionmode is a number between 0 and 3:
-
-  - 0 normal vision - 1 light blindness - 2 normal blindness - 3 heavy blindness
-
-  Blurlevel is a number between 0 and 4:
-
-  - 0 no blur effect - 1 light blur effect - 2 normal blur effect - 3 heavy blur effect - 4 total blur effect
-
-  Notes:
-
-  - a full relog is requested to leave this forced vision mode +
-
-  - this command can trigger a BCX warning. Just ignore it (close the breaking message)!
+   Note: See also the Visual options available in the GUI.
 
 * **/trsee** (visor) (deafening module) (chin strap) to change the settings of a worn Techno Helmet, even when you are bound
 
