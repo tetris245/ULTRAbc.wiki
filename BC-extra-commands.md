@@ -26,6 +26,8 @@ Several commands can give info about current settings or features of other add-o
 
   - bctw for BCTweaks (https://github.com/agicitag/BCTweaks)
 
+  _ _NEXT VERSION dogs for DOGS (https://github.com/FurryZoi/Devious-Obligate-Great-Stuff)
+
   - ebch for EBCH (https://gitlab.com/e2466/ebch)
 
   - lscg for LSCG (https://github.com/littlesera/LSCG)
