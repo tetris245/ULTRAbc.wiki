@@ -34,6 +34,8 @@ Several commands give extra features in the chat room.
 
 ## Map commands
 
+  Note: See also the options in the GUI
+
 * **/mapfog** to enable/disable fog in current map room
 
   Note: No visible effect if you have used the /mapfull command to enable full vision and hearing in mapped rooms
@@ -57,14 +59,6 @@ Several commands give extra features in the chat room.
    It also determines if the UBC users are active in the map when a room is hybrid
 
    In all cases, it also gives info about UBC using and Uwall status
-
-* **/maptrap** to toggle traps when you 'walk' on devices in map rooms (current available traps: Bondage Bench, Kennel, Locker, X-Cross) _Will be part of GUI in next version_
-
-  Notes:
-
-  - these traps don't remove locked chastity items or locked toys in private zones
-
-  - they will not add toys under locked chastity except if you have enabled the 'magictoys' mode with the **/uset magictoys** commmand - see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands). 
 
 * **/mapx** (y-position) to change your X coordinate in the map
 
