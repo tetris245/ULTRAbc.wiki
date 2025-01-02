@@ -72,15 +72,13 @@ Note: there are also background commands that can only be used if you are admini
 
 * **/uset** (setting) to toggle a specific UBC setting
 
-   Available options: 
+   Available option: 
 
      - _autojoin_ to enable/disable Auto-Join feature to enter a full room as soon as it is possible
 
        When enabled, this feature is activated when you click on a chat room, even when the room is full.
 
-     - _magictoys_ to enable/disable addition of vibes under locked chastity for trap mode in map rooms _NEXT VERSION: This option will be in the GUI _
 
-       For more info, see **/maptrap** command in [BC chat commands](https://github.com/tetris245/ULTRAbc/wiki/BC-chat-commands).
 
 
 
