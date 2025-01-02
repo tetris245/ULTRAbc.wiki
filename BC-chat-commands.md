@@ -58,7 +58,7 @@ Several commands give extra features in the chat room.
 
    In all cases, it also gives info about UBC using and Uwall status
 
-* **/maptrap** to toggle traps when you 'walk' on devices in map rooms (current available traps: Bondage Bench, Kennel, Locker, X-Cross)
+* **/maptrap** to toggle traps when you 'walk' on devices in map rooms (current available traps: Bondage Bench, Kennel, Locker, X-Cross) _Will be part of GUI in next version_
 
   Notes:
 
