@@ -29,8 +29,9 @@ Note: Some UBC features are automatic - see [BC misc](https://github.com/tetris2
 ## Commands with target
 
 Several commands require to specify a target. It can be 
-- **the real name**, not a nickname. These commands can fail if the targetname includes spaces. 
-- **the Member Number** - this way is safe, no risk of a failed command.
+- **the real name** - this way is not safe, if can fail if the name includes spaces
+- **the nickname** - sure remark as for the real name
+- **the Member Number** - this way is safe, no risk of a failed command
 
 With most concerned commands, it's possible not to specify the target. In this case, the command is executed on the player.
 However, specifying the target is mandatory in some commands: /hint, /lock, /spin, /unlock.
