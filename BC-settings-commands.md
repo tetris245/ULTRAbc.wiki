@@ -56,7 +56,9 @@ Note: there are also background commands that can only be used if you are admini
 
   - Use ! as message to select silent mode (no message) 
 
-## Room commands
+## Room commands 
+
+_Will be removed in next version_
 
 * **/roomsize** (players) to set maximum players (between 2 and 20) per room in Chat Search for normal and hybrid rooms
 
@@ -69,6 +71,8 @@ Note: there are also background commands that can only be used if you are admini
   type is a number between 0 and 3: 0 = all room types - 1 = normal rooms - 2 = hybrid rooms - 3 = map rooms
 
 ## Uset command
+
+_Will be removed in next version_
 
 * **/uset** (setting) to toggle a specific UBC setting
 
