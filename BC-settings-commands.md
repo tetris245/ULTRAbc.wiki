@@ -22,11 +22,13 @@ Your choice is automatically saved locally. If you need to go back to default se
 
     To know which number corresponds to a background that you like, use the **/bglist** command
 
-* **/bglist** to display the list of all available standard backgrounds (between 0 and a maximum that can vary)
+* **/bglist** to display the list of all available standard backgrounds
   
 Note: there are also background commands that can only be used if you are administrator of a chat room - see [BC admin commands](https://github.com/tetris245/ULTRAbc/wiki/BC-admin-commands), especially the above mentioned **/bg1** command
 
 _IN NEXT VERSION * **/bgshow** (bgnumber) to display the link to a specific standard background (when used with WCE feature, the picture can be embedded in the chat)_
+
+   -The bgnumber is between 0 and a maximum that can vary - use /bglist to know which numbers are available_
 
 ## Killpar command
 
