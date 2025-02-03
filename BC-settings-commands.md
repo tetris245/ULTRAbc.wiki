@@ -26,6 +26,8 @@ Your choice is automatically saved locally. If you need to go back to default se
   
 Note: there are also background commands that can only be used if you are administrator of a chat room - see [BC admin commands](https://github.com/tetris245/ULTRAbc/wiki/BC-admin-commands), especially the above mentioned **/bg1** command
 
+_IN NEXT VERSION * **/bgshow** (bgnumber) to display the link to a specific standard background (when used with WCE feature, the picture can be embedded in the chat)_
+
 ## Killpar command
 
 * **/killpar** to kill all UBC/Moaner parameters saved locally. Use it only when some parameters don't seem to work.
