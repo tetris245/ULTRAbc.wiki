@@ -28,7 +28,7 @@ Note: there are also background commands that can only be used if you are admini
 
 _IN NEXT VERSION * **/bgshow** (bgnumber) to display the link to a specific standard background (when used with WCE feature, the picture can be embedded in the chat)_
 
-   -The bgnumber is between 0 and a maximum that can vary - use /bglist to know which numbers are available_
+  _The bgnumber is between 0 and a maximum that can vary - use /bglist to know which numbers are available_
 
 ## Killpar command
 
