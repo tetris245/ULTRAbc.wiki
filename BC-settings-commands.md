@@ -26,11 +26,11 @@ Your choice is automatically saved locally. If you need to go back to default se
   
 Note: there are also background commands that can only be used if you are administrator of a chat room - see [BC admin commands](https://github.com/tetris245/ULTRAbc/wiki/BC-admin-commands), especially the above mentioned **/bg1** command
 
-_IN NEXT VERSION * **/bgshow1** (bgnumber) to display locally clickable link to a specific standard background (when used with WCE feature, the picture can be embedded in the chat)_
+_IN NEXT VERSION * **/bgshow1** (bgnumber) to display locally clickable link to a specific standard background_
 
   _The bgnumber is between 0 and a maximum that can vary - use /bglist to know which numbers are available_
 
-_IN NEXT VERSION * **/bgshow2** (bgnumber) to display in chat link to a specific standard background (when used with WCE feature, the link is clickable and the picture can be embedded in the chat)_
+_IN NEXT VERSION * **/bgshow2** (bgnumber) to send in chat link to a specific standard background (when used with WCE feature, the link is clickable and the picture can be embedded in the chat)_
 
   _The bgnumber is between 0 and a maximum that can vary - use /bglist to know which numbers are available_
 
