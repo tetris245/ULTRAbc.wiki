@@ -1,6 +1,8 @@
-Several commands allow to customize your using of ULTRAbc features. Note: Since version 4.0, many settings are available in the GUI and the old commands have been removed.
+Several commands allow to customize your using of ULTRAbc features. 
 
 Your choice is automatically saved locally. If you need to go back to default settings, use the **/killpar** command.
+
+Since version 4.0, most settings are available in the GUI and the old commands have been removed. Only a few settings are not in the GUI, they are explained below.
 
 ## Background commands
 
@@ -26,13 +28,13 @@ Your choice is automatically saved locally. If you need to go back to default se
   
 Note: there are also background commands that can only be used if you are administrator of a chat room - see [BC admin commands](https://github.com/tetris245/ULTRAbc/wiki/BC-admin-commands), especially the above mentioned **/bg1** command
 
-_IN NEXT VERSION * **/bgshow1** (bgnumber) to display locally clickable link to a specific standard background and embedded picture_
+* **/bgshow1** (bgnumber) to display locally clickable link to a specific standard background and embedded picture
 
-  _The bgnumber is between 0 and a maximum that can vary - use /bglist to know which numbers are available_
+  The bgnumber is between 0 and a maximum that can vary - use /bglist to know which numbers are available
 
-_IN NEXT VERSION * **/bgshow2** (bgnumber) to send in chat link to a specific standard background (when used with WCE feature, the link is clickable and the picture can be embedded in the chat)_
+* **/bgshow2** (bgnumber) to send in chat link to a specific standard background (when used with WCE feature, the link is clickable and the picture can be embedded in the chat)
 
-  _The bgnumber is between 0 and a maximum that can vary - use /bglist to know which numbers are available_
+   The bgnumber is between 0 and a maximum that can vary - use /bglist to know which numbers are available
 
 ## Killpar command
 
@@ -63,39 +65,6 @@ _IN NEXT VERSION * **/bgshow2** (bgnumber) to send in chat link to a specific st
   - Use ? as message to go back to default message
 
   - Use ! as message to select silent mode (no message) 
-
-## Room commands 
-
-_Will be removed in next version_
-
-* **/roomsize** (players) to set maximum players (between 2 and 20) per room in Chat Search for normal and hybrid rooms
-
-  By defaut, it is 20. If you prefer to see all players on an unique screen, choose a value between 2 and 10.
-
-  The rooms that don't respect this maximum will not be displayed in Chat Search, with exception for the full map rooms.
-
-* **/roomtype** (type) to set the room type you want to see in Chat Search
-
-  type is a number between 0 and 3: 0 = all room types - 1 = normal rooms - 2 = hybrid rooms - 3 = map rooms
-
-## Uset command
-
-_Will be removed in next version_
-
-* **/uset** (setting) to toggle a specific UBC setting
-
-   Available option: 
-
-     - _autojoin_ to enable/disable Auto-Join feature to enter a full room as soon as it is possible
-
-       When enabled, this feature is activated when you click on a chat room, even when the room is full.
-
-
-
-
-
-     
-  
 
 
 
