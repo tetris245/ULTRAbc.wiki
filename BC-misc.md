@@ -83,6 +83,8 @@ To quit the unrestrict mode, you need to make a page refresh or a complete log o
      
 * **/unrestrict total** is the full version for dommes (especially the switches).
 
+  This command can't be used when you are in no-escape mode.
+
   Besides the /unrestrict soft effects, it allows to be domme and submissive at the same time, so you can act like an unbound person while being bound, and there are so many possibilities: change the item settings, bind other players, remove your bindings, etc...
 
   Notes: 
