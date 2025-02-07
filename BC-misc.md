@@ -6,7 +6,7 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto BACK button in all Preferences screens**  (except the screens added by extensions), so you can fastly go back to the chat room, the Main Hall or the Asylum Entrance (or any other starting screen)
 
-* **Auto Better Chat Search** by addition of room types buttons in Chat Search
+* **Auto Better Chat Search** by addition of room types buttons and Extensions button in Chat Search
 
 * **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall and Chat Search, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
 
