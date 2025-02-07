@@ -41,7 +41,7 @@ Several automatic features are provided by ULTRAbc:
 
 * **/uroom** to display infos about UBC users and Uwall protection in current room
 
-* **/ustatus** to display current status of main UBC settings (except the Moaner) - see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands). 
+* **/ustatus** to display current status of main UBC settings (except the Moaner) 
 
 ## Hotkeys
 
