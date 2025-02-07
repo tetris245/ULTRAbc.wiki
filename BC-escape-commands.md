@@ -6,7 +6,11 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   The effect is similar to some maid quarters items and can be checked in your profile.
 
+  This command can't be used when you are in no-escape mode.
+
 * **/quit** (action) to leave a chat room, even if the room is locked or your bondage prevents this action. Action is optional, you can add text corresponding to personal action(s).
+
+  This command can't be used when you are in no-escape mode.
 
 * **/removecollar** to temporarily remove the slave/owner collar
 
@@ -22,13 +26,19 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner.
 
+  It can't be used when you are in no-escape mode.
+
 ## Extended help
 
-* **/infolock** to give info (code, password, time left) for lock used on worn item in slot selected by clicking on yourself or another player. An option in the GUI gives access to this command.
+* **/infolock** to give info (code, password, time left) for lock used on worn item in slot selected by clicking on yourself or another player.
+
+   An option in the GUI gives access to this command.
 
 * **/solidity** (value) (target) to change the solidity of most current bindings on specified player.
 
   The value must be between 1 and 99. Use low values to make escape more easy, because high values will make it impossible!
+
+  This command can't be used with a value lower than 20 when you are in no-escape mode.
 
   Special case: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
 
@@ -41,7 +51,9 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 * **/totalrelease** (target) to remove all bindings, collar, harness, chastity, toys on a specified player.
 
-  This command can't remove items protected by Lover or Owner locks, except if you use it on yourself or are the lover/owner.  Similar restrictions exist for the Best Friend and Family locks.
+  This command can't be used when you are in no-escape mode.
+
+  It can't remove items protected by Lover or Owner locks, except if you use it on yourself or are the lover/owner.  Similar restrictions exist for the Best Friend and Family locks.
 
   Removing of items protected by Devious locks with this command is possible only if the locked player uses a modified version of the DOGS mod, as these locks are normally protected from cheats.
 
@@ -49,7 +61,11 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   The default message can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
-* **/unlock** (target) (locktype) to remove all locks or only a specified type of lock on yourself or another player. The lock type is specified by a number between 1 and 20. Specifying the target is mandatory.
+* **/unlock** (target) (locktype) to remove all locks or only a specified type of lock on yourself or another player. 
+
+  This command can't be used when you are in no-escape mode.
+
+  The lock type is specified by a number between 1 and 20. Specifying the target is mandatory.
 
   The default message can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
@@ -69,7 +85,9 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 * **/untie** (target) to remove all bindings on a specified player.
 
-  This command can't remove items protected by Lover or Owner locks, except if you use it on yourself or are the lover/owner.  Similar restrictions exist for the Best Friend and Family locks.
+  This command can't be used when you are in no-escape mode.
+
+  It can't remove items protected by Lover or Owner locks, except if you use it on yourself or are the lover/owner.  Similar restrictions exist for the Best Friend and Family locks.
 
   Removing of items protected by Devious locks with this command is possible only if the locked player uses a modified version of the DOGS mod, as these locks are normally protected from cheats.
 
