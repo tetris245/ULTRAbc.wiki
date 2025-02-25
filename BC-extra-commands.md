@@ -12,7 +12,7 @@ Several commands can give info about current settings or features of other add-o
 
   - A MBS wheel of fortune with custom options - in this case, the list of custom options is displayed
 
-  In all cases, it also gives info about UBC using and Uwall status, so you know if you can try the spin command or not
+  In all cases, it also gives info about UBC using (including the no-escape mode if this mode is enabled) and Uwall status, so you know if you can try the spin command or not
 
 * **/xmenu** for direct access to the Extensions menu
 
