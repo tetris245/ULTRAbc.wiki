@@ -58,7 +58,7 @@ Several commands give extra features in the chat room.
 
    It also determines if the UBC users are active in the map when a room is hybrid
 
-   In all cases, it also gives info about UBC using and Uwall status
+   In all cases, it also gives info about UBC using (including the no-escape mode if this mode is enabled) and Uwall status
 
 * **/mapx** (y-position) to change your X coordinate in the map
 
