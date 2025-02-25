@@ -38,9 +38,9 @@ Several commands give extra features in the chat room.
 
 * **/mapfog** to enable/disable fog in current map room
 
-  Note: No visible effect if you have used the /mapfull command to enable full vision and hearing in mapped rooms
+  Note: No visible effect if you have enabled full vision and hearing in mapped rooms
 
-* **/mapfull** to toggle full vision and hearing in mapped rooms
+* **/mapfull** to toggle full vision and hearing in mapped rooms _Removed in NEXT version_
 
   Notes: 
 
