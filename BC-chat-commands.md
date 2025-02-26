@@ -40,18 +40,6 @@ Several commands give extra features in the chat room.
 
   Note: No visible effect if you have enabled full vision and hearing in mapped rooms
 
-* **/mapfull** to toggle full vision and hearing in mapped rooms _Removed in NEXT version_
-
-  Notes: 
-
-  - When enabled, this feature also removes the fog.
-
-  - When disabled, this feature will also display the fog back, when you don't have disabled it with the /mapfog command.
-  
-  - This feature is automatically disabled if you relog.
-
-  - if you want to get a general scrolling everywhere in the map, also through the walls, trees, etc, you need to use the /unrestrict command - see [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc)
-
 * **/mapkeys** to have all keys for current map room
 
 * **/maproom** to give infos about location of players in current mapped chat room 
