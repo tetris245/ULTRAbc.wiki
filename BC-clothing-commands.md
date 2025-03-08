@@ -16,7 +16,7 @@ Several commands are related to clothes.
 
 * **/wrobe** (target) to access the wardrobe of the specified player, even if your bondage or a rule prevents this action. Your own outfits can be used on this player when his permissions allow it, but you can also use the other features of the wardrobe, including the extra features added by ULTRAbc, BCX or FBC.
 
-## Diaper command
+## Diaper command _WILL BE REMOVED IN NEXT VERSION_
 
 **/diaper** corresponds to the BC-Diaper-Wetter script created by Firefly - see https://github.com/mrbakucamp/BC-Diaper-Wetter - Thanks for the permission :) - This script allows to play an ABDL game when you wear one or two layers of diapers (only bulky and poofy versions).
 
