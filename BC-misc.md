@@ -65,6 +65,8 @@ Two commands are related to log in/out:
 
 ## Unrestrict command
 
+_WILL BE REMOVED IN NEXT VERSION (becomes part of the GUI)_
+
 The unrestrict command is the most powerful ULTRAbc command. Its main goal is to make possible what is normally impossible, it gives you a goddess power. It exists also in a limited version (recommended to submissives).
 
 To quit the unrestrict mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again). If you use the relog  command, you will stay in this special mode.
