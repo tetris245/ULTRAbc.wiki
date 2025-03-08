@@ -42,11 +42,12 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   Special case: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
 
-  To bypass this limitation, use the value 1, it will make disappear some special devices in which the prisoner is. Supported devices:
+  To bypass this limitation, use the value 1, it will make disappear some special restraints in which the prisoner is. Supported restraints:
+  - _IN NEXT VERSION_ armbinder suit
   - futuristic crate
   - wooden rack
 
-  The default message when escaping these devices or helping another player to escape them can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
+  The default message when escaping these restraints or helping another player to escape them can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
 
 * **/totalrelease** (target) to remove all bindings, collar, harness, chastity, toys on a specified player.
