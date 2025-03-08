@@ -34,8 +34,11 @@ Several commands are related to bondage:
 _IN NEXT VERSION it will become  /spin (target) (mode) with 3 optional modes:_
 
   _- a = automatic real spinning (only the options selected by the wheel creator)_
+
   _- i = info about the maximum of options on the wheel (recommended before using r mode)_
+
   _- r = full random spinning (includes also the options not selected by the wheel creator)_
+
    _Note: modes a and r disable the roleplay option_
 
 You can also use
