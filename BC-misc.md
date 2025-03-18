@@ -28,15 +28,15 @@ Several automatic features are provided by ULTRAbc:
 
 ### No-Escape mode
    
-    This mode disables the FREE/OUT buttons and hotkeys, and prevents to use some commands for yourself: 
+   This mode disables the FREE/OUT buttons and hotkeys, and prevents to use some commands for yourself: 
 
-     boost, leave (BCAR), quit, safeworditem, safewordspecific (BCAR), slowleave, solidity (if value < 20), totalrelease, unlock, untie. 
+   boost, leave (BCAR), quit, safeworditem, safewordspecific (BCAR), slowleave, solidity (if value < 20), totalrelease, unlock, untie. 
 
-    If you are in unrestrict total mode when selecting this option, an automatic relog will disable the special goddess mode.
+   If you are in unrestrict total mode when selecting this option, an automatic relog will disable the special goddess mode.
 
 ### No-Whisper mode
 
-    When enabled, you can't use normal whispers. Only OOC and emote whispers are possible. 
+   When enabled, you can't use normal whispers. Only OOC and emote whispers are possible. 
 
    This option is not available when a similar BCX rule is detected as active. In this case, UBC will apply the BCX whisper restrictions, but will not send public messages or add entries to the behaviour log if you try to whisper when it is not allowed.
  
@@ -44,7 +44,7 @@ Several automatic features are provided by ULTRAbc:
 
    This mode is recommended to submissives, but can also be used by dommes.
 
-   Effects of the /unrestrict soft command:
+   Effects of the unrestrict soft mode
    - all hidden items are added in your inventory
    - when blindfolded, you still can use the examine feature, except if you have selected the Total sensory deprivation setting.
    - special items such as suitcase, wooden maid tray, wooden paddle can be used on yourself - using on another player is only possible if this player also uses ULTRAbc in one of the unrestrict modes
