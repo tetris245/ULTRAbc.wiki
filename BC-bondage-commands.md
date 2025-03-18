@@ -24,22 +24,25 @@ Several commands are related to bondage:
 
   Note: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
 
-* **/spin** (target) to allow access to target's wheel of fortune, even when not displayed
-  
+
+
+**/spin** (target) (mode) to allow access to target's wheel of fortune, even when not displayed
+
   If the target does not have a wheel of fortune, a message will inform you.
 
   Tip: If only MBS wheels interest you, it is recommended to first use the /mbsroom command - see [BC extra commands](https://github.com/tetris245/ULTRAbc/wiki/BC-extra-commands) 
 
+  Without any option, you will access to the Wheel of Fortune with all available buttons.
 
-_IN NEXT VERSION it will become  **/spin** (target) (mode) with 3 optional modes:_
+  The options skip this screen for more direct action or info:
+     
+  - **a** = automatic real spinning (only the options selected by the wheel creator)
 
-  _- **a** = automatic real spinning (only the options selected by the wheel creator)_
+  - **i** = info about the maximum of options on the wheel (recommended before using r mode)
 
-  _- **i** = info about the maximum of options on the wheel (recommended before using r mode)_
+  - **r**= full random spinning (includes also the options not selected by the wheel creator)
 
-  _- **r**= full random spinning (includes also the options not selected by the wheel creator)_
-
-   _Note: modes a and r disable the roleplay option_
+   Note: modes a and r disable the roleplay option
 
 You can also use
 - the several options of the /outfit command, which always include the restraints - see [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)
