@@ -25,8 +25,7 @@ Several commands are related to bondage:
   Note: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
 
 
-
-**/spin** (target) (mode) to allow access to target's wheel of fortune, even when not displayed
+* **/spin** (target) (mode) to allow access to target's wheel of fortune, even when not displayed
 
   If the target does not have a wheel of fortune, a message will inform you.
 
