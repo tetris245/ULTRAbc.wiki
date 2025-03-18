@@ -94,4 +94,4 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   The default message can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
-Note: The /unrestrict command can also help you to escape - see [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
+Note: The unrestrict total mode can also help you to escape - see [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
