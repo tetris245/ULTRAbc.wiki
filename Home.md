@@ -12,7 +12,7 @@ It comes with the following options: Buttons, Cards, Chat Search, Cheats, Hotkey
 
 Each option has its own page with several settings. You can get more info about a setting by clicking on it.
 
-It means more comfort for the UBC users and also that details about these settings don't need to be explained in this wiki.
+It means more comfort for the UBC users and also that details about most of these settings don't need to be explained in this wiki.
 
 ## Commands and features
 
