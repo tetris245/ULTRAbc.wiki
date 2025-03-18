@@ -18,6 +18,10 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
 
+## Hotkeys
+
+   Several hotkeys can be enabled/disabled with UBC - See Hotkeys option of the GUI
+
 ## Special modes
   
    Several special modes are available in the GUI.
@@ -94,10 +98,6 @@ Several automatic features are provided by ULTRAbc:
 * **/uroom** to display infos about UBC users (including the no-escape mode if this mode is enabled) and Uwall protection in current room
 
 * **/ustatus** to display current status of main UBC settings (except the Moaner) 
-
-## Hotkeys
-
-Several hotkeys can be enabled/disabled with UBC - See Hotkeys option of the GUI
 
 ## Log commands
 
