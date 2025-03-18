@@ -45,9 +45,9 @@ Several automatic features are provided by ULTRAbc:
    This mode is recommended to submissives, but can also be used by dommes.
 
    Effects of the /unrestrict soft command:
-     - all hidden items are added in your inventory
-     - when blindfolded, you still can use the examine feature, except if you have selected the Total sensory deprivation setting.
-     - special items such as suitcase, wooden maid tray, wooden paddle can be used on yourself - using on another player is only possible if this player also uses ULTRAbc in one of the unrestrict modes
+   - all hidden items are added in your inventory
+   - when blindfolded, you still can use the examine feature, except if you have selected the Total sensory deprivation setting.
+   - special items such as suitcase, wooden maid tray, wooden paddle can be used on yourself - using on another player is only possible if this player also uses ULTRAbc in one of the unrestrict modes
 
    It does not remove the conditions to use assets. All these effects are also included in the unrestrict total mode. 
 
