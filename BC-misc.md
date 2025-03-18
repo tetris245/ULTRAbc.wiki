@@ -40,7 +40,7 @@ Several automatic features are provided by ULTRAbc:
 
    This option is not available when a similar BCX rule is detected as active. In this case, UBC will apply the BCX whisper restrictions, but will not send public messages or add entries to the behaviour log if you try to whisper when it is not allowed.
  
-### Unrestrict soft mode
+### Unrestrict Soft mode
 
    This mode is recommended to submissives, but can also be used by dommes.
 
@@ -55,7 +55,7 @@ Several automatic features are provided by ULTRAbc:
 
    To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again). If you uncheck the box or use the relog  command, it will have no any effect, you will stay in this special mode.
 
-### Unrestrict total mode
+### Unrestrict Total mode
 
    This mode is the most powerful ULTRAbc mode. Its main goal is to make possible what is normally impossible, it gives you a goddess power. 
 
