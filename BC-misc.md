@@ -42,18 +42,18 @@ Several automatic features are provided by ULTRAbc:
  
 ### Unrestrict soft mode
 
-    This mode is recommended to submissives, but can also be used by dommes.
+   This mode is recommended to submissives, but can also be used by dommes.
 
-    Effects of the /unrestrict soft command:
+   Effects of the /unrestrict soft command:
      - all hidden items are added in your inventory
      - when blindfolded, you still can use the examine feature, except if you have selected the Total sensory deprivation setting.
      - special items such as suitcase, wooden maid tray, wooden paddle can be used on yourself - using on another player is only possible if this player also uses ULTRAbc in one of the unrestrict modes
 
-    It does not remove the conditions to use assets. All these effects are also included in the unrestrict total mode. 
+   It does not remove the conditions to use assets. All these effects are also included in the unrestrict total mode. 
 
-     Note: the only item that can't be used, even in unrestrict mode, is the Sleeping Pill - however, it is partially usable with the /sleep command - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands)
+   Note: the only item that can't be used, even in unrestrict mode, is the Sleeping Pill - however, it is partially usable with the /sleep command - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands)
 
-    To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again). If you uncheck the box or use the relog  command, it will have no any effect, you will stay in this special mode.
+   To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again). If you uncheck the box or use the relog  command, it will have no any effect, you will stay in this special mode.
 
 ### Unrestrict total mode
 
