@@ -1,0 +1,71 @@
+## Automatic features
+
+Several automatic features are provided by ULTRAbc:
+
+* **Auto Alternative Support for OOC Mode** by allowing to use a comma to start a message. The comma is converted into a bracket and another bracket is added at the end of your message.
+
+* **Auto BACK button in all Preferences screens**  (except the screens added by extensions), so you can fastly go back to the chat room, the Main Hall or the Asylum Entrance (or any other starting screen)
+
+* **Auto Better Chat Search** by addition of room types buttons and Extensions button in Chat Search
+
+* **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall and Chat Search, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
+
+* **Auto Extension of Emotes to Whispers** (messages starting with * or **). If you are in whisper mode, you need to first leave this mode if you want to send a public emote, that will be seen by every player in the chat room. Other solution: use /me or /action (standard BC commands).
+
+* **Auto Extra Buttons in Main Hall** for direct access to the "Main" Preferences screen, the Extensions screen, the changelog and wiki on github
+
+* **Auto Extra Buttons in Private Room (SP)** to change background of Friend List and Timer Cell
+
+* **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
+
+## Special modes
+  
+   Several special modes are available in the GUI.
+
+   GUI - Misc for No-Escape, Unrestrict Soft and Unrestrict Total modes
+   
+   GUI - Talking for No-Whisper mode
+
+### No-Escape mode
+   
+   This mode disables the FREE/OUT buttons and hotkeys, and prevents to use some commands for yourself: 
+
+   boost, leave (BCAR), quit, safeworditem, safewordspecific (BCAR), slowleave, solidity (if value < 20), totalrelease, unlock, untie. 
+
+   If you are in unrestrict total mode when selecting this option, an automatic relog will disable the special goddess mode.
+
+### No-Whisper mode
+
+   When enabled, you can't use normal whispers. Only OOC and emote whispers are possible. 
+
+   This option is not available when a similar BCX rule is detected as active. In this case, UBC will apply the BCX whisper restrictions, but will not send public messages or add entries to the behaviour log if you try to whisper when it is not allowed.
+ 
+### Unrestrict Soft mode
+
+   This mode is recommended to submissives, but can also be used by dommes.
+
+   Effects of the unrestrict soft mode
+   - all hidden items are added in your inventory
+   - when blindfolded, you still can use the examine feature, except if you have selected the Total sensory deprivation setting.
+   - special items such as suitcase, wooden maid tray, wooden paddle can be used on yourself - using on another player is only possible if this player also uses ULTRAbc in one of the unrestrict modes
+
+   It does not remove the conditions to use assets. All these effects are also included in the unrestrict total mode. 
+
+   Note: the only item that can't be used, even in unrestrict mode, is the Sleeping Pill - however, it is partially usable with the /sleep command - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands)
+
+   To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again). If you uncheck the box or use the relog  command, it will have no any effect, you will stay in this special mode.
+
+### Unrestrict Total mode
+
+   This mode is the most powerful ULTRAbc mode. Its main goal is to make possible what is normally impossible, it gives you a goddess power. 
+
+   Besides the /unrestrict soft effects, it allows to be domme and submissive at the same time, so you can act like an unbound person while being bound, and there are so many possibilities: change the item settings, bind other players, remove your bindings, etc...
+
+  Notes: 
+  - Removing of items protected by Devious locks in the unrestrict total mode is possible only if the locked player uses a modified version of the DOGS mod, as these locks are normally protected from cheats.
+  - This mode can trigger a BCX warning. Just ignore it (close the breaking message) and enjoy your goddess powers!
+  - To prevent some abuses, a feature of the unrestrict total mode can be blocked by Uwall and allowed by Ulist: simulation that the player has always the appropriate keys 
+
+  This mode is not available if you are in no-escape mode. 
+
+  To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again). If you uncheck the box or use the relog  command, it will have no any effect, you will stay in this special mode.
