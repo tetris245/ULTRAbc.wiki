@@ -99,6 +99,50 @@ Several automatic features are provided by ULTRAbc:
 
 * **/ustatus** to display current status of main UBC settings (except the Moaner) _Will be removed in next version_
 
+## Info commands _Are currently displayed with /uhelp extra - Will be moved to /uhelp misc in next version_
+
+Several commands can give info about current settings or features of other add-ons:
+
+* **/mbsroom** to give infos about MBS wheels of fortune in current chat room
+
+  For each player, you can have different results:
+
+  - No any wheel of fortune
+
+  - No MBS wheel of fortune, only the standard BC wheel
+
+  - A MBS wheel of fortune without custom options
+
+  - A MBS wheel of fortune with custom options - in this case, the list of custom options is displayed
+
+  In all cases, it also gives info about UBC using (including the no-escape mode if this mode is enabled) and Uwall status, so you know if you can try the spin command or not
+
+* **/xmenu** for direct access to the Extensions menu
+
+* **/xstatus** (add-on) to display current status of main settings for a specific add-on
+
+  Available options:
+
+  - bcar for BCAR (https://github.com/DrBranestawm/BCAR)
+
+  - bcr for Chinese BC Responsive (https://dynilath.gitlab.io/SaotomeToyStore/en/Plugins/Responsive)
+
+  - bctw for BCTweaks (https://github.com/agicitag/BCTweaks)
+
+  - dogs for DOGS (https://github.com/FurryZoi/Devious-Obligate-Great-Stuff)
+
+  - ebch for EBCH (https://gitlab.com/e2466/ebch)
+
+  - lscg for LSCG (https://github.com/littlesera/LSCG)
+
+  - mbs for MBS (https://github.com/bananarama92/MBS)
+
+  - rsp for Responsive (https://github.com/dDeepLb/BC-Responsive)
+
+  - thm for Themed-BC (https://github.com/dDeepLb/Themed-BC)
+
+  - wce for WCE (https://github.com/KittenApps/WCE)
+
 ## Log commands
 
 Two commands are related to log in/out:
