@@ -97,7 +97,7 @@ Several automatic features are provided by ULTRAbc:
 
 * **/uroom** to display infos about UBC users (including the no-escape mode if this mode is enabled) and Uwall protection in current room
 
-* **/ustatus** to display current status of main UBC settings (except the Moaner) 
+* **/ustatus** to display current status of main UBC settings (except the Moaner) _Will be removed in next version_
 
 ## Log commands
 
