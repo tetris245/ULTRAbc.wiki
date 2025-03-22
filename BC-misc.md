@@ -69,7 +69,7 @@ Several commands can give info about current settings or features of other add-o
 
   - wce for WCE (https://github.com/KittenApps/WCE)
 
-## Log commands
+## Login commands
 
 Two commands are related to log in/out:
 
