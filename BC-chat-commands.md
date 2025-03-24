@@ -48,6 +48,8 @@ Several commands give extra features in the chat room.
 
    In all cases, it also gives info about UBC using (including the no-escape mode if this mode is enabled) and Uwall status
 
+   _IN NEXT VERSION: It also adds info about the keys found in the map, but only for the player using the command_
+
 * **/mapx** (y-position) to change your X coordinate in the map
 
   The x-position is a number between 0 and 39, but avoid a number corresponding to a place where you can't move (black tile for example)
