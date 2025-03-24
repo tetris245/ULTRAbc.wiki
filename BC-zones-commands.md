@@ -18,8 +18,10 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
 * **/game** (minigame) to launch a minigame 
 
-  Available minigames: carrot, cleaning, dojo, drinks, hurdle, kidnap, movie1, movie2, puppy, rhythm, training, whippony.
+  Available minigames: carrot, cleaning, dojo, drinks, hurdle, kidnap, movie1, movie2, puppy, rhythm, training, whippony. (_ + in NEXT version: tennis1, tennis2, tennis3_)
 
+  _Tennis1 = easy, tennis2 = normal, tennis3 = hard tennis game._
+  
   Training is the trainer version of the hurdle game.
 
   You need to click on the maid in the Maid Quarters for the cleaning, drinks and rhythm games.
