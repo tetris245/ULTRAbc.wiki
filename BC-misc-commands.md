@@ -21,11 +21,8 @@
 
 * **/uroom** to display infos about UBC users (including the no-escape mode if this mode is enabled) and Uwall protection in current room
 
-* **/ustatus** to display current status of main UBC settings (except the Moaner) _Will be removed in next version_
 
 ## Info commands 
-
-_Are currently displayed with /uhelp extra - Will be moved to /uhelp misc in next version_
 
 Several commands can give info about current settings or features of other add-ons:
 
