@@ -143,7 +143,7 @@ The syntax is different according the used lock, as all concerned parameters (ex
   - 240 minutes (= 4 hours) for the Mistress Timer lock
   - 10080 minutes (= 7 days) for the Lover Timer, Owner Timer and Best Friend Timer locks
 
-   _IN NEXT VERSION: the time can be randomly choosen by the game: for that, you need to use ? instead of specifying the number of minutes_
+  The time can be randomly choosen by the game: for that, you need to use ? instead of specifying the number of minutes.
 
   The **h** parameter can be used to hide the time remaining or being added. 
 
@@ -157,7 +157,7 @@ The syntax is different according the used lock, as all concerned parameters (ex
 
   The maximum time is 240 minutes (= 4 hours).
 
-  _IN NEXT VERSION: the time can be randomly choosen by the game: for that, you need to use ? instead of specifying the number of minutes_
+  The time can be randomly choosen by the game: for that, you need to use ? instead of specifying the number of minutes.
 
   The **h** parameter can be used to hide the time remaining or being added. 
 
