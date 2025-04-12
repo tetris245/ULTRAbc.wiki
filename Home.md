@@ -24,7 +24,7 @@ Many commands require parameters. When used without any parameter, they will giv
 
 Special case: To know how to use the /kd command (access to Kinky Dungeon), you need to use **/uhelp kd**.
 
-Note: Some UBC features are automatic - see [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc)
+Note: Some UBC features are automatic - see [here](https://github.com/tetris245/ULTRAbc/wiki/Automatic-features-and-special-modes)
 
 ## Commands with target
 
