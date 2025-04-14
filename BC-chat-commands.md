@@ -59,3 +59,5 @@ Several commands give extra features in the chat room.
    The y-position is a number between 0 and 39, but avoid a number corresponding to a place  where you can't move (black tile for example)
 
 * **/mapz** (target) to give coordinates in the map for specified target (yourself when not specified)
+
+_IN NEXT VERSION: It also adds info about the keys found in the map, but only if it concerns the user of the command_
