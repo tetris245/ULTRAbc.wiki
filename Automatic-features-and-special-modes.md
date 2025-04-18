@@ -12,7 +12,7 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto Extension of Emotes to Whispers** (messages starting with * or **). If you are in whisper mode, you need to first leave this mode if you want to send a public emote, that will be seen by every player in the chat room. Other solution: use /me or /action (standard BC commands).
 
-_IN NEXT VERSION: This feature will also support attempt emotes in whispers when using *. If you want to switch to normal attempt emotes while being in whisper mode, use the /attempt BC command/_
+  This feature also supports attempt emotes in whispers when using *. If you want to switch to normal attempt emotes while being in whisper mode, use the /attempt BC command.
 
 * **Auto Extra Buttons in Main Hall** for direct access to the "Main" Preferences screen, the Extensions screen, the changelog and wiki on github
 
