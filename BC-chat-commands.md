@@ -60,4 +60,4 @@ Several commands give extra features in the chat room.
 
 * **/mapz** (target) to give coordinates in the map for specified target (yourself when not specified)
 
-_IN NEXT VERSION: It also adds info about the keys found in the map, but only if it concerns the user of the command_
+  It also adds info about the keys found in the map, but only if it concerns the user of the command
