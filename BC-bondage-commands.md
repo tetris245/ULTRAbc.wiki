@@ -63,7 +63,7 @@ When used in the wardrobe of another player, the target must be an UBC user with
 
     - Import1 = only clothing + restraints
 
-    - Import2 = clothing + restraints + cosplay items correponding to HairAccessory1, HairAccessory2, TailStraps and Wings
+    - Import2 = clothing + restraints + cosplay items correponding to TailStraps, Wings and all HairAccessories slots
 
     - Import3 = full import including body changes (Eyes, Hair, Mouth, etc.)
 
