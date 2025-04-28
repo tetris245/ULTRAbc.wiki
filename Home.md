@@ -30,7 +30,7 @@ Note: Some UBC features are automatic - see [here](https://github.com/tetris245/
 
 Several commands require to specify a target. It can be 
 - **the real name** - this way is not safe, if can fail if the name includes spaces
-- **the nickname** - sure remark as for the real name
+- **the nickname** - same remark as for the real name
 - **the Member Number** - this way is safe, no risk of a failed command
 
 With most concerned commands, it's possible not to specify the target. In this case, the command is executed on the player.
