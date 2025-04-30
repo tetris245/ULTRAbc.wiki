@@ -22,12 +22,10 @@ Several automatic features are provided by ULTRAbc:
 
 ## Special modes
   
-   Several special modes are available in the GUI.
+   Several special modes are available in the GUI - Special Modes
 
-   GUI - Misc for No-Escape, Unrestrict Soft and Unrestrict Total modes
+   Check also GUI - Talking for the No-Whisper mode
    
-   GUI - Talking for No-Whisper mode
-
 ### No-Escape mode
    
    This mode disables the FREE/OUT buttons and hotkeys, and prevents to use some commands for yourself: 
@@ -41,6 +39,12 @@ Several automatic features are provided by ULTRAbc:
    When enabled, you can't use normal whispers. Only OOC and emote whispers are possible. 
 
    This option is not available when a similar BCX rule is detected as active. In this case, UBC will apply the BCX whisper restrictions, but will not send public messages or add entries to the behaviour log if you try to whisper when it is not allowed.
+
+### Silent mode
+
+    This mode prevents to use the message command and has as main effect that these commands will not display a message in chat rooms: clothes, invisible, lock, naked, pet, randomize, restrain, solidity, totalrelease, underwear, unlock, untie, visible. 
+
+    To go back to default messages and have access again to the message command, you will need to disable this mode.
  
 ### Unrestrict Soft mode
 
