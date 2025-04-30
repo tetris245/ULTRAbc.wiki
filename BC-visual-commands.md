@@ -66,10 +66,8 @@
   - pet, spreadarms1, spreadarms2, spreadeagle1, spreadeagle2, spreadlegs, stand, suspension, tapedhands
   - Only on yourself: exercise, jump
 
-  Tips:
-  - Use /pose2 reset (target) to go back to neutral pose - if it fails on yourself when WCE ie enabled, use /pose baseupper
-  - To leave the roof pose, use first /pose2 jump, then /pose2 reset (or /pose baseupper if WCE is enabled)
-
+  Tip: Use /pose2 reset (target) to go back to neutral pose - if it fails on yourself when WCE ie enabled, use /pose baseupper
+  
 ## Visual commands
 
    Note: See also the Visual options available in the GUI.
