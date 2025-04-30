@@ -64,7 +64,7 @@
   Availables poses are:
   - armsfree, belly, boxtied, cuffed, elbowtied, kneel1, kneel2, legsclosed, legsopen
   - pet, spreadarms1, spreadarms2, spreadeagle1, spreadeagle2, spreadlegs, stand, suspension, tapedhands
-  - Only on yourself: exercise, jump, roof
+  - Only on yourself: exercise, jump
 
   Tips:
   - Use /pose2 reset (target) to go back to neutral pose - if it fails on yourself when WCE ie enabled, use /pose baseupper
