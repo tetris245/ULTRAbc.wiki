@@ -39,29 +39,29 @@ Several commands are related to fun, pain and pleasure:
 
   **You can also use the Moaner, available in the UBC GUI.**
 
-_IN NEXT VERSION: * **/shock** (slot) (sensibility) (intensity) to change mode of worn device shock in a specific slot_
+* **/shock** (slot) (sensibility) (intensity) to change mode of worn device shock in a specific slot
 
-  _This command must be followed by two (or three) numbers:_
+  This command must be followed by two (or three) numbers:
 
-  _-a number for the concerned slot: 0 = Arms - 1 = Breast - 2 = Butt - 3 = Devices - 4 = Neck - 5 = Neck Accessories - 6 = Nipples - 7 = Pelvis - 8 = Vulva_
-  _-a number for the sensibility of the shock device in this slot: 0 = Off - 1 = Low - 2 = Medium - 3 = High_
-  _-a number for the intensity of the shocks: 1 = Low - 2 = Medium - 3 = High_
+  -a number for the concerned slot: 0 = Arms - 1 = Breast - 2 = Butt - 3 = Devices - 4 = Neck - 5 = Neck Accessories - 6 = Nipples - 7 = Pelvis - 8 = Vulva
+  -a number for the sensibility of the shock device in this slot: 0 = Off - 1 = Low - 2 = Medium - 3 = High
+  -a number for the intensity of the shocks: 1 = Low - 2 = Medium - 3 = High
 
-  _Note that most devices don't need the last parameter as they refer to a level combining sensibility and intensity!_
+  Note that most devices don't need the last parameter as they refer to a level combining sensibility and intensity!
 
-  _Several devices can't be disabled. For the Obedience Belt, use 0 (disabled) or 1 (enabled)_
+  Several devices can't be disabled. For the Obedience Belt, use 0 (disabled) or 1 (enabled)
 
-  _This command does not support the Futuristic Chastity Belt and the Futuristic Training Belt_
+  This command does not support the Futuristic Chastity Belt and the Futuristic Training Belt
 
-_IN NEXT VERSION: * **/vibe** (slot) (mode) to changes mode of worn vibe in a specific slot_
+* **/vibe** (slot) (mode) to changes mode of worn vibe in a specific slot
 
-  _This command must be followed by two numbers:_
+  This command must be followed by two numbers:
 
-  _- a number for the concerned slot: 0 = Boots - 1 = Breast - 2 = Butt - 3 = Clitoris/Gland - 4 = Devices - 5 = Feet - 6 = Nipples - 7 = Nipples Piercings - 8 = Pelvis - 9 = Vulva/Penis_
-  _- a number for the mode of the vibe in this slot: 0 = Off - 1 = Low - 2 = Medium - 3 = High - 4 = Maximum - 5 = Random - 6 = Escalate - 7 = Tease - 8 = Deny - 9 = Edge_
+  - a number for the concerned slot: 0 = Boots - 1 = Breast - 2 = Butt - 3 = Clitoris/Gland - 4 = Devices - 5 = Feet - 6 = Nipples - 7 = Nipples Piercings - 8 = Pelvis - 9 = Vulva/Penis
+  - a number for the mode of the vibe in this slot: 0 = Off - 1 = Low - 2 = Medium - 3 = High - 4 = Maximum - 5 = Random - 6 = Escalate - 7 = Tease - 8 = Deny - 9 = Edge
 
-   _Note that modes 5 to 9 are not available on some vibes!_
+   Note that modes 5 to 9 are not available on some vibes!
 
-   _For Heavy Duty Belt, Sci-Fi Pleasure Panties and the Glass Jar: 5, 6 or 7 = Allow orgasm_
+   For Heavy Duty Belt, Sci-Fi Pleasure Panties and the Glass Jar: 5, 6 or 7 = Allow orgasm
 
-   _This command does not support the Futuristic Training Belt and the Lewd Crest_
+   This command does not support the Futuristic Training Belt and the Lewd Crest
