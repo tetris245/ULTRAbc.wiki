@@ -1,4 +1,4 @@
- Several commands are related to visual aspects of the game.
+ Several commands are related to visual aspects of the game. There are also other options in the GUI.
 
 ## Colorchanger command
 
