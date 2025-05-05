@@ -25,29 +25,6 @@ Several commands are related to fun, pain and pleasure:
 * **/visible** to go back to visible state after using of an invisible command
 
 ## Advanced commands
-
-_Will be removed in next version_* **/hdvibe** (crotch shield) (back shield) (modules)(intensity) (orgasm mode) to change the settings of worn Heavy Duty Belt, even when you are bound
-
-  Available crotch shields: 0 Open - 1 Transparent - 2 Metal
-   
-  Available back shields: 0 Open - 1 Closed
-    
-  Available modules: 0 No module - 1 Cage/Spreader - 2 Brushes - 3 Both modules
- 
-  Available intensities: 0 Off - 1 Low - 2 Medium - 3 High - 4 Maximum
- 
-  Available orgasm modes: 0 Normal - 1 Edge - 2 Denial
-
-_Will be removed in next version_* **/plvibe** (crotch shield) (intensity) (orgasm mode) (shock level) to change the settings of worn Sci-Fi Pleasure Panties, even when you are bound
-
-  Available crotch shields: 0 No shield - 1 Front shield - 2 Back shiedd - 3 Both shields
-
-  Available intensities: 0 Off - 1 Low - 2 Medium - 3 High - 4 Maximum
-
-  Available orgasm modes: 0 Normal - 1 Edge - 2 Denial
-
-  Available shock levels: 0 Low - 1 Medium - 2 High
-
 * **/sfchaste**  (model) (front shield) (back shield) (tamper protection) (orgasm mode)to change the settings of worn Futuristic Chastity Belt, even when you are bound
 
   Available models: 0 Prototype - 1 High-Security - 2 Training - 3 Neo
