@@ -50,7 +50,7 @@ Notes:
 
   underwear - unlock - untie - visible - wrobe
 
-  For info about the Ulist commands, see [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc). 
+  For info about the Ulist commands, see [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
  
 ## About Uwall
 
