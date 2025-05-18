@@ -16,7 +16,7 @@ You need to be administrator of the chat room to use these commands.
 
   BCX automatically adds most of the hidden backgrounds. However, it ignores a few hidden backgrounds, such as the hypnotic backgrounds.
 
-  It is recommended to enable BCX before loging and using the /bg1 command. By doing that, you will always have the maximum of non-platform backgrounds. 
+  It is recommended to enable BCX before loging and using the /bg1 command. By doing that, you will always have the maximum of non-platform backgrounds. Besides, this UBC command unhides the backgrounds added abd hidden by BCX. 
 
 * **/bg2** (number) to use Bondage Brawl backgrounds as standard backgrounds. Number must be between 1 and 99.
 
