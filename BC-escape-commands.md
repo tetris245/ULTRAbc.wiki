@@ -68,6 +68,8 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   The lock type is specified by a number between 1 and 20. Specifying the target is mandatory.
 
+  If you enter a wrong value, the command will use the metal lock.
+
   The default message can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
   Available lock types:
