@@ -103,7 +103,9 @@ It will not change the lock on already locked items. It will not work on another
 
 The default message can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
-The syntax is different according the used lock, as all concerned parameters (except the hint for locks with password) can be defined.
+The syntax is different according the used lock, as all concerned parameters (except the hint for locks with password) can be defined for most locks.
+
+If you don't specify the lock type or enter a wrong value, the command will use the metal lock.
 
 * **/lock** (target) (locktype) for these 13 locks:
 
