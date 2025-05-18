@@ -105,10 +105,10 @@ The default message can be replaced by a custom message - see the /message comma
 
 The syntax is different according the used lock, as all concerned parameters (except the hint for locks with password) can be defined.
 
-* **/lock** (target) (locktype) for these 11 locks:
+* **/lock** (target) (locktype) for these 13 locks:
 
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner
-  - 17 Best Friend* - 19 Family -  21 Lewd Crest** - 22 Devious*** (when enabled)
+  - 17 Best Friend* - 19 Family - 20 Lewd Crest** - 21 Devious*** (when enabled) - 22 - Portal Link (only for a specific item)
 
   (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
 
@@ -120,11 +120,9 @@ The syntax is different according the used lock, as all concerned parameters (ex
 
   The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out. 
 
-* **/lock** (target) (locktype) (code/ptcode) for these locks: 10 Combination - 20 Portal Link
+* **/lock** (target) (locktype) (code) for this lock: 10 Combination
 
   The code must be between 0 and 9999.
-
-  The portalcode must include 8 characters, using only 0-9 and a-f.
 
 * **/lock** (target) (locktype) (password) (r) for these locks: 11 Safeword - 12 Password
 
