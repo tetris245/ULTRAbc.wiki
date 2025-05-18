@@ -20,6 +20,8 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
 
+* **Auto RANDOM Buttons** to randomly change background in Chat Room creation screen, Main Hall and Online settings (default room background)
+
 ## Special modes
   
    Several special modes are available in the GUI - Special Modes
