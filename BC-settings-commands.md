@@ -6,7 +6,7 @@ Since version 4.0, most settings are available in the GUI and the old commands h
 
 ## Background commands
 
-* **/bg4** (screen) (background) to select a standard background for the Friend List, the Main Hall, the Private Room (SP) or the Timer Cell
+* **/bg4** (screen) (background) to select a standard background for the Club Card Game, the Friend List, the Main Hall, the Private Room (SP) or the Timer Cell
 
   The bg4 command must be followed by two numbers:
  
@@ -16,9 +16,9 @@ Since version 4.0, most settings are available in the GUI and the old commands h
  
   - a number between -1 and a maximum that can vary:
  
-    If you don't use BCX: 0 to 164 for official BC backgrounds, 165 to 259 are added if you use the **/bg1** command.
- 
-    If you use BCX: 0 to 164 for official BC backgrounds, 165 to 257 are added by BCX, 258 and 259 are added if you use the **/bg1** command.
+    Without BCX: 0 to 187 for official BC backgrounds, 188 to 270 are added if you use the **/bg1** command.
+
+    With BCX: 0 to 187 for official BC backgrounds, 188 to 275 are added by BCX, 276 to 349 are added if you use the **/bg1** command (some backgrounds have two numbers).
  
     Use -1 to go back to the default background.
 
