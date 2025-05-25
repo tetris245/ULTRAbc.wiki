@@ -6,7 +6,19 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto BACK button in all Preferences screens**  (except the screens added by extensions), so you can fastly go back to the chat room, the Main Hall or the Asylum Entrance (or any other starting screen)
 
-* **Auto Better Chat Search** by addition of room types buttons, Extensions button and Club Card Game button in Chat Search
+* **Auto Better Chat Search** by addition of room types buttons, Extensions button and buttons corresponding to games used in chat rooms (Club Card, GGTS, LARP, Magic Battle, Pandora Prison)
+
+  If you click on the buttons corresponding to a game, the limitations about room type, room size and number of present players in room will not be applied.
+
+* **Auto Better Pandora Prison Game** (you need to enable the appropriate Immersion settings to auto-remake rooms): 
+
+  - If you decide to be a prisoner in Infiltration dialog, a new room will always be created, and you will get admin powers after a full relog
+
+  - If you decide to be a guardian in Infiltration dialog and choose the new room option, you can also get admin powers after a full relog
+
+  - You can also directly create a Pandora room in any BC lobby (what's not possible with the Infiltration method, that is limited to the Mixed lobby) - in this case, it's not requested to start the name of the room with "Pandora"
+
+  - To join a specific existing Pandora room as prisoner, first enter it as 'normal player', then use the prison2 command to be prisoner after the full automatic relog provoked by this command
 
 * **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall and Chat Search, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
 
