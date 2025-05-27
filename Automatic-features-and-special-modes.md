@@ -12,9 +12,9 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto Better Pandora Prison Game** (you need to enable the appropriate Immersion settings to auto-remake rooms): 
 
-  - If you decide to be a prisoner in Infiltration dialog, a new room will always be created, and you will get admin powers (make a full relog if yiu don't get them directly)
+  - If you decide to be a prisoner in Infiltration dialog, a new room will always be created, and you will get admin powers (make a full relog if you don't get them directly)
 
-  - If you decide to be a guardian in Infiltration dialog and choose the new room option, you can also get admin powers (make a full relog if yiu don't get them directly)
+  - If you decide to be a guardian in Infiltration dialog and choose the new room option, you can also get admin powers (make a full relog if you don't get them directly)
 
   - You can also directly create a Pandora room in any BC lobby (what's not possible with the Infiltration method, that is limited to the Mixed lobby) - in this case, it's not requested to start the name of the room with "Pandora"
 
