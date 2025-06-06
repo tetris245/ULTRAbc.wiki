@@ -1,4 +1,4 @@
-This command will launch the Kinky Dungeon game from a chat room. You need to use it as explained below:
+_Will be removed IN NEXT VERSION_ This command will launch the Kinky Dungeon game from a chat room. You need to use it as explained below:
 
 1 - Optionally, use   
 
