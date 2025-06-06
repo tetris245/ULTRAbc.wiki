@@ -68,11 +68,13 @@ Several commands can give info about current settings or features of other add-o
 
 ## Login commands
 
-Two commands are related to log in/out:
+These commands are related to log in/out:
 
 * **/login**  (accountname) (password) to log in another account corresponding to another character
 
-+ **/relog** to relog in the current room 
+* **/relog** to relog in the current room 
+
+* _IN NEXT VERSION_ **/thmlogin** (options) to show/hide Credits and/or NPCs on login screen, when Themed mod used (Options: 1 = Credits - 2 = NPCs - 3 = 1 + 2).
 
 ## Ulist commands
 
