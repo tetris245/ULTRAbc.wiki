@@ -8,11 +8,11 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto Better Chat Search** by addition of room types buttons, Extensions button and buttons corresponding to games used in chat rooms (Club Card, GGTS, LARP, Magic Battle, Pandora Prison)
 
-   _IN NEXT VERSION_: Also Wardrobe button and button to hide/show the listed locked rooms you can't access
+   _IN NEXT VERSION_: Also Wardrobe button (only if you are in normal mode of Chat Search) and button to hide/show the listed locked rooms you can't access
 
   If you click on the buttons corresponding to a game, the limitations about room type, room size and number of present players in room will not be applied.
 
-  In addition, you havde several options in the GUI - Chat Search to
+  In addition, you have several options in the GUI - Chat Search to
 
   - enable/disable an Autojoin feature
   - control your search according the minimum and maximum players allowed in normal and hybrid rooms
