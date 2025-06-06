@@ -14,7 +14,12 @@ Several automatic features are provided by ULTRAbc:
 
 * _IN NEXT VERSION_ **Auto Better Club Card Game** by addition of a button to switch from Normal mode to High Fame mode (or the contrary) on the deck selection screen
 
-   In addition, you have several options in the GUI to choose a built-in preselected card deck, (_IN NEXT VERSION_) set the number of cards (between 30 and 40) for these card decks, set the level of the High Fame mode (_IN NEXT VERSION_ between 150 and 450) and add/remove the extra cards to/from the cards that you own.
+   In addition, you have several options in the GUI - Cards to 
+   
+   - choose a built-in preselected card deck
+   - (_IN NEXT VERSION_) set the number of cards (between 30 and 40) for these card decks
+   - set the level of the High Fame mode (_IN NEXT VERSION_ between 150 and 450)
+   - add/remove the extra cards to/from the cards that you own
 
 * **Auto Better Pandora Prison Game** (you need to enable the appropriate Immersion settings to auto-remake rooms): 
 
