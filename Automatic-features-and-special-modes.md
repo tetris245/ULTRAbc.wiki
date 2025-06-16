@@ -55,6 +55,8 @@ Several automatic features are provided by ULTRAbc:
 * **Auto RANDOM Buttons** to randomly change background in Chat Room creation screen, Main Hall and Online settings (default room background)
 
 ## Special modes
+
+   _IN NEXT VERSION_ The No-Toast mode can be enabled on Login screen.
   
    Several special modes are available in the GUI - Special Modes
 
@@ -67,6 +69,14 @@ Several automatic features are provided by ULTRAbc:
    boost, leave (BCAR), quit, safeworditem, safewordspecific (BCAR), slowleave, solidity (if value < 20), totalrelease, unlock, untie. 
 
    If you are in unrestrict total mode when selecting this option, an automatic relog will disable the special goddess mode.
+
+### No-Toast mode
+
+    This mode disables all toast modes, no matter their origin (BC or any mod you use). It disables also all the Audio notifications, even if they are enabled in the BC Notifications settings.
+
+    To enable this mode, you just need to click a specific button on the Login screen.
+
+    To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again).
 
 ### No-Whisper mode
 
