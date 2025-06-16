@@ -72,11 +72,11 @@ Several automatic features are provided by ULTRAbc:
 
 ### No-Toast mode
 
-    This mode disables all toast modes, no matter their origin (BC or any mod you use). It disables also all the Audio notifications, even if they are enabled in the BC Notifications settings.
+   This mode disables all toast modes, no matter their origin (BC or any mod you use). It disables also all the Audio notifications, even if they are enabled in the BC Notifications settings.
 
-    To enable this mode, you just need to click a specific button on the Login screen.
+   To enable this mode, you just need to click a specific button on the Login screen, before login.
 
-    To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again).
+   To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again).
 
 ### No-Whisper mode
 
