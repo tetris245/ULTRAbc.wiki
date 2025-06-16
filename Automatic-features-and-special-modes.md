@@ -6,9 +6,12 @@ Several automatic features are provided by ULTRAbc:
 
 * **Auto BACK button in all Preferences screens**  (except the screens added by extensions), so you can fastly go back to the chat room, the Main Hall or the Asylum Entrance (or any other starting screen)
 
-* **Auto Better Chat Search** by addition of room types buttons, Extensions button and buttons corresponding to games used in chat rooms (Club Card, GGTS, LARP, Magic Battle, Pandora Prison)
-
-   _IN NEXT VERSION_: Also Wardrobe button (only if you are in normal mode of Chat Search) and button to hide/show the listed locked rooms you can't access
+* **Auto Better Chat Search** by addition of 
+  - Extensions button 
+  - Wardrobe button (only if you are in normal mode of Chat Search)
+  - room types buttons
+  - button to hide/show the listed locked rooms you can't access
+  - buttons corresponding to games used in chat rooms (Club Card, GGTS, LARP, Magic Battle, Pandora Prison)
 
   If you click on the buttons corresponding to a game, the limitations about room type, room size and number of present players in room will not be applied.
 
@@ -18,13 +21,13 @@ Several automatic features are provided by ULTRAbc:
   - control your search according the minimum and maximum players allowed in normal and hybrid rooms
   - control your search according the players really present in the rooms, no matter their type
 
-* _IN NEXT VERSION_ **Auto Better Club Card Game** by addition of a button to switch from Normal mode to High Fame mode (or the contrary) on the deck selection screen
+* **Auto Better Club Card Game** by addition of a button to switch from Normal mode to High Fame mode (or the contrary) on the deck selection screen
 
    In addition, you have several options in the GUI - Cards to 
    
    - choose a built-in preselected card deck
-   - (_IN NEXT VERSION_) set the number of cards (between 30 and 40) for these card decks
-   - set the level of the High Fame mode between 200 and 600 (_IN NEXT VERSION_ between 150 and 450)
+   - set the number of cards (between 30 and 40) for these card decks
+   - set the level of the High Fame mode between between 150 and 450
    - add/remove the extra cards to/from the cards that you own
 
 * **Auto Better Pandora Prison Game** (you need to enable the appropriate Immersion settings to auto-remake rooms): 
