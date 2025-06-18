@@ -56,7 +56,7 @@ Several automatic features are provided by ULTRAbc:
 
 ## Special modes
 
-   _IN NEXT VERSION_ The No-Toast mode can be enabled on Login screen.
+   The No-Toast mode can be enabled on Login screen.
   
    Several special modes are available in the GUI - Special Modes
 
