@@ -6,17 +6,17 @@ Several commands give extra features in the chat room.
 
 * **/erase** to erase the chat. 
 
-* **/frlist** (lobby) to have access to friendlist inside a chat room, with clickable links during 15 seconds.
+* **/frlist** (lobby) to have access to friendlist.
 
   You need to specify the lobby for which you want to have clickable links - the options are the same as for the search command: asylum, fclub, mclub, xclub
 
   Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
 
-* **/search** (lobby) to open room search when you are in a chat room. 
+* **/search** (lobby) to open chat search.
 
   You must specify the lobby (asylum, fclub, mclub, xclub).
 
-  You have 15 seconds to enter a new room, otherwise the search screen will disappear and you will go back to the current chat room.
+  Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
 
 ## Layout commands
 
