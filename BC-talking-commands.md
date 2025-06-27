@@ -18,7 +18,7 @@ The most interesting settings are in the GUI - Talking.
 UBC also provides two alternative commands to the standard BC commands:
 
 - murmur (MemberNumber|Name|Nickname) (Message) to send a beep to a player (actually the same as the BC beep whisper, but the error messages will not disappear after some time)
-  - ping (MemberNumber) (Message) to send a beep to a player (actually the same as the BC beep command without WCE, but the beep errors will not disappear after some time)
+- ping (MemberNumber) (Message) to send a beep to a player (actually the same as the BC beep command without WCE, but the beep errors will not disappear after some time)
 
 (/End - In next version)
 
