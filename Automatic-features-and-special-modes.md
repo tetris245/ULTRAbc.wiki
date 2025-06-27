@@ -24,9 +24,9 @@ Several automatic features are provided by ULTRAbc:
 * **Auto Better Club Card Game** by addition of settings on the deck selection screen:
 
   - a button to switch from Normal mode to High Fame mode (or the contrary) on the deck selection screen
-  - (in next version) possibility to set the level of the High Fame mode between between 150 and 550
-  - (in next version) possibility to set the number of cards (between 30 and 40) for the preselected default card decks
-  - (in next version) selection of a built-in preselected card deck
+  - possibility to set the level of the High Fame mode between between 150 and 550
+  - possibility to set the number of cards (between 30 and 40) for the preselected default card decks
+  - selection of a built-in preselected card deck
     
     Available options are: 0 Original - 1 ABDL - 2 Asylum - 3 College - 4 Dominant - 5 Liability - 6 Maid - 7 Pet - 8 Porn - 9 Shibari - 10 Extra
     
