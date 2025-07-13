@@ -30,3 +30,18 @@ Besides the commands mentioned here, you will find many options related to the m
 
   It also adds info about the keys found in the map, but only if it concerns the user of the command
 
+_IN NEXT VERSION * **/mapzoom** (value) to change zoom level in map rooms. Value must be between 7 and 50._
+
+
+## Tplist commands (_IN NEXT VERSION_)
+
+* **/tplistadd** (membernumber) to add a player to the list allowing to teleport you
+
+* **/tplistremove** (membernumber) to remove a player from the list allowing to teleport you
+
+* **/tplistshow** to display the list of players allowed to teleport you
+
+These commands are complementary to a setting in GUI - Maps, that prevents that BC commands teleport you in map rooms, except if at least one admin of the chat room is on your Tplist.
+
+
+ 
