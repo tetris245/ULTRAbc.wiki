@@ -30,9 +30,9 @@ Several automatic features are provided by ULTRAbc:
     
     Available options are: 0 Original - 1 ABDL - 2 Asylum - 3 College - 4 Dominant - 5 Liability - 6 Maid - 7 Pet - 8 Porn - 9 Shibari - 10 Extra
 
-   _IN NEXT VERSION: * Automatic adjustment of the number of cards that NPCs can have to be the same as your own number of cards (currently made for Cafe, Club Card Lounge, Introduction, LARP, Movie Studio and Stable)
+   _IN NEXT VERSION: * Automatic adjustment of the number of cards that NPCs can have to be the same as your own number of cards (currently made for Cafe, Club Card Lounge, Introduction, LARP, Movie Studio and Stable)_
 
-   * Automatic application of the selected background on the intro screen of the Club Card Game editor_
+   _* Automatic application of the selected background on the intro screen of the Club Card Game editor_
     
    In addition, you can find a setting in GUI - Cards (Cheats in next version) to add/remove the extra cards to/from the cards that you own
 
