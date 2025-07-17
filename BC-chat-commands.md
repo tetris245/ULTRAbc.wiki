@@ -31,7 +31,3 @@ Several commands give extra features in the chat room.
 * **/theme** (number) to change chat color theme. Number must be between 0 and 3.
 
   0 and 2 are light color themes, 1 and 3 are dark color themes.
-
-## Map commands
-
-  _IN NEXT VERSION: Moved to [BC maps commands](https://github.com/tetris245/ULTRAbc/wiki/BC-maps-commands) - info by using **/uhelp maps**_
