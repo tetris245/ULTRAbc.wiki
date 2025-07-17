@@ -96,7 +96,7 @@ The extra buttons in wardrobe are mentioned in the bondage page, the automatic f
 
 * [BC maps commands](https://github.com/tetris245/ULTRAbc/wiki/BC-maps-commands) - info by using **/uhelp maps**
 
-* [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands) - info about misc commands by using **/uhelp misc** 
+* [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands) - info by using **/uhelp misc** 
 
 * [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands) - info by using **/uhelp settings**
 
