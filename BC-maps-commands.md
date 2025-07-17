@@ -30,10 +30,9 @@ Besides the commands mentioned here, you will find many options related to the m
 
   It also adds info about the keys found in the map, but only if it concerns the user of the command
 
-_IN NEXT VERSION * **/mapzoom** (value) to change zoom level in map rooms. Value must be between 7 and 50._
+* **/mapzoom** (value) to change zoom level in map rooms. Value must be between 7 and 50.
 
-
-## Tplist commands (_IN NEXT VERSION_)
+## Tplist commands 
 
 * **/tplistadd** (membernumber) to add a player to the list allowing to teleport you
 
