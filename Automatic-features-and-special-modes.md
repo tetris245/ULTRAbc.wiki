@@ -9,9 +9,14 @@ Several automatic features are provided by ULTRAbc:
 * **Auto Better Chat Search** by addition of 
   - Extensions button 
   - Wardrobe button (only if you are in normal mode of Chat Search)
+  - _IN NEXT VERSION: button to enable control of room size for normal and hybrid rooms (with customisable parameters - minimum and maximum of allowed players)_
+  - _IN NEXT VERSION: button to enable/disable AutoJoin feature (which allows to enter a full room as soon as it is possible)_
+  - _IN NEXT VERSION: button to filter all rooms according the number of players in the room (with customisable parameters - minimum and maximum)_
   - room types buttons
   - button to hide/show the listed locked rooms you can't access
   - buttons corresponding to games used in chat rooms (Club Card, GGTS, LARP, Magic Battle, Pandora Prison)
+
+  _IN NEXT VERSION: When you want to change minimum/maximum for room size or players in the room, always enable the setting, make the changes, then click on the green top button_
 
   If you click on the buttons corresponding to a game, the limitations about room type, room size and number of present players in room will not be applied.
 
@@ -24,15 +29,19 @@ Several automatic features are provided by ULTRAbc:
 * **Auto Better Club Card Game** by addition of settings on the deck selection screen:
 
   - a button to switch from Normal mode to High Fame mode (or the contrary) on the deck selection screen
+  - _IN NEXT VERSION: a button to actualise the parameters other than mode when you have modified them (after the exit from the settings screen, you just need to go back to the game!)_
   - possibility to set the level of the High Fame mode between between 150 and 550
   - possibility to set the number of cards (between 30 and 40) for the preselected default card decks
   - selection of a built-in preselected card deck
+  - _IN NEXT VERSION: selection of the card deck for the NPC player_
     
     Available options are: 0 Original - 1 ABDL - 2 Asylum - 3 College - 4 Dominant - 5 Liability - 6 Maid - 7 Pet - 8 Porn - 9 Shibari - 10 Extra
 
+    _IN NEXT VERSION: Only for the NPC player, you can also choose -1 to use the deck defined by the original BC code for the concerned NPC_
+
     Other improvements:
 
-   * Automatic adjustment of the number of cards that NPCs can have to be the same as your own number of cards (currently made for Cafe, Club Card Lounge, Introduction, LARP, Movie Studio and Stable)
+   * Automatic adjustment of the number of cards that NPCs can have to be the same as your own number of cards (currently made for Cafe, Club Card Lounge, Introduction, LARP, Movie Studio and Stable - _IN NEXT VERSION: extended to Asylum, Infiltration, Kidnap, Pandora, Private Room and Shibari_)
 
    * Automatic application of the selected background on the intro screen of the Club Card Game editor
     
