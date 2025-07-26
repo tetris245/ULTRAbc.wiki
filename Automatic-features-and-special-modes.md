@@ -1,12 +1,8 @@
 ## Automatic features
 
-Several automatic features are provided by ULTRAbc:
+### Better Chat Search
 
-* **Auto Alternative Support for OOC Mode** by allowing to use a comma to start a message. The comma is converted into a bracket and another bracket is added at the end of your message.
-
-* **Auto BACK button in all Preferences screens**  (except the screens added by extensions), so you can fastly go back to the chat room, the Main Hall or the Asylum Entrance (or any other starting screen)
-
-* **Auto Better Chat Search** by addition of 
+**Auto Better Chat Search** by addition of 
   - Extensions button 
   - Wardrobe button (only if you are in normal mode of Chat Search)
   - button to enable control of room size for normal and hybrid rooms (with customisable parameters - minimum and maximum of allowed players)
@@ -22,7 +18,9 @@ Several automatic features are provided by ULTRAbc:
 
   In addition, you have an option in the GUI - Misc to hide the filters according the room size or the number of players in rooms, and the AutoJoin button. Note that these settings are still applied if they were enabled before being hidden.
 
-* **Auto Better Club Card Game** by addition of settings on the deck selection screen:
+### Better Club Card Game
+
+**Auto Better Club Card Game** by addition of settings on the deck selection screen:
 
   - a button to switch from Normal mode to High Fame mode (or the contrary) on the deck selection screen
   - a button to actualise the parameters other than mode when you have modified them (after the exit from the settings screen, you just need to go back to the game!)
@@ -43,7 +41,9 @@ Several automatic features are provided by ULTRAbc:
     
    In addition, you can find a setting in GUI - Cheats to add/remove the extra cards to/from the cards that you own
 
-* **Auto Better Pandora Prison Game** (you need to enable the appropriate Immersion settings to auto-remake rooms): 
+### Better Pandora Prison Game
+
+**Auto Better Pandora Prison Game** (you need to enable the appropriate Immersion settings to auto-remake rooms): 
 
   - If you decide to be a prisoner in Infiltration dialog, a new room will always be created, and you will get admin powers (make a full relog if you don't get them directly)
 
@@ -52,6 +52,12 @@ Several automatic features are provided by ULTRAbc:
   - You can also directly create a Pandora room in any BC lobby (what's not possible with the Infiltration method, that is limited to the Mixed lobby) - in this case, it's not requested to start the name of the room with "Pandora"
 
   - To join a specific existing Pandora room as prisoner, first enter it as 'normal player', then use the /prison2 command to be prisoner after the full automatic relog provoked by this command - more info in [BC zones commands](https://github.com/tetris245/ULTRAbc/wiki/BC-zones-commands)
+
+## Misc
+
+* **Auto Alternative Support for OOC Mode** by allowing to use a comma to start a message. The comma is converted into a bracket and another bracket is added at the end of your message.
+
+* **Auto BACK button in all Preferences screens**  (except the screens added by extensions), so you can fastly go back to the chat room, the Main Hall or the Asylum Entrance (or any other starting screen)
 
 * **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall and Chat Search, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
 
