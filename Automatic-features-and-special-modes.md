@@ -53,7 +53,7 @@
 
   - To join a specific existing Pandora room as prisoner, first enter it as 'normal player', then use the /prison2 command to be prisoner after the full automatic relog provoked by this command - more info in [BC zones commands](https://github.com/tetris245/ULTRAbc/wiki/BC-zones-commands)
 
-## Misc
+### Misc
 
 * **Auto Alternative Support for OOC Mode** by allowing to use a comma to start a message. The comma is converted into a bracket and another bracket is added at the end of your message.
 
