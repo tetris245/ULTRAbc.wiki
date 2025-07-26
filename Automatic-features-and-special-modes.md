@@ -37,11 +37,11 @@ Several automatic features are provided by ULTRAbc:
 
     Other improvements:
 
-   * Automatic adjustment of the number of cards that NPCs can have to be the same as your own number of cards (currently made for Cafe, Club Card Lounge, Introduction, LARP, Movie Studio and Stable - _IN NEXT VERSION: extended to Asylum, Infiltration, Kidnap, Pandora, Private Room and Shibari_)
+   * Automatic adjustment of the number of cards that NPCs can have to be the same as your own number of cards (you will find these NPCs in Asylum, Cafe, Club Card Lounge, Infiltration, Introduction, Kidnap, LARP, Movie Studio, Pandora, Private Room, Shibari and Stable)
 
    * Automatic application of the selected background on the intro screen of the Club Card Game editor
     
-   In addition, you can find a setting in GUI - Cards (Cheats in next version) to add/remove the extra cards to/from the cards that you own
+   In addition, you can find a setting in GUI - Cheats to add/remove the extra cards to/from the cards that you own
 
 * **Auto Better Pandora Prison Game** (you need to enable the appropriate Immersion settings to auto-remake rooms): 
 
