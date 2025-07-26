@@ -20,7 +20,7 @@ Several automatic features are provided by ULTRAbc:
 
   If you click on the buttons corresponding to a game, the limitations about room type, room size and number of present players in room will not be applied.
 
-  In addition, you have an options in the GUI - Misc to hide the filters according the room size or the number of players in rooms, and the AutoJoin button. Note that these settings are still applied if they were enabled before being hidden.
+  In addition, you have an option in the GUI - Misc to hide the filters according the room size or the number of players in rooms, and the AutoJoin button. Note that these settings are still applied if they were enabled before being hidden.
 
 * **Auto Better Club Card Game** by addition of settings on the deck selection screen:
 
