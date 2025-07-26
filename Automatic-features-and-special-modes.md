@@ -9,35 +9,31 @@ Several automatic features are provided by ULTRAbc:
 * **Auto Better Chat Search** by addition of 
   - Extensions button 
   - Wardrobe button (only if you are in normal mode of Chat Search)
-  - _IN NEXT VERSION: button to enable control of room size for normal and hybrid rooms (with customisable parameters - minimum and maximum of allowed players)_
-  - _IN NEXT VERSION: button to enable/disable AutoJoin feature (which allows to enter a full room as soon as it is possible)_
-  - _IN NEXT VERSION: button to filter all rooms according the number of players in the room (with customisable parameters - minimum and maximum)_
+  - button to enable control of room size for normal and hybrid rooms (with customisable parameters - minimum and maximum of allowed players)
+  - button to enable/disable AutoJoin feature (which allows to enter a full room as soon as it is possible)
+  - button to filter all rooms according the number of players in the room (with customisable parameters - minimum and maximum)
   - room types buttons
   - button to hide/show the listed locked rooms you can't access
   - buttons corresponding to games used in chat rooms (Club Card, GGTS, LARP, Magic Battle, Pandora Prison)
 
-  _IN NEXT VERSION: When you want to change minimum/maximum for room size or players in the room, always enable the setting, make the changes, then click on the green top button_
+  When you want to change minimum/maximum for room size or players in the room, always enable the setting, make the changes, then click on the green top button
 
   If you click on the buttons corresponding to a game, the limitations about room type, room size and number of present players in room will not be applied.
 
-  In addition, you have several options in the GUI - Chat Search to
-
-  - enable/disable an Autojoin feature
-  - control your search according the minimum and maximum players allowed in normal and hybrid rooms
-  - control your search according the players really present in the rooms, no matter their type
+  In addition, you have an options in the GUI - Misc to hide the filters according the room size or the number of players in rooms, and the AutoJoin button. Note that these settings are still applied if they were enabled before being hidden.
 
 * **Auto Better Club Card Game** by addition of settings on the deck selection screen:
 
   - a button to switch from Normal mode to High Fame mode (or the contrary) on the deck selection screen
-  - _IN NEXT VERSION: a button to actualise the parameters other than mode when you have modified them (after the exit from the settings screen, you just need to go back to the game!)_
+  - a button to actualise the parameters other than mode when you have modified them (after the exit from the settings screen, you just need to go back to the game!)
   - possibility to set the level of the High Fame mode between between 150 and 550
   - possibility to set the number of cards (between 30 and 40) for the preselected default card decks
   - selection of a built-in preselected card deck
-  - _IN NEXT VERSION: selection of the card deck for the NPC player_
+  - selection of the card deck for the NPC player
     
     Available options are: 0 Original - 1 ABDL - 2 Asylum - 3 College - 4 Dominant - 5 Liability - 6 Maid - 7 Pet - 8 Porn - 9 Shibari - 10 Extra
 
-    _IN NEXT VERSION: Only for the NPC player, you can also choose -1 to use the deck defined by the original BC code for the concerned NPC_
+    Only for the NPC player, you can also choose -1 to use the deck defined by the original BC code for the concerned NPC
 
     Other improvements:
 
