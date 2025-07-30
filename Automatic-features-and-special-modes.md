@@ -12,7 +12,7 @@
   - button to hide/show the listed locked rooms you can't access
   - buttons corresponding to games used in chat rooms (Club Card, GGTS, LARP, Magic Battle, Pandora Prison)
 
-  When you want to change minimum/maximum for room size or players in the room, always enable the setting, make the changes, then click on the green top button
+  When you want to change minimum/maximum for room size or players in the room, always disable the setting, make the changes, then click on the green top button, and finally enable the setting. You can then use the other filters as usually.
 
   If you click on the buttons corresponding to a game, the limitations about room type, room size and number of present players in room will not be applied.
 
