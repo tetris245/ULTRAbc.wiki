@@ -74,7 +74,7 @@ These commands are related to log in/out:
 
 * **/relog** to relog in the current room 
 
-* _IN NEXT VERSION_ **/thmlogin** (options) to show/hide Credits and/or NPCs on login screen, when Themed mod used (Options: 1 = Credits - 2 = NPCs - 3 = 1 + 2).
+* **/thmlogin** (options) to show/hide Credits and/or NPCs on login screen, when Themed mod used (Options: 1 = Credits - 2 = NPCs - 3 = 1 + 2).
 
 ## Ulist commands
 
