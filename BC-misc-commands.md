@@ -1,5 +1,7 @@
 ## Help commands
 
+* **/callubc** to install the UBC GUI (to be used when it has failed during the initialisation)
+
 * **/mstatus** to display current status of the Moaner
 
 * **/pmenu** for direct access to the Preferences menu
