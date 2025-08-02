@@ -19,13 +19,11 @@
 
     Commands from other add-ons can also be displayed in this list.
 
-* **/uroom** to display infos about UBC users (including the no-escape mode if this mode is enabled) and Uwall protection in current room
-
 * **/xmenu** for direct access to the Extensions menu
 
 ## Info commands 
 
-Several commands can give info about current settings or features of other add-ons:
+Several commands can give info about current settings or features:
 
 * **/mbsroom** to give infos about MBS wheels of fortune in current chat room
 
@@ -40,6 +38,8 @@ Several commands can give info about current settings or features of other add-o
   - A MBS wheel of fortune with custom options - in this case, the list of custom options is displayed
 
   In all cases, it also gives info about UBC using (including the no-escape mode if this mode is enabled) and Uwall status, so you know if you can try the spin command or not
+
+* **/uroom** to display infos about UBC users (including the no-escape mode if this mode is enabled) and Uwall protection in current room
 
 * **/xstatus** (add-on) to display current status of main settings for a specific add-on
 
