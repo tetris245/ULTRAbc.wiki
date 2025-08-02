@@ -5,7 +5,7 @@ Your choice is automatically saved locally. If you need to go back to default se
 Since version 4.0, most settings are available in the GUI and the old commands have been removed. Only a few settings are not in the GUI, they are explained below.
 
 ## Background commands
-Note: there are also background commands that can only be used if you are administrator of a chat room - see [BC admin commands](https://github.com/tetris245/ULTRAbc/wiki/BC-admin-commands), especially the above mentioned **/bg1** command
+Note: there are also background commands that can only be used if you are administrator of a chat room - see [BC admin commands](https://github.com/tetris245/ULTRAbc/wiki/BC-admin-commands), especially the **/bg1** command
 
 * **/bg4** (screen) (background) to select a standard background for the Club Card Game, the Friend List, the Main Hall, the Private Room (SP) or the Timer Cell
 
