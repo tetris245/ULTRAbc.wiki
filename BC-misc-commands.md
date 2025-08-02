@@ -41,6 +41,8 @@ Several commands can give info about current settings or features:
 
 * **/uroom** to display infos about UBC users (including the no-escape mode if this mode is enabled) and Uwall protection in current room
 
+  Note: If you are in a hybrid or map room, it's better to use the **/maproom** command - see [BC maps commands](https://github.com/tetris245/ULTRAbc/wiki/BC-maps-commands)
+
 * **/xstatus** (add-on) to display current status of main settings for a specific add-on
 
   Available options:
