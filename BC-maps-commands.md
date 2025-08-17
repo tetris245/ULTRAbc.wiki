@@ -14,7 +14,7 @@ Besides the commands mentioned here, you will find many options related to the m
 
   _keynumber is 1 = Bronze key - 2 = Silver key - 3 = Gold key - 4 = All keys_
 
-  -action is 1 = Find - 2 = Lose_
+  _action is 1 = Find - 2 = Lose_
 
 * **/maproom** to give infos about location of players in current mapped chat room 
 
