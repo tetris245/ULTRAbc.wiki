@@ -19,7 +19,7 @@
 
     Commands from other add-ons can also be displayed in this list.
 
-* **/xmenu** for direct access to the Extensions menu
+* **/xmenu** for direct access to the Extensions menu _Will be removed in next version_
 
 ## Info commands 
 
