@@ -10,6 +10,12 @@ Besides the commands mentioned here, you will find many options related to the m
 
 * **/mapkeys** to have all keys for current map room
 
+  _IN NEXT VERSION: /mapkeys (keynumber) (action) to find or lose all keys or a specific key in current map room_
+
+  _keynumber is 1 = Bronze key - 2 = Silver key - 3 = Gold key - 4 = All keys_
+
+  -action is 1 = Find - 2 = Lose_
+
 * **/maproom** to give infos about location of players in current mapped chat room 
 
    It also determines if the UBC users are active in the map when a room is hybrid
