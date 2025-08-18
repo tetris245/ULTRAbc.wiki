@@ -4,7 +4,7 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
   If you are a patient, you need to specify a number of minutes for your short-term or long-term stay in the asylum. More than 1 day (1440 minutes) is possible.
 
-* **/cgame** (zone) to launch a Club Card Game against a specific NPC
+* **/cgame** (zone) to launch a Club Card Game against a specific NPC _Will be removed in next version_
 
   Available zones: asylum, cafe, infiltration, introduction, kidnap, larp, lounge, movie, shibari, stable
 
@@ -16,7 +16,7 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
 * **/college** to enter college
 
-* **/game** (minigame) to launch a minigame 
+* **/game** (minigame) to launch a minigame _Will be removed in next version_
 
   Available minigames: carrot, cleaning, dojo, drinks, hurdle, kidnap, movie1, movie2, puppy, rhythm, tennis1, tennis2, tennis3, training, whippony. 
 
@@ -34,7 +34,7 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
 * **/keydeposit** (hours) to keep your keys safe in the vault. It must be at least one hour. More than 7 days (168 hours) is possible.
 
-* **/mission** (mission) to go to infiltration room and force a specific mission
+* **/mission** (mission) to go to infiltration room and force a specific mission _Will be removed in next version_
 
   Available missions: burglar, kidnap, rescue, retrieve, sabotage.
 
