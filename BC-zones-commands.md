@@ -10,9 +10,9 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
   You need to click on the concerned NPC, then on the appropriate option
 
-* **/chess** (difficulty) to start the chess game
+* **/chess** (difficulty) to start the chess game _Will be removed in next version_
 
-  You must specify difficulty (1 = easy, 2 = normal, 3 = hard).
+  You must specify difficulty (1 = easy, 2 = normal, 3 = hard) 
 
 * **/college** to enter college
 
@@ -26,7 +26,7 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
   You need to click on the maid in the Maid Quarters for the cleaning, drinks and rhythm games.
 
-* **/ggts** (minutes) (level) to enter ggts training in asylum at some level for a specified time. More than 180 minutes is possible. Level must be between 1 and 6.
+* **/ggts** (minutes) (level) to enter ggts training in asylum at some level for a specified time. More than 180 minutes is possible. Level must be between 1 and 6. _Will be removed in next version_
 
    You will enter the asylum (with a nurse welcoming you) and need to go to GGTS.
 
@@ -40,9 +40,9 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
   Full random mission with random.
 
-* **/prison1** (minutes) to stay in Pandora prison for a specified time. It must be at least one minute. More than 60 minutes is possible. 
+* **/prison1** (minutes) to stay in Pandora prison for a specified time. It must be at least one minute. More than 60 minutes is possible. _Will be removed in next version_
 
-* **/prison2** (minutes) to stay in NPC Pandora prison for a specified time. More than 1 day (1440 minutes) is possible.
+* **/prison2** (minutes) to stay in NPC Pandora prison for a specified time. More than 1 day (1440 minutes) is possible. _Will be renamed as 'prison' in next version_
 
    This command will provoke an automatic relog before sending you to prison. Tips for using it:
 
@@ -56,4 +56,4 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
 * **/store** to leave chatroom and go to store. You will be able to see and buy hidden items.
  
-* **/timercell** (minutes) to stay in the isolation cell. It must be at least one minute. More than 60 minutes is possible.
+* **/timercell** (minutes) to stay in the isolation cell. It must be at least one minute. More than 60 minutes is possible. _Will be removed in next version_
