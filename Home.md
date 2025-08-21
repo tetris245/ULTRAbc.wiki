@@ -78,7 +78,7 @@ As alternative, you can add your friends to your Ulist - For info about the Ulis
 
 This wiki will guide you in the exploration and using of these commands and features. It is structured in the same way as the uhelp command.
  
-The extra buttons in wardrobe are mentioned in the bondage page, the automatic features and special modes have their special page.
+The extra buttons in wardrobe are mentioned in the bondage page, the automatic features and special modes have their special page: [Automatic features and special modes](https://github.com/tetris245/ULTRAbc/wiki/Automatic-features-and-special-modes)
 
 * [BC admin commands](https://github.com/tetris245/ULTRAbc/wiki/BC-admin-commands) - info by using **/uhelp admin**
 
