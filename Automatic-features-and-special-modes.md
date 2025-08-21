@@ -3,7 +3,7 @@
 ### Better Chat Search
 
 **Auto Better Chat Search** by addition of 
-  - Extensions button _In next version: Preferences button instead of Extensions button_
+  - Preferences button 
   - Wardrobe button (only if you are in normal mode of Chat Search)
   - button to enable control of room size for normal and hybrid rooms (with customisable parameters - minimum and maximum of allowed players)
   - button to enable/disable AutoJoin feature (which allows to enter a full room as soon as it is possible, if you don't have clicked on a non-full room in the meantime)
@@ -65,7 +65,7 @@
 
   This feature also supports attempt emotes in whispers when using *. If you want to switch to normal attempt emotes while being in whisper mode, use the /attempt BC command.
 
-* **Auto Extra Buttons in Main Hall** for direct access to the "Main" Preferences screen, the Extensions screen, the changelog and wiki on github _In next version: Friendlist button instead of Extensions button_
+* **Auto Extra Buttons in Main Hall** for direct access to the Preferences screen, the Friendlist screen, the changelog and wiki on github 
 
 * **Auto Extra Buttons in Private Room (SP)** to change background of Friend List and Timer Cell
 
