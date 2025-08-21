@@ -8,7 +8,7 @@
 
 * **/uhelp** (category) to display the list of ULTRAbc commands. 
   
-  Available categories: bondage, character, chat, clothing, escape, extra, fun, kd, misc, pleasure, settings, talking, visual, zones. 
+  Available categories: bondage, character, chat, clothing, escape, extra, fun, maps, misc, pleasure, settings, talking, visual, zones. 
   These categories correspond to the concerned pages of this wiki.
 
   Notes: 
