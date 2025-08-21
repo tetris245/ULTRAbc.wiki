@@ -8,13 +8,11 @@ Besides the commands mentioned here, you will find many options related to the m
 
   Note: No visible effect if you have enabled full vision and hearing in mapped rooms
 
-* **/mapkeys** to have all keys for current map room
+* **/mapkeys** (keynumber) (action) to find or lose all keys or a specific key in current map room
 
-  _IN NEXT VERSION: /mapkeys (keynumber) (action) to find or lose all keys or a specific key in current map room_
+  keynumber is 1 = Bronze key - 2 = Silver key - 3 = Gold key - 4 = All keys
 
-  _keynumber is 1 = Bronze key - 2 = Silver key - 3 = Gold key - 4 = All keys_
-
-  _action is 1 = Find - 2 = Lose_
+  action is 1 = Find - 2 = Lose
 
 * **/maproom** to give infos about location of players in current mapped chat room 
 
