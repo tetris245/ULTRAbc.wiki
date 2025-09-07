@@ -19,13 +19,7 @@
   - then click on the green top button and enable the setting
   - then click on ALL or a lobby button
 
-  _IN NEXT VERSION When you want to use the "Also check Descriptions" button in your search for a specific word used for the chat rooms, you need to_
-
-  _- first make a search without this parameter enabled_
-
-  _- then enable the setting and click on the green button_
-
-  _(this procedure in 2 steps is only required for your first search after login)_
+  _IN NEXT VERSION  To initialize the 'Also check Descriptions' feature, make a first search for a specific word used for the chat rooms when it's disabled, then enable it and click on the green button
 
   If you click on the buttons corresponding to a game, the limitations about room type, room size and number of present players in room will not be applied.
 
