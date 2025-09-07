@@ -8,7 +8,7 @@
   - button to enable control of room size for normal and hybrid rooms (with customisable parameters - minimum and maximum of allowed players)
   - button to enable/disable AutoJoin feature (which allows to enter a full room as soon as it is possible, if you don't have clicked on a non-full room in the meantime)
   - button to filter all rooms according the number of players in the room (with customisable parameters - minimum and maximum)
-  _IN NEXT VERSION - button to also check the descriptions for your search of a specific word used for the chat rooms_
+  - _IN NEXT VERSION - button to also check the descriptions for your search of a specific word used for the chat rooms_
   - room types buttons
   - button to hide/show the listed locked rooms you can't access
   - buttons corresponding to games used in chat rooms (Club Card, GGTS, LARP, Magic Battle, Pandora Prison)
