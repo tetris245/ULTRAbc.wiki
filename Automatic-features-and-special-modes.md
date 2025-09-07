@@ -8,11 +8,21 @@
   - button to enable control of room size for normal and hybrid rooms (with customisable parameters - minimum and maximum of allowed players)
   - button to enable/disable AutoJoin feature (which allows to enter a full room as soon as it is possible, if you don't have clicked on a non-full room in the meantime)
   - button to filter all rooms according the number of players in the room (with customisable parameters - minimum and maximum)
+  _IN NEXT VERSION - button to also check the descriptions for your search of a specific word used for the chat rooms_
   - room types buttons
   - button to hide/show the listed locked rooms you can't access
   - buttons corresponding to games used in chat rooms (Club Card, GGTS, LARP, Magic Battle, Pandora Prison)
 
-  When you want to change minimum/maximum for room size or players in the room, always disable the setting, make the changes, then click on the green top button, and finally enable the setting. You can then use the other filters as usually.
+  When you want to change minimum/maximum for room size or players in the room: 
+  - first make a search with the current settings enabled for this parameter
+  - then disable the settings and make the changes
+  - then click on the green top button and enable the setting
+  - then click on ALL or a lobby button
+
+  _IN NEXT VERSION When you want to use the "Also check Descriptions" button in your search for a specific word used for the chat rooms, you need to_
+  _ - first make a search without this parameter enabled_
+  _ - then enable the setting and click on the green button_
+  _ (this procedure in 2 steps is only required for your first search after login)_
 
   If you click on the buttons corresponding to a game, the limitations about room type, room size and number of present players in room will not be applied.
 
