@@ -5,10 +5,12 @@
 **Auto Better Chat Search** by addition of 
   - Preferences button 
   - Wardrobe button (only if you are in normal mode of Chat Search)
+
+_NOTE: In next version, the below features related to Chat Search will be removed as BC comes with an advanced Chat Search menu_
   - button to enable control of room size for normal and hybrid rooms (with customisable parameters - minimum and maximum of allowed players)
   - button to enable/disable AutoJoin feature (which allows to enter a full room as soon as it is possible, if you don't have clicked on a non-full room in the meantime)
   - button to filter all rooms according the number of players in the room (with customisable parameters - minimum and maximum)
-  - _IN NEXT VERSION - button to also check the descriptions for your search of a specific word used for the chat rooms_
+  - button to also check the descriptions for your search of a specific word used for the chat rooms
   - room types buttons
   - button to hide/show the listed locked rooms you can't access
   - buttons corresponding to games used in chat rooms (Club Card, GGTS, LARP, Magic Battle, Pandora Prison)
@@ -19,7 +21,7 @@
   - then click on the green top button and enable the setting
   - then click on ALL or a lobby button
 
-  _IN NEXT VERSION  To initialize the 'Also check Descriptions' feature, make a first search for a specific word used for the chat rooms when it's disabled, then enable it and click on the green button_
+  To initialize the 'Also check Descriptions' feature, make a first search for a specific word used for the chat rooms when it's disabled, then enable it and click on the green button
 
   If you click on the buttons corresponding to a game, the limitations about room type, room size and number of present players in room will not be applied.
 
