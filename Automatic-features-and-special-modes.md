@@ -4,9 +4,12 @@
 
 **Auto Better Chat Search** by addition of 
   - Preferences button 
+
+_NOTE: In next version, an Extensions button will be added_
+
   - Wardrobe button (only if you are in normal mode of Chat Search)
 
-_NOTE: In next version, the below features related to Chat Search will be removed as BC comes with an advanced Chat Search menu_
+_NOTE: In next version, the below features related to Chat Search will be removed as BC comes with an advanced Chat Search menu - however the 'Players in Room" parameter will be available in the UBC GUI_
   - button to enable control of room size for normal and hybrid rooms (with customisable parameters - minimum and maximum of allowed players)
   - button to enable/disable AutoJoin feature (which allows to enter a full room as soon as it is possible, if you don't have clicked on a non-full room in the meantime)
   - button to filter all rooms according the number of players in the room (with customisable parameters - minimum and maximum)
@@ -66,7 +69,7 @@ _NOTE: In next version, the below features related to Chat Search will be remove
 
 * **Auto Alternative Support for OOC Mode** by allowing to use a comma to start a message. The comma is converted into a bracket and another bracket is added at the end of your message.
 
-* **Auto BACK button in all Preferences screens**  (except the screens added by extensions), so you can fastly go back to the chat room, the Main Hall or the Asylum Entrance (or any other starting screen)
+* **Auto BACK button in all Preferences screens**  (except the screens added by extensions), so you can fastly go back to the chat room, the Main Hall or the Asylum Entrance (or any other starting screen) _IN NEXT VERSION this button will not be available if you come from Chat Search_
 
 * **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall and Chat Search, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
 
@@ -74,7 +77,7 @@ _NOTE: In next version, the below features related to Chat Search will be remove
 
   This feature also supports attempt emotes in whispers when using *. If you want to switch to normal attempt emotes while being in whisper mode, use the /attempt BC command.
 
-* **Auto Extra Buttons in Main Hall** for direct access to the Preferences screen, the Friendlist screen, the changelog and wiki on github 
+* **Auto Extra Buttons in Main Hall** for direct access to the Preferences screen, the Extensions screen, the Friend List, the changelog and wiki on github 
 
 * **Auto Extra Buttons in Private Room (SP)** to change background of Friend List and Timer Cell
 
@@ -84,7 +87,7 @@ _NOTE: In next version, the below features related to Chat Search will be remove
 
 ## Special modes
 
-   The No-Toast mode can be enabled on Login screen.
+   The No-Toast mode can be enabled on Login screen. _IN NEXT VERSION: Two different No-Toast modes_
   
    Several special modes are available in the GUI - Special Modes
 
@@ -98,9 +101,17 @@ _NOTE: In next version, the below features related to Chat Search will be remove
 
    If you are in unrestrict total mode when selecting this option, an automatic relog will disable the special goddess mode.
 
-### No-Toast mode
+### No-Toast mode 1
 
-   This mode disables all toast messages, no matter their origin (message created by BC or any mod you use, beep). It disables also all the Audio notifications, even if they are enabled in the BC Notifications settings.
+   This mode disables all beep toast messages, no matter their origin (message created by BC or any mod you use). It disables also all the Audio notifications, even if they are enabled in the BC Notifications settings.
+
+   To enable this mode, you just need to click a specific button on the Login screen, before login.
+
+   To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again).
+
+### No-Toast mode 2 _Will be available in next version_
+
+   This mode disables all Chat Search toast messages. So don't be surprised if nothing explains you that a room is locked or that you have just been banned from a room for example.
 
    To enable this mode, you just need to click a specific button on the Login screen, before login.
 
