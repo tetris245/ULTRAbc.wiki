@@ -86,16 +86,14 @@ Note: there are also background commands that can only be used if you are admini
 
     function ServerShowBeep(message, duration, options, title) {
         if (!options?.silent) {
-		  NotificationRaise(NotificationEventType.BEEP, {
-			 memberNumber: options?.memberNumber,
-			 characterName: options?.memberName,
-			 chatRoomName: options?.chatRoomName,
-			 body: title ? `${title}\n${message}` : message,
-			 alarmWhenFocused: true,
-		  });
-	    }
+            NotificationRaise(NotificationEventType.BEEP, {
+	        memberNumber: options?.memberNumber,
+		characterName: options?.memberName,
+		chatRoomName: options?.chatRoomName,
+		body: title ? `${title}\n${message}` : message,
+		alarmWhenFocused: true,
+	     });
+	 }
          if ((CurrentScreen == "ChatRoom") && (ChatRoomData.Game == "")) ToastManager.info(message, { duration: duration, onClick: options?.onClick, icon: '', title: title });
-	    TimerCreate(() => {
-		   NotificationReset(NotificationEventType.BEEP);
-	    }, 0, false, 'foreground');
+	 TimerCreate(() => { NotificationReset(NotificationEventType.BEEP); }, 0, false, 'foreground');
      }
