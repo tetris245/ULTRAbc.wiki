@@ -71,16 +71,18 @@ Note: there are also background commands that can only be used if you are admini
 
    **Example 1** -  to remove toasts when entering a room, enter this modified function in console:
 
-    function ChatSearchSendToast(type) {
-        if (["AlreadyInRoom", "RoomLocked", "RoomBanned", "RoomKicked", "RoomFull"].includes(type)) {
-	    ToastManager.warning(TextGet("Response" + type));
-	    return;
-         }
-	 if (["CannotFindRoom", "AccountError", "InvalidRoomData"].includes(type)) {
-             ToastManager.error(TextGet("Response" + type));
-	     return;
-	 }
-     }
+   ```javascript
+   function ChatSearchSendToast(type) {
+       if (["AlreadyInRoom", "RoomLocked", "RoomBanned", "RoomKicked", "RoomFull"].includes(type)) {
+           ToastManager.warning(TextGet("Response" + type));
+           return;
+       }
+       if (["CannotFindRoom", "AccountError", "InvalidRoomData"].includes(type)) {
+           ToastManager.error(TextGet("Response" + type));
+           return;
+       }
+    }
+    ``` 
      
    **Example 2** - to remove beep toasts if you are not in a chat room or if a mini-game is active in the room where you are, enter this modified function in console:
 
