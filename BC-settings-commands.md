@@ -17,9 +17,9 @@ Note: there are also background commands that can only be used if you are admini
  
   - a number between -1 and a maximum that can vary:
  
-    Without BCX: 0 to 187 for official BC backgrounds, 188 to 270 are added if you use the **/bg1** command.
+    Without BCX: 0 to 202 for official BC backgrounds, 203 to 285 are added if you use the **/bg1** command.
 
-    With BCX: 0 to 187 for official BC backgrounds, 188 to 275 are added by BCX, 276 to 349 are added if you use the **/bg1** command (some backgrounds have two numbers).
+    With BCX: 0 to 202 for official BC backgrounds, 203 to 290 are added by BCX, 291 to 364 are added if you use the **/bg1** command (some backgrounds have two numbers).
  
     Use -1 to go back to the default background.
 
