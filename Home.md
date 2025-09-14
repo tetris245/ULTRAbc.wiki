@@ -22,9 +22,9 @@ Type first **/uhelp** to get the complete list of available help categories, the
 
 Many commands require parameters. When used without any parameter, they will give you info about their using.
 
-Special case: To know how to use the /kd command (access to Kinky Dungeon), you need to use **/uhelp kd**.
-
-Note: Some UBC features are automatic - see [here](https://github.com/tetris245/ULTRAbc/wiki/Automatic-features-and-special-modes)
+Notes:
+* Some UBC features are automatic - see [here](https://github.com/tetris245/ULTRAbc/wiki/Automatic-features-and-special-modes)
+* To remove toasts that don't interest you, you will find examples in the Settings page - see [here](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
 
 ## Commands with target
 
