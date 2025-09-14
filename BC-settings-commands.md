@@ -71,7 +71,7 @@ Note: there are also background commands that can only be used if you are admini
 
    **Example 1** -  to remove toasts when entering a room, enter this modified function in console:
 
-    ``` function ChatSearchSendToast(type) {
+    ```js function ChatSearchSendToast(type) {
 	    if (["AlreadyInRoom", "RoomLocked", "RoomBanned", "RoomKicked", "RoomFull"].includes(type)) {
 		ToastManager.warning(TextGet("Response" + type));
 		return;
