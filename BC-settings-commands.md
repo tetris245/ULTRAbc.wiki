@@ -95,11 +95,11 @@ function ServerShowBeep(message, duration, options, title) {
 	        chatRoomName: options?.chatRoomName,
 	        body: title ? `${title}\n${message}` : message,
 	        alarmWhenFocused: true,
-	});
+	    });
     }
     if ((CurrentScreen == "ChatRoom") && (ChatRoomData.Game == "")) 
         ToastManager.info(message, { duration: duration, onClick: options?.onClick, icon: '', title: title });
-    TimerCreate(() => {
+        TimerCreate(() => {
         NotificationReset(NotificationEventType.BEEP);
     }, 0, false, 'foreground');
 }
