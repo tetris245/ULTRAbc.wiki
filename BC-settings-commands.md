@@ -99,7 +99,7 @@ function ServerShowBeep(message, duration, options, title) {
     }
     if ((CurrentScreen == "ChatRoom") && (ChatRoomData.Game == "")) 
         ToastManager.info(message, { duration: duration, onClick: options?.onClick, icon: '', title: title });
-        TimerCreate(() => {
+    TimerCreate(() => {
         NotificationReset(NotificationEventType.BEEP);
     }, 0, false, 'foreground');
 }
