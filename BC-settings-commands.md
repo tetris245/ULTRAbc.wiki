@@ -65,5 +65,21 @@ Note: there are also background commands that can only be used if you are admini
 
   - Use ! as message to select silent mode (no message) 
 
+## Tips to remove specific toasts
 
+   To remove all toasts, you have 2 buttons on the Login screen, but it can be a too extreme solution. To remove only spêcific toasts, you need to enter modified functions in the console.
+
+   Example to remove the toast when entering a room, enter this modified function in console:
+
+   function ChatSearchSendToast(type) {
+	
+	if (["AlreadyInRoom", "RoomLocked", "RoomBanned", "RoomKicked", "RoomFull"].includes(type)) {
+		ToastManager.warning(TextGet("Response" + type));
+		return;
+	}
+	if (["CannotFindRoom", "AccountError", "InvalidRoomData"].includes(type)) {
+		ToastManager.error(TextGet("Response" + type));
+		return;
+	}
+    }
 
