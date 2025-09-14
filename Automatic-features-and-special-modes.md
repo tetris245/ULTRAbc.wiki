@@ -109,6 +109,8 @@ _NOTE: In next version, the below features related to Chat Search will be remove
 
    To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again).
 
+   Note: To remove only toasts that don't interest you, you will find examples in the Settings page - see [here](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
+
 ### No-Toast mode 2 _Will be available in next version_
 
    This mode disables all Chat Search toast messages. So don't be surprised if nothing explains you that a room is locked or that you have just been banned from a room for example.
@@ -116,6 +118,8 @@ _NOTE: In next version, the below features related to Chat Search will be remove
    To enable this mode, you just need to click a specific button on the Login screen, before login.
 
    To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again).
+
+   Note: To remove only toasts that don't interest you, you will find examples in the Settings page - see [here](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
 
 ### No-Whisper mode
 
