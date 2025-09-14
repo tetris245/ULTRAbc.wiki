@@ -97,7 +97,7 @@ function ServerShowBeep(message, duration, options, title) {
 	        alarmWhenFocused: true,
 	    });
     }
-    if ((CurrentScreen == "ChatRoom") && (ChatRoomData.Game == "")) 
+    if ((CurrentScreen == "ChatRoom") && (ChatRoomData.Game == ""))
         ToastManager.info(message, { duration: duration, onClick: options?.onClick, icon: '', title: title });
     TimerCreate(() => {
         NotificationReset(NotificationEventType.BEEP);
