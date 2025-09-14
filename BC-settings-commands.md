@@ -86,6 +86,23 @@ function ChatSearchSendToast(type) {
      
    **Example 2** - to remove beep toasts if you are not in a chat room or if a mini-game is active in the room where you are, enter this modified function in console:
 
+```javascript
+function ServerShowBeep(message, duration, options, title) {
+    if (!options?.silent) {
+        NotificationRaise(NotificationEventType.BEEP, {
+	    memberNumber: options?.memberNumber,
+            characterName: options?.memberName,
+	    chatRoomName: options?.chatRoomName,
+	    body: title ? `${title}\n${message}` : message,
+	    alarmWhenFocused: true,
+	 });
+     }
+     if ((CurrentScreen == "ChatRoom") && (ChatRoomData.Game == "")) 
+         ToastManager.info(message, { duration: duration, onClick: options?.onClick, icon: '', title: title });
+     TimerCreate(() => { NotificationReset(NotificationEventType.BEEP); }, 0, false, 'foreground');
+}
+```
+
     function ServerShowBeep(message, duration, options, title) {
         if (!options?.silent) {
             NotificationRaise(NotificationEventType.BEEP, {
@@ -96,6 +113,7 @@ function ChatSearchSendToast(type) {
 		alarmWhenFocused: true,
 	     });
 	 }
-         if ((CurrentScreen == "ChatRoom") && (ChatRoomData.Game == "")) ToastManager.info(message, { duration: duration, onClick: options?.onClick, icon: '', title: title });
+         if ((CurrentScreen == "ChatRoom") && (ChatRoomData.Game == "")) 
+             ToastManager.info(message, { duration: duration, onClick: options?.onClick, icon: '', title: title });
 	 TimerCreate(() => { NotificationReset(NotificationEventType.BEEP); }, 0, false, 'foreground');
      }
