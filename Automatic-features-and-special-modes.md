@@ -50,8 +50,6 @@
 
 * **Auto Alternative Support for OOC Mode** by allowing to use a comma to start a message. The comma is converted into a bracket and another bracket is added at the end of your message.
 
-* **Auto BACK button in all Preferences screens**  (except the screens added by extensions), so you can fastly go back to the chat room, the Main Hall or the Asylum Entrance (or any other starting screen) _IN NEXT VERSION this button will not be available if you come from Chat Search_
-
 * **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall and Chat Search, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby 
 
 * **Auto Extension of Emotes to Whispers** (messages starting with * or **). If you are in whisper mode, you need to first leave this mode if you want to send a public emote, that will be seen by every player in the chat room. Other solution: use /me or /action (standard BC commands).
