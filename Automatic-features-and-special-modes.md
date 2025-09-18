@@ -5,30 +5,11 @@
 **Auto Better Chat Search** by addition of 
   - Preferences button 
 
-_NOTE: In next version, an Extensions button will be added_
+  - Extensions button
 
   - Wardrobe button (only if you are in normal mode of Chat Search)
 
-_NOTE: In next version, the below features related to Chat Search will be removed as BC comes with an advanced Chat Search menu - however the 'Players in Room" parameter will be available in the UBC GUI_
-  - button to enable control of room size for normal and hybrid rooms (with customisable parameters - minimum and maximum of allowed players)
-  - button to enable/disable AutoJoin feature (which allows to enter a full room as soon as it is possible, if you don't have clicked on a non-full room in the meantime)
-  - button to filter all rooms according the number of players in the room (with customisable parameters - minimum and maximum)
-  - button to also check the descriptions for your search of a specific word used for the chat rooms
-  - room types buttons
-  - button to hide/show the listed locked rooms you can't access
-  - buttons corresponding to games used in chat rooms (Club Card, GGTS, LARP, Magic Battle, Pandora Prison)
-
-  When you want to change minimum/maximum for room size or players in the room: 
-  - first make a search with the current settings enabled for this parameter
-  - then disable the settings and make the changes
-  - then click on the green top button and enable the setting
-  - then click on ALL or a lobby button
-
-  To initialize the 'Also check Descriptions' feature, make a first search for a specific word used for the chat rooms when it's disabled, then enable it and click on the green button
-
-  If you click on the buttons corresponding to a game, the limitations about room type, room size and number of present players in room will not be applied.
-
-  In addition, you have an option in the GUI - Misc to hide the filters according the room size or the number of players in rooms, and the AutoJoin button. Note that these settings are still applied if they were enabled before being hidden.
+  You can also find a "Players in Room" parameters in the UBC GUI (Chat Search page).
 
 ### Better Club Card Game
 
