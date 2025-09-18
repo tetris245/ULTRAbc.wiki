@@ -66,8 +66,8 @@
 
 ## Special modes
 
-   The No-Toast mode can be enabled on Login screen. _IN NEXT VERSION: Two different No-Toast modes_
-  
+   Two different No-Toast modes can be enabled on Login screen. 
+
    Several special modes are available in the GUI - Special Modes
 
    Check also GUI - Talking for the No-Whisper mode
@@ -90,7 +90,7 @@
 
    Note: To remove only toasts that don't interest you, you will find examples in the Settings page - see [here](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
 
-### No-Toast mode 2 _Will be available in next version_
+### No-Toast mode 2 
 
    This mode disables all Chat Search toast messages. So don't be surprised if nothing explains you that a room is locked or that you have just been banned from a room for example.
 
