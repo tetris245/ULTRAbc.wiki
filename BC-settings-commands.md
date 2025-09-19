@@ -69,22 +69,9 @@ Note: there are also background commands that can only be used if you are admini
 
    To remove all toasts, you have 2 buttons on the Login screen, but it can be a too extreme solution. To remove only spêcific toasts, you need to enter modified functions in the console.
 
-   **Example 1** -  to remove toasts when entering a room, enter this modified function in console:
-
-```javascript
-function ChatSearchSendToast(type) {
-    if (["AlreadyInRoom", "RoomLocked", "RoomBanned", "RoomKicked", "RoomFull"].includes(type)) {
-        ToastManager.warning(TextGet("Response" + type));
-        return;
-    }
-    if (["CannotFindRoom", "AccountError", "InvalidRoomData"].includes(type)) {
-        ToastManager.error(TextGet("Response" + type));
-        return;
-    }
-}
-```
-     
-   **Example 2** - to remove beep toasts if you are not in a chat room or if a mini-game is active in the room where you are, enter this modified function in console:
+(Note: I've removed the example to remove toast when entering a room as it has been hotfixed in BC)
+    
+   **Example ** - to remove beep toasts if you are not in a chat room or if a mini-game is active in the room where you are, enter this modified function in console:
 
 ```javascript
 function ServerShowBeep(message, duration, options, title) {
