@@ -71,7 +71,7 @@ Note: there are also background commands that can only be used if you are admini
 
 (Note: I've removed the example to remove toast when entering a room as it has been hotfixed in BC)
     
-   **Example ** - to remove beep toasts if you are not in a chat room or if a mini-game is active in the room where you are, enter this modified function in console:
+   **Example** - to remove beep toasts if you are not in a chat room or if a mini-game is active in the room where you are, enter this modified function in console:
 
 ```javascript
 function ServerShowBeep(message, duration, options, title) {
