@@ -69,14 +69,6 @@
 
    Check also GUI - Talking for the No-Whisper mode
    
-### No-Escape mode
-   
-   This mode disables the FREE/OUT buttons and hotkeys, and prevents to use some commands for yourself: 
-
-   boost, leave (BCAR), quit, safeworditem, safewordspecific (BCAR), slowleave, solidity (if value < 20), totalrelease, unlock, untie. 
-
-   If you are in unrestrict total mode when selecting this option, an automatic relog will disable the special goddess mode.
-
 ### No Beep Toast mode 
 
    This mode disables all beep toast messages, no matter their origin (message created by BC or any mod you use). It disables also all the Audio notifications, even if they are enabled in the BC Notifications settings.
@@ -86,6 +78,14 @@
    To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again).
 
    Note: To remove only toasts that don't interest you, you will find examples in the Settings page - see [here](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
+
+### No-Escape mode
+   
+   This mode disables the FREE/OUT buttons and hotkeys, and prevents to use some commands for yourself: 
+
+   boost, leave (BCAR), quit, safeworditem, safewordspecific (BCAR), slowleave, solidity (if value < 20), totalrelease, unlock, untie. 
+
+   If you are in unrestrict total mode when selecting this option, an automatic relog will disable the special goddess mode.
 
 ### No-Whisper mode
 
