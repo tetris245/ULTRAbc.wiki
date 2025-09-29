@@ -2,14 +2,11 @@
 
 ### Better Chat Search
 
-**Auto Better Chat Search** by addition of 
-  - Preferences button 
+**Auto Better Chat Search** by 
+  
+  - addition of AutoJoin feature and "Players in Room" parameters (see UBC GUI - Chat Search page)
 
-  - Extensions button
-
-  - Wardrobe button (only if you are in normal mode of Chat Search)
-
-  You can also find a "Players in Room" parameters in the UBC GUI (Chat Search page).
+  - addition of hotkeys to access Preferences, Extensions and Wardrobe (you need to enable them in UBC GUI - Hotkeys)
 
 ### Better Club Card Game
 
