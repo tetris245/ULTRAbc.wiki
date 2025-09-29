@@ -63,7 +63,7 @@
 
 ## Special modes
 
-   Two different No-Toast modes can be enabled on Login screen. 
+   A No Beep Toast mode can be enabled on Login screen. 
 
    Several special modes are available in the GUI - Special Modes
 
@@ -77,19 +77,9 @@
 
    If you are in unrestrict total mode when selecting this option, an automatic relog will disable the special goddess mode.
 
-### No-Toast mode 1
+### No Beep Toast mode 
 
    This mode disables all beep toast messages, no matter their origin (message created by BC or any mod you use). It disables also all the Audio notifications, even if they are enabled in the BC Notifications settings.
-
-   To enable this mode, you just need to click a specific button on the Login screen, before login.
-
-   To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again).
-
-   Note: To remove only toasts that don't interest you, you will find examples in the Settings page - see [here](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
-
-### No-Toast mode 2 
-
-   This mode disables all Chat Search toast messages. So don't be surprised if nothing explains you that a room is locked or that you have just been banned from a room for example.
 
    To enable this mode, you just need to click a specific button on the Login screen, before login.
 
