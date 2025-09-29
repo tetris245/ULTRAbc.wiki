@@ -53,9 +53,9 @@
 
   This feature also supports attempt emotes in whispers when using *. If you want to switch to normal attempt emotes while being in whisper mode, use the /attempt BC command.
 
-* **Auto Extra Buttons in Main Hall** for direct access to the Preferences screen, the Extensions screen, the Friend List, the changelog and wiki on github 
+* **Auto Extra Buttons in Main Hall** for direct access to the Preferences screen, the Extensions screen, the changelog and wiki on github 
 
-* **Auto Extra Buttons in Private Room (SP)** to change background of Friend List and Timer Cell
+* **Auto Extra Buttons in Private Room (SP)** to change background of Friend List and Timer Cell - More options are available with the **/bg4** command: see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands) 
 
 * **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
 
