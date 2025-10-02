@@ -8,6 +8,12 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
 * **/keydeposit** (hours) to keep your keys safe in the vault. It must be at least one hour. More than 7 days (168 hours) is possible.
 
+_IN NEXT VERSION * **/mission** (mission) to go to infiltration room and force a specific mission_
+
+_Available missions: burglar, kidnap, rescue, retrieve, sabotage._
+
+_Full random mission with random._
+
 * **/prison** (minutes) to stay in NPC Pandora prison for a specified time. More than 1 day (1440 minutes) is possible. 
 
    This command will provoke an automatic relog before sending you to prison. Tips for using it:
