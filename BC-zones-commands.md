@@ -14,8 +14,6 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
   Full random mission with random.
 
-  IMPORTANT: If you end or cancel a mission started with this command, you need to make a full relog, this to avoid weird issues.
-
 * **/prison** (minutes) to stay in NPC Pandora prison for a specified time. More than 1 day (1440 minutes) is possible. 
 
    This command will provoke an automatic relog before sending you to prison. Tips for using it:
