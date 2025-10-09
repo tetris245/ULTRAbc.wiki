@@ -20,7 +20,7 @@ Several commands give extra features in the chat room.
 
   You must specify the lobby (asylum, fclub, mclub, xclub).
 
-  _IN NEXT VERSION It will become /frlist without any option, because BC R121 always forces search results in current lobby_
+  _IN NEXT VERSION It will become /search without any option, because BC R121 always forces search results in current lobby_
  
   _Tip: Use the Chat Search menu or go back to Main Hall or Asylum Entrance to select a different lobby_
 
