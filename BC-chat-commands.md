@@ -10,11 +10,19 @@ Several commands give extra features in the chat room.
 
   You need to specify the lobby for which you want to have clickable links - the options are the same as for the search command: asylum, fclub, mclub, xclub
 
+  _IN NEXT VERSION It will become /frlist without any option, because BC R121 always forces clickable links in current lobby_
+ 
+  _Tip: Use hotkeys in Friend List to get clickable links in a different lobby_
+
   Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
 
 * **/search** (lobby) to open chat search.
 
   You must specify the lobby (asylum, fclub, mclub, xclub).
+
+  _IN NEXT VERSION It will become /frlist without any option, because BC R121 always forces search results in current lobby_
+ 
+  _Tip: Use the Chat Search menu or go back to Main Hall or Asylum Entrance to select a different lobby_
 
   Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
 
