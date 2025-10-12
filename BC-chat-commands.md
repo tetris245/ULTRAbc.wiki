@@ -6,7 +6,7 @@ Several commands give extra features in the chat room.
 
 * **/erase** to erase the chat. 
 
-* **/frlist** to have access to friendlist in current lobby
+* **/frlist** to have access to friendlist with clickable links in current lobby
 
   Tip: Use hotkeys in Friend List to get clickable links in a different lobby
 
