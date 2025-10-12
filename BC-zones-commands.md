@@ -6,11 +6,11 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
 * **/college** to enter college
 
-_IN NEXT VERSION * **/game** (minigame) to launch a minigame_
+* **/game** (minigame) to launch a minigame
 
- _Available minigames: dojo, kidnap, movie1, movie2, puppy, tennis1, tennis2, tennis3._
+  Available minigames: dojo, kidnap, movie1, movie2, puppy, tennis1, tennis2, tennis3.
 
- _Tennis1 = easy, tennis2 = normal, tennis3 = hard tennis game._
+  Tennis1 = easy, tennis2 = normal, tennis3 = hard tennis game.
 
 * **/keydeposit** (hours) to keep your keys safe in the vault. It must be at least one hour. More than 7 days (168 hours) is possible.
 
