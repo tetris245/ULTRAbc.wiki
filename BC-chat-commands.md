@@ -6,23 +6,15 @@ Several commands give extra features in the chat room.
 
 * **/erase** to erase the chat. 
 
-* **/frlist** (lobby) to have access to friendlist.
+* **/frlist** to have access to friendlist in current lobby
 
-  You need to specify the lobby for which you want to have clickable links - the options are the same as for the search command: asylum, fclub, mclub, xclub
-
-  _IN NEXT VERSION It will become /frlist without any option, because BC R121 always forces clickable links in current lobby_
- 
-  _Tip: Use hotkeys in Friend List to get clickable links in a different lobby_
+  Tip: Use hotkeys in Friend List to get clickable links in a different lobby
 
   Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
 
-* **/search** (lobby) to open chat search.
-
-  You must specify the lobby (asylum, fclub, mclub, xclub).
-
-  _IN NEXT VERSION It will become /search without any option, because BC R121 always forces search results in current lobby_
+* **/search** (lobby) to open chat search in the current lobby
  
-  _Tip: Use the Chat Search menu or go back to Main Hall or Asylum Entrance to select a different lobby_
+  Tip: Use the Chat Search menu or go back to Main Hall or Asylum Entrance to select a different lobby
 
   Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
 
