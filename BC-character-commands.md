@@ -40,6 +40,8 @@ Two commands are related to the roles you want to play or quit in the Bondage Cl
   - management or mistress to cease being mistress or club mistress
   - sorority or maid to cease being maid or headmaid
 
+  When using the ggts option, you will enter the asylum (with a nurse welcoming you), but without any 'forced GGTS time'. Click on the dialogs with the nurse until you can access the Exit button, then leave the Asylum.
+
 ## Stats commands
 
 Several commands allow to increase your stats in the game, the changes can be checked in your profile:
