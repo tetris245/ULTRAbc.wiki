@@ -35,13 +35,13 @@
 
 ### Better Friend List
 
-   * Invitation to enable Hotkeys or info about these hotkeys at the Top of the Friend List
+   *Auto Better Friend List** by invitation to enable Hotkeys or info about them at the Top of the Friend List
 
    These hotkeys allow to get clickable links in a lobby different from the current lobby:
 
-    F = Female lobby - G = Mixed lobby - H = Male lobby - J = Asylum
+   F = Female lobby - G = Mixed lobby - H = Male lobby - J = Asylum
 
-    You can enable them in in UBC GUI - Hotkeys
+   You can enable them in in UBC GUI - Hotkeys
 
 ### Better Pandora Prison Game
 
