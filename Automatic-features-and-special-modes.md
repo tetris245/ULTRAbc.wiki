@@ -8,6 +8,8 @@
 
   - addition of hotkeys to access Preferences, Extensions and Wardrobe (you need to enable them in UBC GUI - Hotkeys)
 
+  - _IN NEXT VERSION: info about these hotkeys at the bottom of Chat Search_
+
 ### Better Club Card Game
 
 **Auto Better Club Card Game** by addition of settings on the deck selection screen:
@@ -30,6 +32,16 @@
    * Automatic application of the selected background on the intro screen of the Club Card Game editor
     
    In addition, you can find a setting in GUI - Cheats to add/remove the extra cards to/from the cards that you own
+
+### Better Friend List
+
+    _IN NEXT Version: Invitation to enable Hotkeys or info about these hotkeys at the Top of the Friend List_
+
+    _These hotkeys allow to get clickable links in a lobby different from the current lobby:_
+
+    _F = Female lobby - G = Mixed lobby - H = Male lobby - J = Asylum_
+
+    _You can enable them in in UBC GUI - Hotkeys_
 
 ### Better Pandora Prison Game
 
