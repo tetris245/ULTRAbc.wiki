@@ -35,7 +35,7 @@
 
 ### Better Friend List
 
-   *Auto Better Friend List** by invitation to enable Hotkeys or info about them at the Top of the Friend List
+   **Auto Better Friend List** by invitation to enable Hotkeys or info about them at the Top of the Friend List
 
    These hotkeys allow to get clickable links in a lobby different from the current lobby:
 
