@@ -8,7 +8,7 @@
 
   - addition of hotkeys to access Preferences, Extensions and Wardrobe (you need to enable them in UBC GUI - Hotkeys)
 
-  - _IN NEXT VERSION: info about these hotkeys at the bottom of Chat Search_
+  - info about these hotkeys at the bottom of Chat Search
 
 ### Better Club Card Game
 
@@ -35,13 +35,13 @@
 
 ### Better Friend List
 
-    _IN NEXT Version: Invitation to enable Hotkeys or info about these hotkeys at the Top of the Friend List_
+   * Invitation to enable Hotkeys or info about these hotkeys at the Top of the Friend List
 
-    _These hotkeys allow to get clickable links in a lobby different from the current lobby:_
+   These hotkeys allow to get clickable links in a lobby different from the current lobby:
 
-    _F = Female lobby - G = Mixed lobby - H = Male lobby - J = Asylum_
+    F = Female lobby - G = Mixed lobby - H = Male lobby - J = Asylum
 
-    _You can enable them in in UBC GUI - Hotkeys_
+    You can enable them in in UBC GUI - Hotkeys
 
 ### Better Pandora Prison Game
 
