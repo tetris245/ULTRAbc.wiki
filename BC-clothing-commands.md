@@ -16,7 +16,7 @@ Note: Since version 4.7, the diaper command and the Diaper Wetter script have be
 
   The default message can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
-* **/wrobe** (target) to access the wardrobe of the specified player, even if your bondage or a rule prevents this action. Your own outfits can be used on this player when his permissions allow it, but you can also use the other features of the wardrobe, including the extra features added by ULTRAbc, BCX or FBC.
+* **/wrobe** (target) to access the wardrobe of the specified player, even if your bondage or a rule prevents this action. Your own outfits can be used on this player when his permissions allow it, but you can also use the other features of the wardrobe, including the extra features added by ULTRAbc, BCX or WCE.
 
 ## Outfit command
 
