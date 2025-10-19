@@ -46,7 +46,7 @@ Notes:
 
   _IN NEXT VERSION: allcolor_
 
-  clothes - hint - invisible - itemcolor1 (_removed IN NEXT VERSION) - lock - naked - outfit (all load and save options) -
+  clothes - hint - invisible - itemcolor1 (_removed IN NEXT VERSION_) - lock - naked - outfit (all load and save options) -
 
   pet - pose2 - randomize - restrain - safeworditem - sleep - solidity - spin - totalrelease - 
 
