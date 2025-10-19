@@ -8,7 +8,7 @@ The color code must be in hexadecimal format: #RRGGBB or #RGB
 
 The category is specified by a number: 1 = Items - 2 = Clothes (excluding cosplay) - 3 = Cosplay - 4 = Body - 5 = All categories
 
-This command can be submitted to the Uwall/Ulist limitations
+This command is submitted to the Uwall/Ulist limitations
 
 ## Colorchanger command
 
