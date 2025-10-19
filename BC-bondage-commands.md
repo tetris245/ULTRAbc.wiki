@@ -87,7 +87,9 @@ Notes:
 
 This command allows to add or change a hint for all current locks with password on the specified target.
 
-## Itemcolor1 command (_removed IN NEXT VERSION - see the /allcolor command in [BC visual commands](https://github.com/tetris245/ULTRAbc/wiki/BC-visual-commands)_)
+## Itemcolor1 command 
+
+_removed IN NEXT VERSION - see the /allcolor command in [BC visual commands](https://github.com/tetris245/ULTRAbc/wiki/BC-visual-commands)_
 
 * **/itemcolor1** (colorcode) (target)
 
