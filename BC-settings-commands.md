@@ -65,9 +65,9 @@ Note: there are also background commands that can only be used if you are admini
 
   - Use ! as message to select silent mode (no message) 
 
-## Tips to remove specific toasts
+## Tips to remove specific beep toasts
 
-   To remove all toasts, you have 2 buttons on the Login screen, but it can be a too extreme solution. To remove only spêcific toasts, you need to enter modified functions in the console.
+   To remove all beep toasts, you have a button on the Login screen, but it can be a too extreme solution. To remove only specific beep toasts, you need to enter modified functions in the console.
 
 (Note: I've removed the example to remove toast when entering a room as it has been hotfixed in BC)
     
