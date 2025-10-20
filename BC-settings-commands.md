@@ -49,9 +49,9 @@ Note: there are also background commands that can only be used if you are admini
 
   Available options for commands used
 
-  - on yourself: clothes, invisible, lock, naked, pet, randomize, restrain, solidity, totalrelease, underwear, unlock, untie, visible
+  - on yourself: (_IN NEXT VERSION: allcolor_), clothes, invisible, lock, naked, pet, randomize, restrain, solidity, totalrelease, underwear, unlock, untie, visible
 
-  - on other players: tclothes, tinvisible, tlock, tnaked, tpet, trandomize, trestrain, tsolidity, ttotalrelease, tunderwear, tunlock, tuntie, tvisible
+  - on other players: (_IN NEXT VERSION: tallcolor_), tinvisible, tlock, tnaked, tpet, trandomize, trestrain, tsolidity, ttotalrelease, tunderwear, tunlock, tuntie, tvisible
 
   When writing your message, don't forget that your name or nickname will be added before the message.
 
