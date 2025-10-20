@@ -53,7 +53,7 @@ Several commands can give info about current settings or features:
 
   - dogs for DOGS (https://github.com/FurryZoi/Devious-Obligate-Great-Stuff)
 
-  - ebch for EBCH (https://gitlab.com/e2466/ebch)
+  - ebch for EBCH (https://gitlab.com/zorgjbe/ebch)
 
   - lscg for LSCG (https://github.com/littlesera/LSCG)
 
