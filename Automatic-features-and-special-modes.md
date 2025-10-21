@@ -6,9 +6,7 @@
   
   - addition of AutoJoin feature and "Players in Room" parameters (see UBC GUI - Chat Search page)
 
-  - addition of hotkeys to access Preferences, Extensions and Wardrobe (you need to enable them in UBC GUI - Hotkeys)
-
-  - info about these hotkeys at the bottom of Chat Search
+  - invitation to enable Hotkeys or info about them (fast access Preferences, Extensions and Wardrobe - you need to enable them in UBC GUI - Hotkeys)
 
 ### Better Club Card Game
 
