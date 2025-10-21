@@ -6,7 +6,7 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
 * _IN NEXT VERSION: **/cgame** (zone) to launch a Club Card Game against a specific NPC_
 
-  _Available zones: asylum, cafe, infiltration, introduction, kidnap, larp, lounge, movie, shibari, stable_
+  _Available zones: asylum, cafe, infiltration, introduction, larp, lounge, movie, shibari, stable_
 
   _You need to click on the concerned NPC, then on the appropriate option_
 
