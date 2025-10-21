@@ -4,13 +4,13 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
   If you are a patient, you need to specify a number of minutes for your short-term or long-term stay in the asylum. More than 1 day (1440 minutes) is possible.
 
-* _IN NEXT VERSION: **/cgame** (zone) to launch a Club Card Game against a specific NPC
+* _IN NEXT VERSION: **/cgame** (zone) to launch a Club Card Game against a specific NPC_
 
   _Available zones: asylum, cafe, infiltration, introduction, kidnap, larp, lounge, movie, shibari, stable_
 
   _You need to click on the concerned NPC, then on the appropriate option_
 
-* _IN NEXT VERSION: **/chess** (difficulty) to start the chess game
+* _IN NEXT VERSION: **/chess** (difficulty) to start the chess game_
 
   _You must specify difficulty (1 = easy, 2 = normal, 3 = hard)_
    
