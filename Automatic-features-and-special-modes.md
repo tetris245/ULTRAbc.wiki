@@ -6,7 +6,15 @@
   
   - addition of AutoJoin feature and "Players in Room" parameters (see UBC GUI - Chat Search page)
 
-  - invitation to enable Hotkeys or info about them (fast access Preferences, Extensions and Wardrobe - you need to enable them in UBC GUI - Hotkeys)
+  - invitation to enable Hotkeys or info about them at the botton of Chat Search:
+    
+    Left Alt = fast access to Preferences
+
+    Left Arrow = fast access to Wardrobe
+   
+    Right Arrow = fast access to Extensions 
+
+    You can enable them in in UBC GUI - Hotkeys
 
 ### Better Club Card Game
 
