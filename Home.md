@@ -44,9 +44,7 @@ Notes:
 
 * If the target has enabled the Uwall protection and does not have added you to his/her Ulist, the following commands will not be executed and you will be informed about that: 
 
-  _IN NEXT VERSION: allcolor_
-
-  clothes - hint - invisible - itemcolor1 (_removed IN NEXT VERSION_) - lock - naked - outfit (all load and save options) -
+  allcolor - clothes - hint - invisible - lock - naked - outfit (all load and save options) -
 
   pet - pose2 - randomize - restrain - safeworditem - sleep - solidity - spin - totalrelease - 
 
