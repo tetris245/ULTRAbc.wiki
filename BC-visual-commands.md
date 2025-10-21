@@ -1,6 +1,6 @@
  Several commands are related to visual aspects of the game. There are also other options in the GUI.
 
-## Allcolor command (_IN NEXT VERSION_)
+## Allcolor command 
 
 * **/allcolor** (colorcode) (category) (target) to changs color on current elements in specified category
 
