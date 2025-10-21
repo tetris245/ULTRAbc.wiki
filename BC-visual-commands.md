@@ -24,9 +24,7 @@ This command is submitted to the Uwall/Ulist limitations
 
 ## Item commands
 
-* **/itemcolor1** (colorcode) (target) to change the color of all current bindings. The color code must be in the format #000000. _removed IN NEXT VERSION_
-
-* **/itemcolor2** (colorcode) to change the global item color for the worn item in a slot selected by mouse click. _renamed /itemcolor IN NEXT VERSION_
+* **/itemcolor** (colorcode) to change the global item color for the worn item in a slot selected by mouse click. 
   
   The color code must be in the format #000000 and you have 5 seconds to click on yourself and select a slot with a worn item.
 
