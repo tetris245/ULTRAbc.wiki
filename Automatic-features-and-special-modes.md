@@ -115,9 +115,11 @@
 
    This mode 
    - prevents to use the message command (see [BC setings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands))
-   - has as main effect that these commands will not display a message in chat rooms: clothes, invisible, lock, naked, pet, randomize, restrain, solidity, totalrelease, underwear, unlock, untie, visible
+   - has as main effect that these commands will not display a message in chat rooms: allcolor, clothes, invisible, lock, naked, pet, randomize, restrain, solidity, totalrelease, underwear, unlock, untie, visible
 
    To go back to default messages and have access again to the message command, you will need to disable this mode.
+
+   _IN NEXT VERSION: You can also extend this silent mode to the BC safeword!_
  
 ### Unrestrict Soft mode
 
