@@ -3,18 +3,20 @@
 ### Better Chat Search
 
 **Auto Better Chat Search** by 
+
+  - addition of buttons for direct access to the lobbies you can join according your gender and your setting about Asylum limitations
+
+  - similar addition in the Chat Search menu
   
   - addition of AutoJoin feature and "Players in Room" parameters (see UBC GUI - Chat Search page)
 
-  - invitation to enable Hotkeys or info about them at the botton of Chat Search:
+  - possibility to enable Hotkeys in UBC GUI - Hotkeys,  with info about them at the botton of Chat Search:
     
     Left Alt = fast access to Preferences
 
     Left Arrow = fast access to Wardrobe
    
     Right Arrow = fast access to Extensions 
-
-    You can enable them in in UBC GUI - Hotkeys
 
 ### Better Club Card Game
 
@@ -103,7 +105,11 @@
 
    boost, leave (BCAR), quit, safeworditem, safewordspecific (BCAR), slowleave, solidity (if value < 20), totalrelease, unlock, untie. 
 
-   If you are in unrestrict total mode when selecting this option, an automatic relog will disable the special goddess mode.
+  _IN NEXT VERSION: This mode is automatically forced when you have devious locks on you (even if these locks don't forbid some commands)_
+
+  _It is impossible to disable this mode when you are bound or forced to stay in this mode by devious locks_
+
+  If you are in unrestrict total mode when this option is selected or forced, the special goddess mode will automatically be disabled.
 
 ### No-Whisper mode
 
