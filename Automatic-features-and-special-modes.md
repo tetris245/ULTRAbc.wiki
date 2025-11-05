@@ -105,9 +105,11 @@
 
    boost, leave (BCAR), quit, safeworditem, safewordspecific (BCAR), slowleave, solidity (if value < 20), totalrelease, unlock, untie. 
 
-  _IN NEXT VERSION: This mode is automatically forced when you have devious locks on you (even if these locks don't forbid some commands)_
+  This mode is automatically forced when you have devious locks on you (even if these locks don't forbid some commands)
 
-  _It is impossible to disable this mode when you are bound or forced to stay in this mode by devious locks_
+  _IN NEXT VERSION: You will be able to enable this feature when the no-escape mode is disabled. The forced no-escape mode will automatically work only when you have enabled the automatism._
+
+  It is impossible to disable this mode when you are bound or forced to stay in this mode by devious locks
 
   If you are in unrestrict total mode when this option is selected or forced, the special goddess mode will automatically be disabled.
 
