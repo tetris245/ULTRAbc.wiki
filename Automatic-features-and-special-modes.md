@@ -8,11 +8,11 @@
 
   - similar addition in the Chat Search menu
 
-  - _IN NEXT VERSION: addition of buttons for direct access to rooms with a specific type or mini-game_
+  - addition of buttons for direct access to rooms with a specific type or mini-game
   
   - addition of AutoJoin feature and "Players in Room" parameters (see UBC GUI - Chat Search page)
 
-  - possibility to enable Hotkeys in UBC GUI - Hotkeys,  with info about them at the botton of Chat Search (_this info will be removed in next version_):
+  - possibility to enable Hotkeys in UBC GUI - Hotkeys:
     
     Left Alt = fast access to Preferences
 
@@ -107,9 +107,11 @@
 
    boost, leave (BCAR), quit, safeworditem, safewordspecific (BCAR), slowleave, solidity (if value < 20), totalrelease, unlock, untie. 
 
-  This mode is automatically forced when you have devious locks on you (even if these locks don't forbid some commands)
+   This mode can be 
 
-  _IN NEXT VERSION: You will be able to enable this feature when the no-escape mode is disabled. The forced no-escape mode will automatically work only when you have enabled the feature._
+   - enabled manually
+
+   - automatically forced when you have devious locks on you (even if these locks don't forbid some commands); however, this mechanism requires that you have enabled it before while not enabling manually the no-escape mode
 
   It is impossible to disable this mode when you are bound or forced to stay in this mode by devious locks
 
