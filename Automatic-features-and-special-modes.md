@@ -109,7 +109,7 @@
 
   This mode is automatically forced when you have devious locks on you (even if these locks don't forbid some commands)
 
-  _IN NEXT VERSION: You will be able to enable this feature when the no-escape mode is disabled. The forced no-escape mode will automatically work only when you have enabled the automatism._
+  _IN NEXT VERSION: You will be able to enable this feature when the no-escape mode is disabled. The forced no-escape mode will automatically work only when you have enabled the feature._
 
   It is impossible to disable this mode when you are bound or forced to stay in this mode by devious locks
 
