@@ -127,7 +127,7 @@
 
    To go back to default messages and have access again to the message command, you will need to disable this mode.
 
-   _IN NEXT VERSION: You can also extend this silent mode to the BC safeword!_
+   You can also extend this silent mode to the BC safeword!
  
 ### Unrestrict Soft mode
 
