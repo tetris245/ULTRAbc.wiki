@@ -7,10 +7,12 @@
   - addition of buttons for direct access to the lobbies you can join according your gender and your setting about Asylum limitations
 
   - similar addition in the Chat Search menu
+
+  - _IN NEXT VERSION: addition of buttons for direct access to rooms with a specific type or mini-game_
   
   - addition of AutoJoin feature and "Players in Room" parameters (see UBC GUI - Chat Search page)
 
-  - possibility to enable Hotkeys in UBC GUI - Hotkeys,  with info about them at the botton of Chat Search:
+  - possibility to enable Hotkeys in UBC GUI - Hotkeys,  with info about them at the botton of Chat Search (_this info will be removed in next version):
     
     Left Alt = fast access to Preferences
 
