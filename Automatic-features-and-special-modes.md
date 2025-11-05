@@ -12,7 +12,7 @@
   
   - addition of AutoJoin feature and "Players in Room" parameters (see UBC GUI - Chat Search page)
 
-  - possibility to enable Hotkeys in UBC GUI - Hotkeys,  with info about them at the botton of Chat Search (_this info will be removed in next version):
+  - possibility to enable Hotkeys in UBC GUI - Hotkeys,  with info about them at the botton of Chat Search (_this info will be removed in next version_):
     
     Left Alt = fast access to Preferences
 
