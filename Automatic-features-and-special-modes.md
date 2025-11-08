@@ -20,7 +20,7 @@
    
     Right Arrow = fast access to Extensions 
 
-    Note: If you get some issues in rooms when clicking on the below part of the screen, it's recommended to remove the bottom bar in Chat Search (there's a setting for that in GUI - Visua). In this case, it's recommended to enable the hotkeys for fast access to wardrobe, preferences and extensions screens. The other missing options are available in the Chat Search menu.
+    Note: **If you get some issues in rooms when clicking on the below part of the screen, it's recommended to remove the bottom bar in Chat Search (there's a setting for that in GUI - Visual).** In this case, it's recommended to enable the hotkeys for fast access to wardrobe, preferences and extensions screens. The other missing options are available in the Chat Search menu.
 
 ### Better Club Card Game
 
