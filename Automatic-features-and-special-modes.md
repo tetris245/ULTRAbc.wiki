@@ -97,7 +97,7 @@
    
 ### No Beep Toast mode 
 
-   This mode disables all beep toast messages, no matter their origin (message created by BC or any mod you use). It disables also all the Audio notifications, even if they are enabled in the BC Notifications settings.
+   This mode disables most beep toast messages, no matter their origin (message created by BC or any mod you use). It disables also all the Audio notifications, even if they are enabled in the BC Notifications settings.
 
    To enable this mode, you just need to click a specific button on the Login screen, before login.
 
@@ -117,7 +117,7 @@
 
    - automatically forced when you have devious locks on you (even if these locks don't forbid some commands); however, this mechanism requires that you have enabled it before while not enabling manually the no-escape mode
 
-  It is impossible to disable this mode when you are bound or forced to stay in this mode by devious locks
+  It is impossible to disable this mode when you are bound or forced to stay in this mode by devious locks.
 
   If you are in unrestrict total mode when this option is selected or forced, the special goddess mode will automatically be disabled.
 
