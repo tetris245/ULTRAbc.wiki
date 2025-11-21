@@ -8,7 +8,7 @@ Since version 4.0, ULTRAbc comes with a GUI with many settings.
 
 This GUI is based on the BCTweaks GUI and is under GPLv3 license (thanks to agicitag for this powerful code!).
 
-It comes with the following options: Buttons, Chat Search, Cheats, Hotkeys, Maps, Misc, Moaner, Special Modes, Talking, Visual.
+It comes with the following options: Buttons, Chat Search (_will be removed in next version_), Cheats, Hotkeys, Maps, Misc, Moaner, Special Modes, Talking, Visual.
 
 Each option has its own page with several settings. You can get more info about a setting by clicking on it.
 
