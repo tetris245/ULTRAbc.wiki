@@ -10,9 +10,9 @@
 
   - addition of buttons for direct access to rooms with a specific type or mini-game
 
-  - addition of AutoJoin feature
+  - addition of the AutoJoin feature in the Chat Search menu
 
-  - addition of the "First rooms with friends" and "Players in Room" parameters
+  - addition of the "First rooms with friends" and "Players in Room" parameters in the Chat Search menu
 
   - possibility to enable Hotkeys in UBC GUI - Hotkeys:
     
