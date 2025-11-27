@@ -12,7 +12,7 @@
 
   - addition of AutoJoin feature
 
-  - _IN NEXT VERSION: addition of the "First rooms with friends" and "Players in Room" parameters_
+  - addition of the "First rooms with friends" and "Players in Room" parameters
 
   - possibility to enable Hotkeys in UBC GUI - Hotkeys:
     
