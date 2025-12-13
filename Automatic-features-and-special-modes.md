@@ -22,7 +22,7 @@
    
     Right Arrow = fast access to Extensions 
 
-    Note: it's possible to remove the bottom bar in Chat Search (there's a setting for that in GUI - Visual). In this case, it's recommended to enable the hotkeys for fast access to wardrobe, preferences and extensions screens. The other missing options are available in the Chat Search menu.
+    Note: it's possible to remove the bottom bar in Chat Search (there's a setting for that in GUI - Visual). In this case, it's recommended to enable the hotkeys in GUI - Hotkeys. The other missing options are available in the Chat Search menu.
 
 ### Better Club Card Game
 
