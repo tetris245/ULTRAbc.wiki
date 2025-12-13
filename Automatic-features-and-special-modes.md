@@ -123,6 +123,8 @@ _IN NEXT VERSION: * **Auto Extra Buttons in Timer Cell** to change background_
 
   If you are in unrestrict total mode when this option is selected or forced, the special goddess mode will automatically be disabled.
 
+  Also note that this mode will remain enabled when devious locks have been removed: you need to disable it manually.
+
 ### No-Whisper mode
 
    When enabled, you can't use normal whispers. Only OOC and emote whispers are possible. 
