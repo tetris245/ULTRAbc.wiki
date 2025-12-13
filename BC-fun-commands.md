@@ -6,6 +6,8 @@ Several commands are related to fun, pain and pleasure:
 
 * **/cum** to have directly an orgasm, even if you are in edge or deny mode.
 
+_IN NEXT VERSION * **/horny** (level) to set your arousal level (between 0 and 100), this in all cases, even with a fixed meter, or without a meter, or when the sexual activities are disabled!_
+
 * **/invisible** to become completely invisible
 
   The extra slots added by Echo's items/clothes mod are also supported
