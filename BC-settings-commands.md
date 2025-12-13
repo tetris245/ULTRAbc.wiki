@@ -15,11 +15,7 @@ Note: there are also background commands that can only be used if you are admini
 
     0 = Character Info - 1 = Chat Search - 2 = Club Card Game - 3 = Friend List - 4 = Main Hall - 5 = Private Room (SP) - 6 = Timer Cell - 7 = Wardrobe - 8 = Creation of New Room (default)
  
-  - a number between -1 and a maximum that can vary:
- 
-    Without BCX: 0 to 209 for official BC backgrounds, 210 to 292 are added if you use the **/bg1** command.
-
-    With BCX: 0 to 209 for official BC backgrounds, 210 to 297 are added by BCX, 298 to 371 are added if you use the **/bg1** command (some backgrounds have two numbers).
+  - a number between -1 and a maximum that can vary according you use BCX and/or the **/bg1** command.
  
     Use -1 to go back to the default background.
 
