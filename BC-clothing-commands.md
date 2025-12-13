@@ -18,7 +18,7 @@ Note: Since version 4.7, the diaper command and the Diaper Wetter script have be
 
 * **/wrobe** (target) to fully access the wardrobe of the specified player, even if your bondage or a rule prevents this action. It includes cosplay and body.
 
-Your own outfits can be used on this player, but you can also use the other features of the wardrobe, including the extra features added by UBC and other mods.
+  Your own outfits can be used on this player, but you can also use the other features of the wardrobe, including the extra features added by UBC and other mods.
 
 ## Outfit command
 
