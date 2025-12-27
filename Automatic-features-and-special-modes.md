@@ -81,9 +81,9 @@
 
 * **Auto Extra Buttons in Main Hall** to change background and directly access the Preferences screen, the Extensions screen, the changelog and wiki on github 
 
-* **Auto Extra Buttons in Private Room (SP)** to change background of Friend List - More options are available with the **/bg4** command: see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands) 
+* **Auto Extra Button in Private Room (SP)** to change background of Friend List - More options are available with the **/bg4** command: see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands) 
 
-_IN NEXT VERSION: * **Auto Extra Buttons in Timer Cell** to change background_ 
+* **Auto Extra Buttons in Timer Cell** to change background
 
 * **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
 
