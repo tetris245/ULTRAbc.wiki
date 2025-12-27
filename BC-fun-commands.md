@@ -6,7 +6,7 @@ Several commands are related to fun, pain and pleasure:
 
 * **/cum** to have directly an orgasm, even if you are in edge or deny mode.
 
-_IN NEXT VERSION * **/horny** (level) to set your arousal level (between 0 and 100), this in all cases, even with a locked meter, or without a meter, or when the sexual activities are disabled!_
+* **/horny** (level) to set your arousal level (between 0 and 100), this in all cases, even with a locked meter, or without a meter, or when the sexual activities are disabled!
 
 * **/invisible** to become completely invisible
 
