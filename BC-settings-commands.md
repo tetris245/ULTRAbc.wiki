@@ -14,6 +14,8 @@ Note: there are also background commands that can only be used if you are admini
   - a number for the concerned screen: 
 
     0 = Character Info - 1 = Chat Search - 2 = Club Card Game - 3 = Friend List - 4 = Main Hall - 5 = Private Room (SP) - 6 = Timer Cell - 7 = Wardrobe - 8 = Creation of New Room (default)
+
+    Note: Changing background on Character Info screen will also change the background on all BCX screens
  
   - a number between -1 and a maximum that can vary according you use BCX and/or the **/bg1** command.
  
