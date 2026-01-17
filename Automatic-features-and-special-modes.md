@@ -79,9 +79,9 @@
 
   This feature also supports attempt emotes in whispers when using *. If you want to switch to normal attempt emotes while being in whisper mode, use the /attempt BC command.) 
 
-_IN NEXT VERSION: * **Auto Extra Buttons in Character Info** to change background (will also be applied to all BCX screens)_
+* **Auto Extra Buttons in Character Info** to change background (will also be applied to all BCX screens)
 
-_In addition: You can extend the selected background to the following screens: Title, Profile, Preferences (also from most add-ons other than BCX) by checking a setting in GUI-Visual_
+  In addition: You can extend the selected background to the following screens: Title, Profile, Preferences (also from most add-ons other than BCX) by checking a setting in GUI-Visual
 
 * **Auto Extra Buttons in Main Hall** to change background and directly access the Preferences screen, the Extensions screen, the changelog and wiki on github 
 
