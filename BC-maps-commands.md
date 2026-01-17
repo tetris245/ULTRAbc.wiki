@@ -8,7 +8,7 @@ Besides the commands mentioned here, you will find many options related to the m
 
   Note: No visible effect if you have enabled full vision and hearing in mapped rooms
 
-_IN NEXT VERSION: * **/mapforce** to force map access in current normal room (only for yourself)_
+* **/mapforce** to force map access in current normal room (only for yourself)
 
 * **/mapkeys** (keynumber) (action) to find or lose all keys or a specific key in current map room
 
