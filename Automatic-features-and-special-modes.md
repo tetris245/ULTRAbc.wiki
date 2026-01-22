@@ -89,7 +89,11 @@
 
 * **Auto Extra Buttons in Timer Cell** to change background
 
-* **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
+* **Auto Extra Buttons In Wardrobe**: 
+  
+  - _IN NEXT VERSION: Background buttons_
+
+  - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
 
 * **Auto RANDOM Buttons** to randomly change background in Chat Room creation screen and Online settings (default room background)
 
