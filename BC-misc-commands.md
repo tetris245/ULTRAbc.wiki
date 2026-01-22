@@ -41,30 +41,6 @@ Several commands can give info about current settings or features:
 
   Note: If you are in a hybrid or map room, it's better to use the **/maproom** command - see [BC maps commands](https://github.com/tetris245/ULTRAbc/wiki/BC-maps-commands)
 
-* **/xstatus** (add-on) to display current status of main settings for a specific add-on
-
-  Available options:
-
-  - bcar for BCAR (https://github.com/DrBranestawm/BCAR)
-
-  - bcr for Chinese BC Responsive (https://dynilath.gitlab.io/SaotomeToyStore/en/Plugins/Responsive)
-
-  - bctw for BCTweaks (https://github.com/agicitag/BCTweaks)
-
-  - dogs for DOGS (https://github.com/FurryZoi/Devious-Obligate-Great-Stuff)
-
-  - ebch for EBCH (https://gitlab.com/zorgjbe/ebch)
-
-  - lscg for LSCG (https://github.com/littlesera/LSCG)
-
-  - mbs for MBS (https://github.com/bananarama92/MBS)
-
-  - rsp for Responsive (https://github.com/dDeepLb/BC-Responsive)
-
-  - thm for Themed-BC (https://github.com/dDeepLb/Themed-BC)
-
-  - wce for WCE (https://github.com/KittenApps/WCE)
-
 ## Login commands
 
 These commands are related to log in/out:
