@@ -50,7 +50,7 @@ Several commands allow to increase your stats in the game, the changes can be ch
 
   _IN NEXT VERSION:_
 
-  _ It detects if you are a dominant or submissive and will put this reputation at the maximum (if this reputation is still equal to 0, UBC will choose Dominant)_
+  _It detects if you are a dominant or submissive and will put this reputation at the maximum (if this reputation is still equal to 0, UBC will choose Dominant)_
 
   _It detects if you are a nurse or patient and will put this reputation at the maximum (if this reputation is still equal to 0, UBC will choose Nurse)_
 
