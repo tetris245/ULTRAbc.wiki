@@ -48,15 +48,21 @@ Several commands allow to increase your stats in the game, the changes can be ch
 
 * **/maxstatistics** to get max statistics, especially for your skills and reputation.
 
-  However, some things need to be changed manually - see the roles commands
+  _IN NEXT VERSION:_
 
-* **/reputation** (reputation) (level) to change the level of a specified reputation
+  _ It detects if you are a dominant or submissive and will put this reputation at the maximum (if this reputation is still equal to 0, UBC will choose Dominant)_
+
+  _It detects if you are a nurse or patient and will put this reputation at the maximum (if this reputation is still equal to 0, UBC will choose Nurse)_
+
+  _It detects your Magic House and will put this reputation at the maximum (if this reputation is still equal to 0, UBC will choose House Amplector)_
+
+* **/reputation** (reputation) (level) to change the level of a specified reputation _Removed IN NEXT VERSION_
 
   Available reputations: abdl, amplector, corporis, dominant, gambling, gaming, kidnap, larp, maid, maiestas, nurse, patient, submissive, vincula.
 
   Level must be between 0 and 100.
 
-* **/skill** (skill) (level) to change the level of a specified skill
+* **/skill** (skill) (level) to change the level of a specified skill _Removed IN NEXT VERSION_
 
   Available skills: bondage, dressage, evasion, infiltration, lockpicking, selfbondage, willpower.
 
