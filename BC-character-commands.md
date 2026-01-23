@@ -17,6 +17,18 @@
 
    A warning is included, you need to confirm with /resetinventory yes
 
+## Maxstatistics commands
+
+* **/maxstatistics** to get max statistics, especially for your skills and reputation.
+
+  It detects if you are a dominant or submissive and will put this reputation at the maximum (if this reputation is still equal to 0, UBC will choose Dominant)
+
+  It detects if you are a nurse or patient and will put this reputation at the maximum (if this reputation is still equal to 0, UBC will choose Nurse)
+
+  It detects your Magic House and will put this reputation at the maximum (if this reputation is still equal to 0, UBC will choose House Amplector)
+
+Tip: See also the GUI - Reputation and Skills pages 
+
 ## Role commands
 
 Two commands are related to the roles you want to play or quit in the Bondage Club, the changes can be checked in your profile:
@@ -41,32 +53,6 @@ Two commands are related to the roles you want to play or quit in the Bondage Cl
   - sorority or maid to cease being maid or headmaid
 
   When using the ggts option, you will enter the asylum (with a nurse welcoming you), but without any 'forced GGTS time'. Click on the dialogs with the nurse until you can access the Exit button, then leave the Asylum.
-
-## Stats commands
-
-Several commands allow to increase your stats in the game, the changes can be checked in your profile:
-
-* **/maxstatistics** to get max statistics, especially for your skills and reputation.
-
-  _IN NEXT VERSION:_
-
-  _It detects if you are a dominant or submissive and will put this reputation at the maximum (if this reputation is still equal to 0, UBC will choose Dominant)_
-
-  _It detects if you are a nurse or patient and will put this reputation at the maximum (if this reputation is still equal to 0, UBC will choose Nurse)_
-
-  _It detects your Magic House and will put this reputation at the maximum (if this reputation is still equal to 0, UBC will choose House Amplector)_
-
-* **/reputation** (reputation) (level) to change the level of a specified reputation _Removed IN NEXT VERSION_
-
-  Available reputations: abdl, amplector, corporis, dominant, gambling, gaming, kidnap, larp, maid, maiestas, nurse, patient, submissive, vincula.
-
-  Level must be between 0 and 100.
-
-* **/skill** (skill) (level) to change the level of a specified skill _Removed IN NEXT VERSION_
-
-  Available skills: bondage, dressage, evasion, infiltration, lockpicking, selfbondage, willpower.
-
-  Level must be between 0 and 10.
 
 ## Title commands
 
