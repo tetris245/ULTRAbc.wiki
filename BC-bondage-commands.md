@@ -43,6 +43,10 @@ Several commands are related to bondage:
 
    Note: modes a and r disable the roleplay option
 
+* **/weaken** to weaken all your skills during one hour
+
+  The effect is similar to a specific maid quarters item and can be checked in your profile.
+
 You can also use
 - the several options of the /outfit command, which always include the restraints - see [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)
 - the extra buttons in wardrobe and the /lock command (see below)
