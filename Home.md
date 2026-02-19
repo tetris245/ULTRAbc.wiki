@@ -1,6 +1,6 @@
 Welcome to the ULTRAbc wiki!
 
-For any inquiries, join https://discord.gg/JUvYfSpCmN
+For any inquiries, join https://steamcommunity.com/groups/ULTRAbc
 
 ## Graphical user interface (GUI)
 
