@@ -56,28 +56,74 @@ Two commands are related to the roles you want to play or quit in the Bondage Cl
 
 ## Title commands
 
-* **/title1**  to choose a new title (from A to K) without using the title menu. The change can be checked in your profile.
+* **/ctitle** (custom title) to creates a custom title, that does not require to satisfy some conditions
+
+  It can be an original title or an existing official title, for which you don't satisfy some conditions.
+
+  Maximum 25 characters (spaces included)!
+
+  It will work only between UBC users who have selected the Only Days option for the Character Info screen.
+
+  This title will not be displayed on the Titles screen.
+
+  Use None as title to go back to a profile without custom title ((无 in Chinese version)
+
+* **/title1**  to choose a new title (from A to D) without using the title menu. The change can be checked in your profile.
 
   This command also changes required parameters to get the specified title
+ 
+  Available titles:
+   - admiral, agent, alien, angel, archbishop, archjudge
+
+   - baby, bishop, bondagebaby, bondagemaid, brat, bunny
+
+   - captain, champion, clubslave, coldbloodhorse
+
+   - collegestudent, concubus, demon, diaperlover
+
+   - doctor, doll, dragon, drone, drow, duchess, duke 
+
+* **/title2**  to choose a new title (from E to K) without using the title menu. The change can be checked in your profile.
+
+  This command also changes required parameters to get the specified title
+ 
+  Available titles:
+   - elf, escapedpatient, farmhorse, femboy, flyingpegasus
+
+   - foal, foxy, freeuse, god, goddess, goodboy, goodgirl
+
+   - goodone, goodslave, goodslaveboy, goodslavegirl
+
+   - headmaid, hotbloodhorse, houdini, incubus
+
+   -,infiltrator, judge, kidnapper, king, kitten
+
+* **/title3**  to choose a new title (from L to Q) without using the title menu. The change can be checked in your profile.
+
+  This command also changes required parameters to get the specified title.
 
   Available titles:
-   - admiral, agent, alien, angel, baby, bondagebaby, bondagemaid, brat, bunny, captain, clubslave
+   - ladyluck, liege, littleone, lordfortune, magician, magus
 
-   - coldbloodhorse, collegestudent, concubus, demon, diaperlover, doctor, doll, drone, duchess, duke, escapedpatient
+   - maid, majesticalicorn, majesty, master, masterkidnapper
 
-   - farmhorse, femboy, flyingpegasus, foal, foxy, goodboy, goodone, goodgirl, goodslave, goodslaveboy
+   - matron, missy, mistree, mistress, mole, nawashi, nurse
 
-   - goodslavegirl, headmaid, hotbloodhorse, houdini, incubus, infiltrator, kidnapper, kitten
+    - operative, oracle, patient, patriarch, patron
 
-* **/title2**  to choose a new title (from L to Z) without using the title menu. The change can be checked in your profile.
+    - permanentpatient, pet, pixie, primaris, prince, princess
 
-  This command also changes required parameters to get the specified title._
+    - puppy, queen 
+
+* **/title4**  to choose a new title (from R to Z) without using the title menu. The change can be checked in your profile.
+
+  This command also changes required parameters to get the specified title.
 
   Available titles:
-   - ladyluck, liege, littleone, lordfortune, magician, magus, maid, majesticalicorn, majesty, master, masterkidnapper
+   - sage, shiningunicorn, sissy, sorcerer
 
-   - missy, mistree, mistress, mole, nawashi, nurse, operative, oracle, patient, patron, permanentpatient, pet
+   - succubus, superhero, superheroine, superspy, switch
 
-   - prince, princess, puppy, sage, shiningunicorn, sissy, sorcerer, succubus, superhero, superheroine
+   - thing, tomboy, turtle, vampire, warlock
 
-   - superspy, switch, tomboy, warlock, warmbloodhorse, wildmustang, witch, wizard
+   - warmbloodhorse, wildmustang, witch, wizard
