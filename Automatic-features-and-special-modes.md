@@ -55,7 +55,9 @@
 
    F = Female lobby - G = Mixed lobby - H = Male lobby - J = Asylum
 
-   You can enable them in in UBC GUI - Hotkeys
+   Another series of hotkeys are related to background: D = Default background - R = Random background - S = Select Background
+
+   You can enable all these hotkeys in in UBC GUI - Hotkeys
 
 ### Better Pandora Prison Game
 
@@ -85,7 +87,7 @@
 
 * **Auto Extra Buttons in Main Hall** to change background and directly access the Preferences screen, the Extensions screen, the changelog and wiki on github 
 
-* **Auto Extra Button in Private Room (SP)** to change background of Friend List - More options are available with the **/bg4** command: see [BC settings commands](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands) 
+* **Auto Extra Buttons in Private Room (SP)** to change randomly the background or go back to the default background
 
 * **Auto Extra Buttons in Timer Cell** to change background
 
