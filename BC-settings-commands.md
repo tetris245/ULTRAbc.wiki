@@ -65,10 +65,8 @@ Note: there are also background commands that can only be used if you are admini
 
 ## Tips to remove specific beep toasts
 
-   To remove all beep toasts, you have a button on the Login screen, but it can be a too extreme solution. To remove only specific beep toasts, you need to enter modified functions in the console.
-
-(Note: I've removed the example to remove toast when entering a room as it has been hotfixed in BC)
-    
+   To remove only specific beep toasts, you need to enter modified functions in the console.
+ 
    **Example** - to remove beep toasts if you are not in a chat room or if a mini-game is active in the room where you are, enter this modified function in console:
 
 ```javascript
