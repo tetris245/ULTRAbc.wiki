@@ -87,6 +87,10 @@
 
 * **Auto Extra Buttons in Main Hall** to change background and directly access the Preferences screen, the Extensions screen, the changelog and wiki on github 
 
+* **Auto Extra Buttons on Login Screen** to load BC + UBC in a specific language (you can also use the standard Login button to load UBC without UBC)
+
+  Note: To remove toasts that don't interest you, you will find examples in the Settings page - see [here](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
+
 * **Auto Extra Buttons in Private Room (SP)** to change randomly the background or go back to the default background
 
 * **Auto Extra Buttons in Timer Cell** to change background
@@ -101,21 +105,9 @@
 
 ## Special modes
 
-   A No Beep Toast mode can be enabled on Login screen. 
-
    Several special modes are available in the GUI - Special Modes
 
    Check also GUI - Talking for the No-Whisper mode
-   
-### No Beep Toast mode 
-
-   This mode disables most beep toast messages, no matter their origin (message created by BC or any mod you use). It disables also all the Audio notifications, even if they are enabled in the BC Notifications settings.
-
-   To enable this mode, you just need to click a specific button on the Login screen, before login.
-
-   To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again).
-
-   Note: To remove only toasts that don't interest you, you will find examples in the Settings page - see [here](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
 
 ### No-Escape mode
    
