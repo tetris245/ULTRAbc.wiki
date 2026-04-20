@@ -7,7 +7,7 @@ Since version 4.0, most settings are available in the GUI and the old commands h
 ## Background commands
 Note: there are also background commands that can only be used if you are administrator of a chat room - see [BC admin commands](https://github.com/tetris245/ULTRAbc/wiki/BC-admin-commands), especially the **/bg1** command
 
-* **/bg4** (screen) (background) to select a standard background for several BC screens.
+* **/bg4** (screen) (background) to select a standard background for several BC screens. _Will be removed in next version_
 
   The bg4 command must be followed by two numbers:
  
