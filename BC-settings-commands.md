@@ -7,22 +7,6 @@ Since version 4.0, most settings are available in the GUI and the old commands h
 ## Background commands
 Note: there are also background commands that can only be used if you are administrator of a chat room - see [BC admin commands](https://github.com/tetris245/ULTRAbc/wiki/BC-admin-commands), especially the **/bg1** command
 
-* **/bg4** (screen) (background) to select a standard background for several BC screens. _Will be removed in next version_
-
-  The bg4 command must be followed by two numbers:
- 
-  - a number for the concerned screen: 
-
-    0 = Character Info - 1 = Chat Search - 2 = Club Card Game - 3 = Friend List - 4 = Main Hall - 5 = Private Room (SP) - 6 = Timer Cell - 7 = Wardrobe - 8 = Creation of New Room (default)
-
-    Note: Changing background on Character Info screen will also change the background on all BCX screens
- 
-  - a number between -1 and a maximum that can vary according you use BCX and/or the **/bg1** command.
- 
-    Use -1 to go back to the default background.
-
-    To know which number corresponds to a background that you like, use the **/bglist** command
-
 * **/bglist** to display the list of all available standard backgrounds
   
 * **/bgshow1** (bgnumber) to display locally clickable link to a specific standard background and embedded picture
