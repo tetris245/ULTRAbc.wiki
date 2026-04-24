@@ -117,4 +117,3 @@ If you use the WCE /versions command:
 * If you see only ULTRAbc-manager, it means that UBC is not currently used by the player (who uses FUSAM)
 * If you see only ULTRAbc, it means that UBC does not has been loaded via FUSAM
 * If you see both ULTRAbc-manager and ULTRAbc, it means that UBC has been loaded via FUSAM
-* 
