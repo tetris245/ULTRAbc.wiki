@@ -61,7 +61,7 @@
 
    Another series of hotkeys are related to background: D = Default background - R = Random background - S = Select Background
 
-   You can enable all these hotkeys in in UBC GUI - Hotkeys
+   You can enable all these hotkeys in UBC GUI - Hotkeys
 
 ### Better Pandora Prison Game
 
