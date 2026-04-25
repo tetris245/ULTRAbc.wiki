@@ -95,7 +95,7 @@
 
   Notes: 
 
-  - You can bypass this step, by using the TamperMonkey way or the bookmark way (and disable UBC in FUSAM)
+  - You can bypass this step, by using especially the TamperMonkey way or the bookmark way (and disable UBC in FUSAM) -  More info and all the links here: https://github.com/tetris245/ULTRAbc/blob/main/README.md
 
   - The NO BEEP TOAST button has been removed - To hide beep toasts that don't interest you, you can find an example in the Settings page - see [here](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
 
@@ -109,7 +109,11 @@
 
   - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
 
-* **Auto RANDOM Buttons** to randomly change background in Chat Room creation screen and Online settings (default room background)
+* **Auto RANDOM Buttons** to 
+
+  - randomly change background in Chat Room creation screen and Online settings (default room background)
+
+  - go back to "Cosy Chalet" as default background when creating a new room in Online Settings
 
 ## Special modes
 
