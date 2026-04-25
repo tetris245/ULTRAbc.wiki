@@ -17,6 +17,22 @@
 
    A warning is included, you need to confirm with /resetinventory yes
 
+## Name commands
+
+* **/cname** (custom name) to create a custom title, that does not require to satisfy some conditions
+
+  You can use numbers and more letters than with the official name.
+
+  Maximum 20 characters (spaces included)!
+
+  It will work only between UBC users.
+
+  Use None as name to go back to a profile without custom name ((无 in Chinese version)
+
+* **/resetnickname** to erase your nickname.
+
+   A warning is included, you need to confirm with /resetnickname yes
+
 ## Maxstatistics commands
 
 * **/maxstatistics** to get max statistics, especially for your skills and reputation.
@@ -56,13 +72,13 @@ Two commands are related to the roles you want to play or quit in the Bondage Cl
 
 ## Title commands
 
-* **/ctitle** (custom title) to creates a custom title, that does not require to satisfy some conditions
+* **/ctitle** (custom title) to create a custom title, that does not require to satisfy some conditions
 
-  It can be an original title or an existing official title, for which you don't satisfy some conditions.
+  It can be an original title or an existing official title.
 
   Maximum 25 characters (spaces included)!
 
-  It will work only between UBC users who have selected the Only Days option for the Character Info screen.
+  It will work only between UBC users.
 
   This title will not be displayed on the Titles screen.
 
