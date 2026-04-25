@@ -45,7 +45,11 @@
 
    * Automatic application of the selected background on the intro screen of the Club Card Game editor
     
-   In addition, you can find a setting in GUI - Cheats to add/remove the extra cards to/from the cards that you own
+   In addition, you can find 
+
+   * a setting in GUI - Cheats to add/remove the extra cards to/from the cards that you own
+
+   * buttons in Club Card Builder to randomly change background and go back to default background
 
 ### Better Friend List
 
