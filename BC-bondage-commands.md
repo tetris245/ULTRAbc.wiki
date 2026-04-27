@@ -106,7 +106,7 @@ If you don't specify the lock type or enter a wrong value, the command will use 
 * **/lock** (target) (locktype) for these 13 locks:
 
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner
-  - 17 Best Friend* - 19 Family - 20 Lewd Crest** - 21 Devious*** (when enabled) - _IN NEXT VERSION: 22 Heart*** (when enabled)
+  - 17 Best Friend* - 19 Family - 20 Lewd Crest** - 21 Devious*** (when enabled) - _IN NEXT VERSION: 22 Heart*** (when enabled)_
 
   (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
 
