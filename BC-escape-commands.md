@@ -56,7 +56,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   It can't remove items protected by Lover or Owner locks, except if you use it on yourself or are the lover/owner.  Similar restrictions exist for the Best Friend and Family locks.
 
-  Removing of items protected by Devious locks with this command is possible only if the locked player uses a modified version of the DOGS mod, as these locks are normally protected from cheats.
+  Removing of items protected by Devious _or Heart_ locks with this command is possible only if the locked player uses a modified version of the DOGS _or AFC_ mod, as these locks are normally protected from cheats.
 
   It can't remove the slave collar.
 
@@ -94,7 +94,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   It can't remove items protected by Lover or Owner locks, except if you use it on yourself or are the lover/owner.  Similar restrictions exist for the Best Friend and Family locks.
 
-  Removing of items protected by Devious locks with this command is possible only if the locked player uses a modified version of the DOGS mod, as these locks are normally protected from cheats.
+  Removing of items protected by Devious _or Heart_ locks with this command is possible only if the locked player uses a modified version of the DOGS _or AFC_ mod, as these locks are normally protected from cheats.
 
   The default message can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
