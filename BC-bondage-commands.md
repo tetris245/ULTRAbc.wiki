@@ -106,13 +106,15 @@ If you don't specify the lock type or enter a wrong value, the command will use 
 * **/lock** (target) (locktype) for these 13 locks:
 
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner
-  - 17 Best Friend* - 19 Family - 20 Lewd Crest** - 21 Devious*** (when enabled) - 22 - Portal Link (only for a specific item)
+  - 17 Best Friend* - 19 Family - 20 Lewd Crest** - 21 Devious*** (when enabled) - _IN NEXT VERSION: 22 Heart*** (when enabled)
 
   (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
 
-  (**) This lock requires Echo's items/clothes mod - see https://github.com/emdsa2/-mod
+  (**) This lock requires Echo's items/clothes mod - see https://github.com/SugarChain-Studio/echo-clothing-ext
 
   (***) This lock requires the DOGS mod. Besides, both players (source and target) need to have enabled the Devious Padlock in the DOGS menu - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff
+
+  _(****) This lock requires that the locked player uses a modified version of the AFC mod, as it is normally protected from cheats - see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica_
 
 * **/lock** (target) (locktype) (r) for this lock: 9 Five Minutes
 
