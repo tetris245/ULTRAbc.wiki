@@ -93,7 +93,7 @@ This command allows to add or change a hint for all current locks with password 
 
 ## Lock command
 
-This command allows to add locks on all lockable items for yourself or another player. The lock type is specified by a number between 1 and 20. Specifying the target is mandatory.
+This command allows to add locks on all lockable items for yourself or another player. The lock type is specified by a number between 1 and 22. Specifying the target is mandatory.
 
 It will not change the lock on already locked items. It will not work on another player for lover locks if you are not lover or owner of the specified player. It will not work on another player for owner locks if you are not owner of the specified player.
 
@@ -170,3 +170,11 @@ It is very important to respect the order of the parameters as indicated above. 
 Example for the lock type 16 with parameter 'r', but without the parameters 'h' and 'i':
 
 /lock Nemesea 16 test 120 b b r
+
+**Note for the lock types 21 and 22:**
+
+The /lock command does not allow to configure these locks. If you want to configure them on yourself, then you need to process like this:
+
+- for the heart lock, use directly the /autoheart command
+
+- for the devious lock, use first /lock, then the /setdevious command
