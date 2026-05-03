@@ -91,7 +91,7 @@ _* **/autoheart** (vibe level) (orgasm mode) (lock time)_
 
 _This command allows to puts heart locks on yourself and configure them._
 
-_This lock requires the AFC mod- see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica - available in her PCM mod manager__
+_This lock requires the AFC mod- see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica - available in her PCM mod manager._
 
 _The command must be followed by 3 numbers for vibe level, orgasm mode and lock time._
                  
@@ -100,9 +100,6 @@ _Available vibe levels: 0 = Off - 1 = Low - 2 = Medium - 3 = High_
 _Available orgasm modes:0 = Normal - 1 = Edge - 2 = Deny_
       
 _The time is expressed in hours. The minimum is 1 hour. Use 0 for unlimited time, ? if you want a time randomly choosen by the game (between 1 and 720 hours)._
-
-
-
 
 ## Hint command
 
