@@ -34,6 +34,8 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
    An option in the GUI gives access to this command.
 
+   Note: The code or password used with a devious lock can't be revealed by this command, because they are encrypted under the form of a sha-256 value.
+
 * **/solidity** (value) (target) to change the solidity of most current bindings on specified player.
 
   The value must be between 1 and 99. Use low values to make escape more easy, because high values will make it impossible!
