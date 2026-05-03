@@ -85,11 +85,30 @@ Notes:
 - ULTRAbc export/import does not handle the keys, you can use the /lock command (see below)
 - If the outfit code begins with JTVC, it's only for ULTRAbc and BCG. When it begins with Nobw, it's only for BCX, LSCG, MBS and WCE.
 
+_NEXT VERSION: ## Autoheart command_
+
+_* **/autoheart** (vibe level) (orgasm mode) (lock time)_
+
+_This command allows to puts heart locks on yourself and configure them._
+
+_This lock requires the AFC mod- see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica_ - available in her PCM mod manager__
+
+_The command must be followed by 3 numbers for vibe level, orgasm mode and lock time._
+                 
+_Available vibe levels: 0 = Off - 1 = Low - 2 = Medium - 3 = High_
+
+_Available orgasm modes:0 = Normal - 1 = Edge - 2 = Deny_
+      
+_The time is expressed in hours. The minimum is 1 hour. Use 0 for unlimited time, ? if you want a time randomly choosen by the game (between 1 and 720 hours)._
+
+
+
+
 ## Hint command
 
 * **/hint** (target) (hint)
 
-This command allows to add or change a hint for all current locks with password on the specified target.
+This command allows to add or change a hint for all current standard locks with password on the specified target.
 
 ## Lock command
 
@@ -114,7 +133,7 @@ If you don't specify the lock type or enter a wrong value, the command will use 
 
   (***) This lock requires the DOGS mod. Besides, both players (source and target) need to have enabled the Devious Padlock in the DOGS menu - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff
 
-  _(****) This lock requires that the locked player uses a modified version of the AFC mod, as it is normally protected from cheats - see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica_
+  _(****) This lock requires the AFC mod- see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica - available in her PCM mod manager._
 
 * **/lock** (target) (locktype) (r) for this lock: 9 Five Minutes
 
