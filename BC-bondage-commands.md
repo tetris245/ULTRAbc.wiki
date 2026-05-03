@@ -91,7 +91,7 @@ _* **/autoheart** (vibe level) (orgasm mode) (lock time)_
 
 _This command allows to puts heart locks on yourself and configure them._
 
-_This lock requires the AFC mod- see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica - available in her PCM mod manager._
+_This lock requires the AFC mod - see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica - available in her PCM mod manager._
 
 _The command must be followed by 3 numbers for vibe level, orgasm mode and lock time._
                  
@@ -130,7 +130,7 @@ If you don't specify the lock type or enter a wrong value, the command will use 
 
   (***) This lock requires the DOGS mod. Besides, both players (source and target) need to have enabled the Devious Padlock in the DOGS menu - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff
 
-  _(****) This lock requires the AFC mod- see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica - available in her PCM mod manager._
+  _(****) This lock requires the AFC mod - see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica - available in her PCM mod manager._
 
 * **/lock** (target) (locktype) (r) for this lock: 9 Five Minutes
 
@@ -194,3 +194,19 @@ The /lock command does not allow to configure these locks. If you want to config
 - for the heart lock, use directly the /autoheart command
 
 - for the devious lock, use first /lock, then the /setdevious command
+
+_NEXT VERSION: ## Setdevious command_
+
+_* **/setdevious** (vibe level) (lock time) (anticheat)_
+
+_This command allows to configure all current devious locks on yourself._
+
+_This lock requires the DOGS mod with the Devious Padlock enabled in the DOGS menu - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff_
+
+_The command must be followed by two numbers for lock time and anticheat option._
+      
+_The time is expressed in hours. The minimum is 1 hour. Use 0 for unlimited time, ? if you want a time randomly choosen by the game (between 1 and 720 hours)._
+
+_For the anticheat option, use 0 ( = disabled) or 1 ( = enabled)._
+              
+_Note: the settings will not automatically be reflected in the DOGS interface, you will see them only after a ful relog. It is recommended to make this full relog immediately after correct execution of this command to preserve the updated data._
