@@ -85,21 +85,21 @@ Notes:
 - ULTRAbc export/import does not handle the keys, you can use the /lock command (see below)
 - If the outfit code begins with JTVC, it's only for ULTRAbc and BCG. When it begins with Nobw, it's only for BCX, LSCG, MBS and WCE.
 
-_NEXT VERSION: ## Autoheart command_
+## Autoheart command
 
-_* **/autoheart** (vibe level) (orgasm mode) (lock time)_
+* **/autoheart** (vibe level) (orgasm mode) (lock time)
 
-_This command allows to puts heart locks on yourself and configure them._
+  This command allows to puts heart locks on yourself and configure them.
 
-_This lock requires the AFC mod - see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica - available in her PCM mod manager._
+  This lock requires the AFC mod - see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica - available in her PCM mod manager.
 
-_The command must be followed by 3 numbers for vibe level, orgasm mode and lock time._
+  The command must be followed by 3 numbers for vibe level, orgasm mode and lock time.
                  
-_Available vibe levels: 0 = Off - 1 = Low - 2 = Medium - 3 = High_
+  Available vibe levels: 0 = Off - 1 = Low - 2 = Medium - 3 = High
 
-_Available orgasm modes:0 = Normal - 1 = Edge - 2 = Deny_
+  Available orgasm modes:0 = Normal - 1 = Edge - 2 = Deny
       
-_The time is expressed in hours. The minimum is 1 hour. Use 0 for unlimited time, ? if you want a time randomly choosen by the game (between 1 and 720 hours)._
+  The time is expressed in hours. The minimum is 1 hour. Use 0 for unlimited time, ? if you want a time randomly choosen by the game (between 1 and 720 hours).
 
 ## Hint command
 
@@ -122,7 +122,7 @@ If you don't specify the lock type or enter a wrong value, the command will use 
 * **/lock** (target) (locktype) for these 13 locks:
 
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner
-  - 17 Best Friend* - 19 Family - 20 Lewd Crest** - 21 Devious*** (when enabled) - _IN NEXT VERSION: 22 Heart*** (when enabled)_
+  - 17 Best Friend* - 19 Family - 20 Lewd Crest** - 21 Devious*** (when enabled) - 22 Heart**** (when enabled)
 
   (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
 
@@ -130,7 +130,7 @@ If you don't specify the lock type or enter a wrong value, the command will use 
 
   (***) This lock requires the DOGS mod. Besides, both players (source and target) need to have enabled the Devious Padlock in the DOGS menu - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff
 
-  _(****) This lock requires the AFC mod - see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica - available in her PCM mod manager._
+  (****) This lock requires the AFC mod - see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica - available in her PCM mod manager.
 
 * **/lock** (target) (locktype) (r) for this lock: 9 Five Minutes
 
@@ -195,18 +195,18 @@ The /lock command does not allow to configure these locks. If you want to config
 
 - for the devious lock, use first /lock, then the /setdevious command
 
-_NEXT VERSION: ## Setdevious command_
+## Setdevious command
 
-_* **/setdevious** (vibe level) (lock time) (anticheat)_
+* **/setdevious** (vibe level) (lock time) (anticheat)
 
-_This command allows to configure all current devious locks on yourself._
+  This command allows to configure all current devious locks on yourself.
 
-_This lock requires the DOGS mod with the Devious Padlock enabled in the DOGS menu - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff_
+  This lock requires the DOGS mod with the Devious Padlock enabled in the DOGS menu - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff
 
-_The command must be followed by two numbers for lock time and anticheat option._
+  The command must be followed by two numbers for lock time and anticheat option.
       
-_The time is expressed in hours. The minimum is 1 hour. Use 0 for unlimited time, ? if you want a time randomly choosen by the game (between 1 and 720 hours)._
+  The time is expressed in hours. The minimum is 1 hour. Use 0 for unlimited time, ? if you want a time randomly choosen by the game (between 1 and 720 hours).
 
-_For the anticheat option, use 0 ( = disabled) or 1 ( = enabled)._
+  For the anticheat option, use 0 ( = disabled) or 1 ( = enabled).
               
-_Note: the settings will not automatically be reflected in the DOGS interface, you will see them only after a ful relog. It is recommended to make this full relog immediately after correct execution of this command to preserve the updated data._
+  Note: the settings will not automatically be reflected in the DOGS interface, you will see them only after a ful relog. It is recommended to make this full relog immediately after correct execution of this command to preserve the updated data.
