@@ -78,7 +78,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner 
   - 9 Five Minutes - 10 Combination - 11 Safeword - 12 Password - 13 Mistress Timer - 14 Lover Timer 
   - 15 Owner Timer - 16 Timer Password - 17 Best Friend* - 18 Best Friend Timer* - 19 Family
-  - 20 Lewd Crest** - 21 Devious*** (when enabled) - 22 Heart*** (when enabled)
+  - 20 Lewd Crest** - 21 Devious*** (when enabled) - 22 Heart**** (when enabled)
 
   (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
 
