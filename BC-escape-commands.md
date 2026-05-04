@@ -78,7 +78,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner 
   - 9 Five Minutes - 10 Combination - 11 Safeword - 12 Password - 13 Mistress Timer - 14 Lover Timer 
   - 15 Owner Timer - 16 Timer Password - 17 Best Friend* - 18 Best Friend Timer* - 19 Family
-  - 20 Lewd Crest** - 21 Devious*** (when enabled) - _IN NEXT VERSION: 22 Heart*** (when enabled)_
+  - 20 Lewd Crest** - 21 Devious*** (when enabled) - 22 Heart*** (when enabled)
 
   (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
 
@@ -86,7 +86,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   (***) This lock requires that the locked player uses a modified version of the DOGS mod, as it is normally protected from cheats - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff
 
-  _(****) This lock requires that the locked player uses a modified version of the AFC mod, as it is normally protected from cheats - see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica_
+  (****) This lock requires that the locked player uses a modified version of the AFC mod, as it is normally protected from cheats - see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica
 
   This command can't remove Lover or Owner locks, except if you use it on yourself or are the lover/owner. Similar restrictions exist for the Best Friend and Family locks.
 
