@@ -19,28 +19,6 @@
 
     Commands from other add-ons can also be displayed in this list.
 
-## Info commands 
-
-Several commands can give info about current settings or features:
-
-* **/mbsroom** to give infos about MBS wheels of fortune in current chat room
-
-  For each player, you can have different results:
-
-  - No any wheel of fortune
-
-  - No MBS wheel of fortune, only the standard BC wheel
-
-  - A MBS wheel of fortune without custom options
-
-  - A MBS wheel of fortune with custom options - in this case, the list of custom options is displayed
-
-  In all cases, it also gives info about UBC using (including the no-escape mode if this mode is enabled) and Uwall status, so you know if you can try the spin command or not
-
-* **/uroom** to display infos about UBC users (including the no-escape mode if this mode is enabled) and Uwall protection in current room
-
-  Note: If you are in a hybrid or map room, it's better to use the **/maproom** command - see [BC maps commands](https://github.com/tetris245/ULTRAbc/wiki/BC-maps-commands)
-
 ## Login commands
 
 These commands are related to log in/out:
