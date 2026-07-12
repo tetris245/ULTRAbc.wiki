@@ -81,7 +81,7 @@
 
 _IN NEXT VERSION: * ** Auto Better Display and Order of Background Names** in the Background Selection screen by automatically removing the "[Hidden]" prefix added by BCX (Note: the [Hidden] category is still available)_
 
-_IN NEXT VERSION: * **Auto Better Display of Extensions Names** in the Extensions screen by removing the "Settings" word_
+_IN NEXT VERSION: * **Auto Better Display of Extensions Names** in the Extensions screen by removing the "Settings" word included in the code of many add-ons_
 
 * **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall and Asylum Entrance, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby (some buttons will not be available if you enable the Asylum limitations)
 
