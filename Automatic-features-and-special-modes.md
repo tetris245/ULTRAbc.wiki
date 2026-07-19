@@ -79,9 +79,9 @@
 
 * **Auto Alternative Support for OOC Mode** by allowing to use a comma to start a message. The comma is converted into a bracket and another bracket is added at the end of your message.
 
-_IN NEXT VERSION: * **Auto Better Display and Order of Background Names** in the Background Selection screen by removing the "[Hidden]" prefix added by BCX (Note: The [Hidden] category is still available. Use the /bg1 command to integrate these hidden backgrounds in the correct alphabetic order!)_
+* **Auto Better Display and Order of Background Names** in the Background Selection screen by removing the "[Hidden]" prefix added by BCX (Note: The [Hidden] category is still available. Use the /bg1 command to integrate these hidden backgrounds in the correct alphabetic order!)
 
-_IN NEXT VERSION: * **Auto Better Display of Extensions Names** in the Extensions screen by removing the "Settings" word included in the code of many add-ons_
+* **Auto Better Display of Extensions Names** in the Extensions screen by removing the "Settings" word included in the code of many add-ons
 
 * **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall and Asylum Entrance, allowing to switch between lobbies + back to asylum entrance or main hall when leaving search screen corresponding to a lobby (some buttons will not be available if you enable the Asylum limitations)
 
