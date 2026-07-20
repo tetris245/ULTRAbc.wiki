@@ -6,6 +6,8 @@ You need to be administrator of the chat room to use these commands.
 
 ## Backgroud commands
 
+_IN NEXT VERSION: bg3 command renamed as bg1; the old bg1 command is removed and replaced by automatic addition of standard backgrounds and their correct alphabetic order when loading UBC_
+
 * **/bg1** to extend the list of backgrounds that can be used to create or change a chat room in the main part of the game. It includes the asylum backgrounds and many hidden backgrounds such as the Pandora backgrounds. However, the Platform backgrounds can't be used with this command.
 
   This command does not modify the limited list of backgrounds available in your private room (to play with NPC) or in the asylum. 
