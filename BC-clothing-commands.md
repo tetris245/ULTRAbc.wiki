@@ -30,4 +30,4 @@ This command has several options, which always include the restraints:
 
 * **/outfit load1** or **/outfit load2** or **/outfit load3** to apply the corresponding saved outfit on yourself or another player. You will have 5 seconds to click on target. If you are successful, the outfit will be loaded, otherwise you need to retry.
 
-Note: You have also **Auto Extra Buttons In Wardrobe** - Export and Import - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
+Note: You have also **Export/import commands** - Export and Import - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
