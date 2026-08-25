@@ -51,37 +51,30 @@ You can also use
 - the several options of the /outfit command, which always include the restraints - see [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)
 - the extra buttons in wardrobe and the /lock command (see below)
 
-## Extra buttons in wardrobe
+## Export/import commands
 
-4 extra buttons in the wardrobe give easy access to options previously available as commands
+* **/wexport** (target) to fully export outfit in UBC/BCG format (clothing + restraints + cosplay + body characteristics)
 
-When used in the wardrobe of another player, the target must be an UBC user without the Uwall protection enabled or allowed to be bypassed, otherwise these buttons will not work.
+  The awcode will be displayed in the chat, copy it in a text file and/or the clipboard. This code is compatible with the BCG tool, used by Chinese BC users.
 
-  * Export button to get the code corresponding to an outfit, including the restraints (click on the button, then leave the wardrobe, you will find the code in the chat and you can copy it in a file and/or the clipboard.
+* **/wimport1** (target) to import clothing + restraints in UBC/BCG format
 
-     Notes:
-      - The Export button can be used only when you come from a chat room
-      - This code is compatible with the BCG tool, used by Chinese BC users.
+* **/wimport2** (target) to import clothing + restraints + cosplay in UBC/BCG format
 
-  * 3 Import buttons to apply this code to yourself or another player (click on the button, then copy the code in the prompt, press 'Ok', then leave the wardrobe)
+* **/wimport3** (target) to fully import outfit in UBC/BCG format (clothing + restraints + cosplay + body characteristics)
 
-    - Import1 = only clothing + restraints
+  Each wimport command will display a prompt where you can paste the awcode
 
-    - Import2 = clothing + restraints + cosplay items correponding to TailStraps, Wings and all HairAccessories slots
+When not specified, the target is yourself. When specified, the target must be an UBC user without the Uwall protection enabled or allowed to be bypassed, and you need to interact with him/her before, otherwise these commands will not work
 
-    - Import3 = full import including body changes (Eyes, Hair, Mouth, etc.)
+The import is not allowed to a locked slot (it implies you need first to remove the locks if you want a more complete import - see /unlock command in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands))
 
-    The import is not allowed to a locked slot (it implies you need first to remove the locks if you want a more complete import - see /unlock command in [BC escape commands](https://github.com/tetris245/ULTRAbc/wiki/BC-escape-commands))
-
-    Worn collar, harness, chastity, toys are removed only if they are replaced by the import operation.
+Worn collar, harness, chastity, toys are removed only if they are replaced by the import operation.
     
-    The items with several options are always imported in their default state, you need to manually change the settings.
+The items with several options are always imported in their default state, you need to manually change the settings.
 
 Notes:  
-
 - The extra slots added by Echo's items/clothes mod are also supported
-- If you don't have direct access to the wardrobe, use the /wrobe (target) command. See [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)
-- BCX and FBC options inside the wardrobe are without any effect on ULTRAbc export/import.
 - ULTRAbc export/import does not handle the keys, you can use the /lock command (see below)
 - If the outfit code begins with JTVC, it's only for ULTRAbc and BCG. When it begins with Nobw, it's only for BCX, LSCG, MBS and WCE.
 
