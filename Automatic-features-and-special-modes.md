@@ -77,11 +77,11 @@
 
 ### Misc
 
-_IN NEXT VERSION * **Auto Addition of Standard Backgrounds** + correct alphabetic order_
+* **Auto Addition of Standard Backgrounds** + correct alphabetic order
 
-_This feature extends the list of backgrounds that can be used to create or change a chat room in the main part of the game, if you are admin. It includes the asylum backgrounds and many hidden backgrounds such as the Pandora backgrounds or the Hypnotic backgrounds, with exclusion of the Platform backgrounds used by Bondage Brawl._
+This feature extends the list of backgrounds that can be used to create or change a chat room in the main part of the game, if you are admin. It includes the asylum backgrounds and many hidden backgrounds such as the Pandora backgrounds or the Hypnotic backgrounds, with exclusion of the Platform backgrounds used by Bondage Brawl.
 
-_Contrary to BCX, UBC does not hide the added backgrounds. The correct alphabetic order is guaranteed by automatically removing the [Hidden] prefix added by BCX for these backgrounds. However, the [Hidden] category remains available._
+Contrary to BCX, UBC does not hide the added backgrounds. The correct alphabetic order is guaranteed by automatically removing the [Hidden] prefix added by BCX for these backgrounds. However, the [Hidden] category remains available.
 
 * **Auto Alternative Support for OOC Mode** by allowing to use a comma to start a message. The comma is converted into a bracket and another bracket is added at the end of your message.
 
