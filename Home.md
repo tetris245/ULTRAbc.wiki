@@ -48,7 +48,7 @@ Notes:
 
   pet - pose2 - randomize - restrain - safeworditem - sleep - solidity - spin - totalrelease - 
 
-  underwear - unlock - untie - visible - wrobe
+  underwear - unlock - untie - visible - wexport - wimport1 - wimport2 - wimport3 - wrobe
 
   For info about the Ulist commands, see [BC misc commands](https://github.com/tetris245/ULTRAbc/wiki/BC-misc-commands).
  
