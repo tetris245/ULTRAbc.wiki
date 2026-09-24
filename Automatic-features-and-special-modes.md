@@ -75,6 +75,22 @@
 
   - To join a specific existing Pandora room as prisoner, first enter it as 'normal player', then use the /prison2 command to be prisoner after the full automatic relog provoked by this command - more info in [BC zones commands](https://github.com/tetris245/ULTRAbc/wiki/BC-zones-commands)
 
+### Better Wardrobe
+
+Automatic alternative Wardrobe that almost works like the old BC Wardrobe:
+
+  - The non-preview mode includes only 12 label slots per page, what simplifies the synchronisation with the preview mode
+
+  - Each slot contains 4 buttons (Save, Paste from clipboard, Copy to clipboard, Load), all limited to clothes
+
+  - The Copy function automatically loads the slot outfit before copying data to clipboard
+
+  - The Paste function does not automatically save the pasted outfit (it's a safety to avoid mistakes)
+
+  - The UBC Wardrobe does not display the button to access BCX features, you need to click on the label or mini-character
+
+  - The empty space at the bottom is reserved for future UBC additions
+
 ### Misc
 
 * **Auto Addition of Standard Backgrounds** + correct alphabetic order
