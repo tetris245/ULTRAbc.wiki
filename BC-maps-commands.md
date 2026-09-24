@@ -12,7 +12,7 @@ Besides the commands mentioned here, you will find many options related to the m
 
 * **/mapkeys** (keynumber) (action) to find or lose all keys or a specific key in current map room
 
-  keynumber is 1 = Bronze key - 2 = Silver key - 3 = Gold key - 4 = All keys
+  keynumber is 1 = Gold key - 2 = Silver key - 3 = Bronze key - 4 = All keys
 
   action is 1 = Find - 2 = Lose
 
