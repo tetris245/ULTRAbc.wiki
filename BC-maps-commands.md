@@ -42,9 +42,9 @@ Besides the commands mentioned here, you will find many options related to the m
 
 In some map rooms, the administrators block the Location Sharing. In this case:
 
-* The commands won't give the coordinates of other players if the current map room has blocked Location Sharing, except if the new setting in GUI - Maps has been selected (or if you are administrator)
+* The commands won't give the coordinates of other players if the current map room has blocked Location Sharing, except if you select a specific setting in GUI - Maps (or if you are administrator)
 
-* They can be also be used by the administrators of the map room; if you have enabled the special UBC setting, they will inform them that you use the UBC cheat, so it means that using this cheat in such rooms can have bad consequences.
+* They can be also be used by the administrators of the map room; if you have enabled the special UBC setting, they will inform them that you are cheating, so it means that using this cheat in such rooms can have bad consequences.
 
 ## Tplist commands 
 
