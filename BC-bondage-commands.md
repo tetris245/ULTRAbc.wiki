@@ -115,10 +115,10 @@ If you don't specify the lock type or enter a wrong value, the command will use 
 * **/lock** (target) (locktype) for these 13 locks:
 
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner
-  - 17 Best Friend* - 19 Family - 20 Lewd Crest** - 21 Devious*** (when enabled) - 22 Heart**** (when enabled)
+  - 17 Family - 18 Lewd Crest** - 19 Devious*** (when enabled) - 20 Heart**** (when enabled)
 
-  (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
-
+  Note: Support for the Best Friend locks, provided by BCTweaks, has been removed. These locks are fully broken since BC R132. It's recommended to switch to the Heart Locks, provided by the AFC (Abundantia Florum ─Chromatica-) mod.
+ 
   (**) This lock requires Echo's items/clothes mod - see https://github.com/SugarChain-Studio/echo-clothing-ext
 
   (***) This lock requires the DOGS mod. Besides, both players (source and target) need to have enabled the Devious Padlock in the DOGS menu - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff
@@ -141,9 +141,9 @@ If you don't specify the lock type or enter a wrong value, the command will use 
 
 * **/lock** (target) (locktype) (minutes) (h) (i) (r) for these locks:
 
-  13 Mistress Timer - 14 Lover Timer - 15 Owner Timer - 18 Best Friend Timer (*)
+  13 Mistress Timer - 14 Lover Timer - 15 Owner Timer 
 
-  (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
+  Note: Support for the Best Friend Timer locks, provided by BCTweaks, has been removed. These locks are fully broken since BC R132. It's recommended to switch to the Heart Locks, provided by the AFC (Abundantia Florum ─Chromatica-) mod.
 
   The maximum time is 
 
@@ -180,13 +180,13 @@ Example for the lock type 16 with parameter 'r', but without the parameters 'h' 
 
 /lock Nemesea 16 test 120 b b r
 
-**Note for the lock types 21 and 22:**
+**Note for the lock types 19 and 20:**
 
 The /lock command does not allow to configure these locks. If you want to configure them on yourself, then you need to process like this:
 
-- for the heart lock, use directly the /autoheart command
-
 - for the devious lock, use first /lock, then the /setdevious command
+
+- for the heart lock, use directly the /autoheart command
 
 ## Setdevious command
 
