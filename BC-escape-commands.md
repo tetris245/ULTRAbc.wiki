@@ -77,10 +77,11 @@ Several commands give a limited or extended help when you are helpless in the Bo
   Available lock types:
   - 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner 
   - 9 Five Minutes - 10 Combination - 11 Safeword - 12 Password - 13 Mistress Timer - 14 Lover Timer 
-  - 15 Owner Timer - 16 Timer Password - 17 Best Friend* - 18 Best Friend Timer* - 19 Family
-  - 20 Lewd Crest** - 21 Devious*** (when enabled) - 22 Heart**** (when enabled)
+  - 15 Owner Timer - 16 Timer Password - 17 Family
+  - 18 Lewd Crest** - 19 Devious*** (when enabled) - 20 Heart**** (when enabled)
+  - 21 Best Friend - 22 Best Friend Timer
 
-  (*) This lock requires BCTweaks - see https://github.com/agicitag/BCTweaks
+  Note: Support for the Best Friend and Best Friend Timer locks, provided by BCTweaks, will be removed in next version. These locks are fully broken since BC R132. It's recommended to switch to the Heart Locks, provided by the AFC (Abundantia Florum ─Chromatica-) mod.
 
   (**) This lock requires Echo's items/clothes mod - see https://github.com/SugarChain-Studio/echo-clothing-ext
 
