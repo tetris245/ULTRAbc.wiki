@@ -126,7 +126,7 @@ Contrary to BCX, UBC does not hide the added backgrounds. The correct alphabetic
 
   In addition: 
 
-  - You can extend the selected standard BC background to the following screens: Title, Profile, Preferences (also from most add-ons other than BCX) by checking a setting in GUI-Visual
+  - You can extend the selected standard BC background to the following screens: Title, Profile, Preferences (also from most add-ons other than BCX) by checking a setting in GUI - Backgrounds
 
   - You can decide to share the selected background with all other UBC users (see setting in GUI - Backgrounds). In this case, other UBC users will get a  button to enable/disable the shared background when they look at your Character Info page.
 
