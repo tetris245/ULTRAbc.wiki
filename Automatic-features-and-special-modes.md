@@ -22,7 +22,11 @@
    
     Right Arrow = fast access to Extensions 
 
-    Note: it's possible to remove the bottom bar in Chat Search (there's a setting for that in GUI - Visual Preferences). In this case, it's recommended to enable the hotkeys in GUI - Hotkeys. The other missing options are available in the Chat Search menu.
+    Notes: 
+    
+    - It's possible to remove the bottom bar in Chat Search (there's a setting for that in GUI - Visual Preferences). In this case, it's recommended to enable the hotkeys in GUI - Hotkeys. The other missing options are available in the Chat Search menu.
+
+    - Another setting in GUI - Visual Preferences allows to disable all UBC changes in Chat Search.
 
 ### Better Club Card Game
 
@@ -87,9 +91,16 @@ Automatic alternative Wardrobe that almost works like the old BC Wardrobe:
 
   - The Paste function does not automatically save the pasted outfit (it's a safety to avoid mistakes)
 
-  - The UBC Wardrobe does not display the button to access BCX features, you need to click on the label or mini-character
+  - Access to BCX Wardrobe features is not possible when the UBC Alternative Wardrobe is enabled
 
   - The empty space at the bottom is reserved for future UBC additions
+
+Notes:
+
+   - When being in a chat room, you can toggle between the UBC Wardrobe and the BC/BCX Wardrobe with the **/wtoggle **command.
+
+   - A setting in GUI - Visual Preferences allows to disable all UBC changesfor the Wardrobe.
+   
 
 ### Misc
 
