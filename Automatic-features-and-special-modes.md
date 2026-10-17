@@ -97,7 +97,7 @@ Automatic alternative Wardrobe that almost works like the old BC Wardrobe:
 
 Notes:
 
-   - When being in a chat room, you can toggle between the UBC Wardrobe and the BC/BCX Wardrobe with the **/wtoggle **command.
+   - When being in a chat room, you can toggle between the UBC Wardrobe and the BC/BCX Wardrobe with the **/wtoggle** command.
 
    - A setting in GUI - Visual Preferences allows to disable all UBC changesfor the Wardrobe.
    
@@ -139,12 +139,6 @@ Contrary to BCX, UBC does not hide the added backgrounds. The correct alphabetic
 * **Auto Extra Buttons in Private Room (SP)** to change randomly the background or go back to the default background
 
 * **Auto Extra Buttons in Timer Cell** to change background
-
-* **Auto Extra Buttons In Wardrobe**: 
-  
-  - Background buttons
-
-  - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/ULTRAbc/wiki/BC-bondage-commands)
 
 * **Auto RANDOM Buttons** to 
 
