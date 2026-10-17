@@ -47,6 +47,10 @@ Note: there are also background commands that can only be used if you are admini
 
   - Use ! as message to select silent mode (no message) 
 
+## Wtoggle command
+
+   When you are in a chat room, the **/wtoggle **command allows to toggle between the UBC Alternative Wardrobe and the BC/BCX Wardrobe.
+
 ## Tips to remove specific beep toasts
 
    To remove only specific beep toasts, you need to enter modified functions in the console.
