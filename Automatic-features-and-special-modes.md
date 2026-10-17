@@ -99,7 +99,7 @@ Notes:
 
    - When being in a chat room, you can toggle between the UBC Wardrobe and the BC/BCX Wardrobe with the **/wtoggle** command.
 
-   - A setting in GUI - Visual Preferences allows to disable all UBC changesfor the Wardrobe.
+   - A setting in GUI - Visual Preferences allows to disable all UBC changes for the Wardrobe.
    
 
 ### Misc
@@ -124,7 +124,11 @@ Contrary to BCX, UBC does not hide the added backgrounds. The correct alphabetic
 
 * **Auto Extra Buttons in Character Info** to change background (will also be applied to all BCX screens)
 
-  In addition: You can extend the selected background to the following screens: Title, Profile, Preferences (also from most add-ons other than BCX) by checking a setting in GUI-Visual
+  In addition: 
+
+  - You can extend the selected standard BC background to the following screens: Title, Profile, Preferences (also from most add-ons other than BCX) by checking a setting in GUI-Visual
+
+  - You can decide to share the selected background with all other UBC users (see setting in GUI - Backgrounds). In this case, other UBC users will get a  button to enable/disable the shared background when they look at your Character Info page.
 
 * **Auto Extra Buttons in Main Hall** to change background and directly access the Preferences screen, the Extensions screen, the changelog and wiki on github 
 
