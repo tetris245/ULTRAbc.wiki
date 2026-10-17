@@ -49,7 +49,7 @@ Note: there are also background commands that can only be used if you are admini
 
 ## Wtoggle command
 
-   When you are in a chat room, the **/wtoggle **command allows to toggle between the UBC Alternative Wardrobe and the BC/BCX Wardrobe.
+   When you are in a chat room, the **/wtoggle**command allows to toggle between the UBC Alternative Wardrobe and the BC/BCX Wardrobe.
 
 ## Tips to remove specific beep toasts
 
