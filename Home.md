@@ -2,16 +2,6 @@ Welcome to the ULTRAbc wiki!
 
 For any inquiries, join https://steamcommunity.com/groups/ULTRAbc
 
-## Graphical user interface (GUI)
-
-Since version 4.0, ULTRAbc comes with a GUI with many settings.
-
-This GUI is based on the BCTweaks GUI and is under GPLv3 license (thanks to agicitag for this powerful code!).
-
-It comes with several options. Each option has its own page with several settings. You can get more info about a setting by clicking on it.
-
-It means more comfort for the UBC users and also that details about most of these settings don't need to be explained in this wiki.
-
 ## Language Selection
 
 UBC is one script for all languages. Its texts are in the `translations` folder, in the same format as BC's own texts:
@@ -28,6 +18,16 @@ In game, use `/ulang es`, `/ulang cn` or `/ulang en` to pick a UBC language for 
 <b>If you prefer to choose language before login, never use the /ulang command, as the data saved to your account will override your choices in the language screen.</b>
 
 `Text_UBC_DE.txt`, `Text_UBC_FR.txt`, `Text_UBC_RU.txt`, `Text_UBC_UA.txt` and `Text_UBC_TW.txt` only hold the few login-screen texts for now, so every BC language can show them. To add a full language, fill its file (or copy `Text_UBC_ES.txt`), translate the second line of each pair and add the language code to `UBC_LANGUAGES` in `ULTRAbc.js`.
+
+## Graphical user interface (GUI)
+
+Since version 4.0, ULTRAbc comes with a GUI with many settings.
+
+This GUI is based on the BCTweaks GUI and is under GPLv3 license (thanks to agicitag for this powerful code!).
+
+It comes with several options. Each option has its own page with several settings. You can get more info about a setting by clicking on it.
+
+It means more comfort for the UBC users and also that details about most of these settings don't need to be explained in this wiki.
 
 ## Commands and features
 
