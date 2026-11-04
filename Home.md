@@ -108,14 +108,3 @@ The extra buttons in wardrobe are mentioned in the bondage page, the automatic f
 
 * [BC zones commands](https://github.com/tetris245/ULTRAbc/wiki/BC-zones-commands) - info by using **/uhelp zones**
 
-## Technical info
-
-As ULTRAbc can be loaded in several ways, it's useful to know how it is registered in modSDK.
-
-It's ULTRAbc-manager for the UBC language manager and ULTRAbc for the 'real' script (no matter the version).
-
-If you use the WCE /versions command:
-
-* If you see only ULTRAbc-manager, it means that UBC is not currently used by the player (who uses FUSAM)
-* If you see only ULTRAbc, it means that UBC does not has been loaded via FUSAM
-* If you see both ULTRAbc-manager and ULTRAbc, it means that UBC has been loaded via FUSAM
