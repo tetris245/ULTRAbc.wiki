@@ -132,14 +132,6 @@ Contrary to BCX, UBC does not hide the added backgrounds. The correct alphabetic
 
 * **Auto Extra Buttons in Main Hall** to change background and directly access the Preferences screen, the Extensions screen, the changelog and wiki on github 
 
-* **Auto Extra Buttons on Login Screen** to load BC + UBC in a specific language via FUSAM (you can also use the standard Login button to load UBC without UBC)
-
-  Notes: 
-
-  - You can bypass this step, by using especially the TamperMonkey way or the bookmark way (and disable UBC in FUSAM) -  More info and all the links here: https://github.com/tetris245/ULTRAbc/blob/main/README.md
-
-  - The NO BEEP TOAST button has been removed - To hide beep toasts that don't interest you, you can find an example in the Settings page - see [here](https://github.com/tetris245/ULTRAbc/wiki/BC-settings-commands)
-
 * **Auto Extra Buttons in Private Room (SP)** to change randomly the background or go back to the default background
 
 * **Auto Extra Buttons in Timer Cell** to change background
