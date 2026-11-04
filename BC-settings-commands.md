@@ -47,6 +47,21 @@ Note: there are also background commands that can only be used if you are admini
 
   - Use ! as message to select silent mode (no message) 
 
+## Ulang command
+
+   When you are in a chat room, the **/ulang** command allows to change the language used by UBC and save your choice to your BC account.
+
+   <b>If you prefer to choose language before login, never use this command, as the data saved to your account will override your choices in the language screen.</b>
+
+   Used without any option, it will only provide info about the command and the current UBC language.
+
+   Available options are:
+
+   * auto to follow the BC language (English is the BC language is not supported by UBC)
+   * en for English
+   * cn for Chinese
+   * es for Spanish
+
 ## Wtoggle command
 
    When you are in a chat room, the **/wtoggle**command allows to toggle between the UBC Alternative Wardrobe and the BC/BCX Wardrobe.
