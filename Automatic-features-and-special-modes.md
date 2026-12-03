@@ -122,14 +122,6 @@ Contrary to BCX, UBC does not hide the added backgrounds. The correct alphabetic
 
   This feature also supports attempt emotes in whispers when using *. If you want to switch to normal attempt emotes while being in whisper mode, use the /attempt BC command.) 
 
-* **Auto Extra Buttons in Character Info** to change background (will also be applied to all BCX screens)
-
-  In addition: 
-
-  - You can extend the selected standard BC background to the following screens: Title, Profile, Preferences (also from most add-ons other than BCX) by checking a setting in GUI - Backgrounds
-
-  - You can decide to share the selected background with all other UBC users (see setting in GUI - Backgrounds). In this case, other UBC users will get a  button to enable/disable the shared background when they look at your Character Info page.
-
 * **Auto Extra Buttons in Main Hall** to change background and directly access the Preferences screen, the Extensions screen, the changelog and wiki on github 
 
 * **Auto Extra Buttons in Private Room (SP)** to change randomly the background or go back to the default background
@@ -138,7 +130,7 @@ Contrary to BCX, UBC does not hide the added backgrounds. The correct alphabetic
 
 * **Auto RANDOM Buttons** to 
 
-  - randomly change background in Chat Room creation screen and Online settings (default room background)
+  - randomly change background in Online settings (default room background)
 
   - go back to "Cosy Chalet" as default background when creating a new room in Online Settings
 
