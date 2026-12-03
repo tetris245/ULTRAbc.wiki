@@ -55,7 +55,7 @@ You can also use
 
 * **/wexport** (target) to fully export outfit in UBC/BCG format (clothing + restraints + cosplay + body characteristics)
 
-  The awcode will be displayed in the chat, copy it in a text file and/or the clipboard. This code is compatible with the BCG tool, used by Chinese BC users.
+  The awcode will be saved to the clipboard, you can copy it in a text file. This code is compatible with the BCG tool, used by Chinese BC users.
 
 * **/wimport1** (target) to import clothing + restraints in UBC/BCG format
 
@@ -76,7 +76,7 @@ The items with several options are always imported in their default state, you n
 Notes:  
 - The extra slots added by Echo's items/clothes mod are also supported
 - ULTRAbc export/import does not handle the keys, you can use the /lock command (see below)
-- If the outfit code begins with JTVC, it's only for ULTRAbc and BCG. When it begins with Nobw, it's only for BCX, LSCG, MBS and WCE.
+- If the outfit code begins with JTVC, it's only for ULTRAbc and BCG. When it begins with Nobw, it's only for BCX, LSCG, MBS and WCE. The appropriate format is checked when using the wimport commands.
 
 ## Autoheart command
 
