@@ -128,6 +128,8 @@ Contrary to BCX, UBC does not hide the added backgrounds. The correct alphabetic
 
 * **Auto Extra Buttons in Timer Cell** to change background
 
+* **Auto Alphabetic Ordering for Blocked Activities** screen
+
 * **Auto RANDOM Buttons** to 
 
   - randomly change background in Online settings (default room background)
