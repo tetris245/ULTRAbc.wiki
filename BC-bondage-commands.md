@@ -121,9 +121,9 @@ If you don't specify the lock type or enter a wrong value, the command will use 
  
   (**) This lock requires Echo's items/clothes mod - see https://github.com/SugarChain-Studio/echo-clothing-ext
 
-  (***) This lock requires the alternative DOGS mod. Besides, both players (source and target) need to have enabled the Devious Padlock in the DOGS menu - see https://github.com/AdyaAagni/Devious-Obligate-Great-Stuff
+  (***) This lock requires the alternative DOGS mod. Both players (source and target) need to have enabled the Devious Padlock in the DOGS menu - see https://github.com/AdyaAagni/Devious-Obligate-Great-Stuff
 
-        Besides, to get a full registering of this lock, you need to use the Save button in the DOGS interface or the /setdevious command, directly after using of the /lock command.
+  Besides, to get a full registering of this lock, you need to use the Save button in the DOGS interface or the /setdevious command, directly after use of the /lock command.
 
   (****) This lock requires the AFC mod - see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica - available in her PCM mod manager.
 
