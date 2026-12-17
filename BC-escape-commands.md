@@ -6,6 +6,10 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   The effect is similar to some maid quarters items and can be checked in your profile.
 
+  The current existing state before using it is taken in account.
+
+  The command can be used several times to boost (+5) all skills, but there will be no any UBC message when the limit (+10) is already reached for all skills.
+
   This command can't be used when you are in no-escape mode.
 
 * **/quit** (action) to leave a chat room, even if the room is locked or your bondage prevents this action. Action is optional, you can add text corresponding to personal action(s).
@@ -85,7 +89,9 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   (**) This lock requires Echo's items/clothes mod - see https://github.com/SugarChain-Studio/echo-clothing-ext
 
-  (***) This lock requires that the locked player uses a modified version of the DOGS mod, as it is normally protected from cheats - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff
+  (***) This lock requires that players uses a modified version of the alternative DOGS mod, as it is normally protected from cheats - see https://github.com/AdyaAagni/Devious-Obligate-Great-Stuff
+
+  Besides, only fully registered devious locks can be removed this way.
 
   (****) This lock requires that the locked player uses a modified version of the AFC mod, as it is normally protected from cheats - see https://github.com/awdrrawd/liko-Plugin-Repository and search for Abundantia Florum ─Chromatica
 
@@ -97,8 +103,8 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   It can't remove items protected by Lover or Owner locks, except if you use it on yourself or are the lover/owner.  Similar restrictions exist for the Best Friend and Family locks.
 
-  Removing of items protected by Devious _or Heart_ locks with this command is possible only if the locked player uses a modified version of the DOGS _or AFC_ mod, as these locks are normally protected from cheats.
+  Removing of items protected by Devious or Heart locks with this command is possible only if players use a modified version of the DOGS or AFC mod, as these locks are normally protected from cheats.
 
   The default message can be replaced by a custom message - see the /message command in [BC misc](https://github.com/tetris245/ULTRAbc/wiki/BC-misc).
 
-Note: The unrestrict total mode can also help you to escape - see [Automatic features and special modes](https://github.com/tetris245/ULTRAbc/wiki/Automatic-features-and-special-modes).
+Note: The Unrestrict Total mode can also help you to escape - see [Automatic features and special modes](https://github.com/tetris245/ULTRAbc/wiki/Automatic-features-and-special-modes).
