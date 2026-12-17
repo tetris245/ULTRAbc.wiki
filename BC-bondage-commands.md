@@ -47,6 +47,10 @@ Several commands are related to bondage:
 
   The effect is similar to a specific maid quarters item and can be checked in your profile.
 
+  The current existing state before using it is taken in account.
+
+  The command can be used several times to weaken (-5) all skills, but there will be no any UBC message when the limit (-10) is already reached for all skills.
+
 You can also use
 - the several options of the /outfit command, which always include the restraints - see [BC clothing commands](https://github.com/tetris245/ULTRAbc/wiki/BC-clothing-commands)
 - the extra buttons in wardrobe and the /lock command (see below)
