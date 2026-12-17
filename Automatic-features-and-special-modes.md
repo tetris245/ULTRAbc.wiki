@@ -156,7 +156,7 @@ Contrary to BCX, UBC does not hide the added backgrounds. The correct alphabetic
 
   It is impossible to disable this mode when you are bound or forced to stay in this mode by devious locks.
 
-  If you are in unrestrict total mode when this option is selected or forced, the special goddess mode will automatically be disabled.
+  If you are in Unrestrict Total mode when this option is selected or forced, the special goddess mode will automatically be disabled. However, the features of the Unrestrict Soft mode will remain enabled.
 
   Also note that this mode will remain enabled when devious locks have been removed: you need to disable it manually.
 
@@ -190,7 +190,7 @@ Contrary to BCX, UBC does not hide the added backgrounds. The correct alphabetic
 
    Note: the only item that can't be used, even in unrestrict mode, is the Sleeping Pill - however, it is partially usable with the /sleep command - see [BC fun commands](https://github.com/tetris245/ULTRAbc/wiki/BC-fun-commands)
 
-   To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again). If you uncheck the box or use the relog  command, it will have no any effect, you will stay in this special mode.
+   This mode is not available in the GUI when you have selected the Unrestrict Total mode (that includes all features of the unrestrict soft mode)
 
 ### Unrestrict Total mode
 
@@ -199,10 +199,9 @@ Contrary to BCX, UBC does not hide the added backgrounds. The correct alphabetic
    Besides the /unrestrict soft effects, it allows to be domme and submissive at the same time, so you can act like an unbound person while being bound, and there are so many possibilities: change the item settings, bind other players, remove your bindings, etc...
 
   Notes: 
-  - Removing of items protected by Devious locks in the unrestrict total mode is possible only if the locked player uses a modified version of the DOGS mod, as these locks are normally protected from cheats.
-  - This mode can trigger a BCX warning. Just ignore it (close the breaking message) and enjoy your goddess powers!
+  - Removing of items protected by Devious or Heart locks in the unrestrict total mode is possible only if players use a modified version of the DOGS or AFC mod, as these locks are normally protected from cheats.
   - To prevent some abuses, a feature of the unrestrict total mode can be blocked by Uwall and allowed by Ulist: simulation that the player has always the appropriate keys 
 
   This mode is not available if you are in no-escape mode. 
 
-  To leave this mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again). If you uncheck the box or use the relog  command, it will have no any effect, you will stay in this special mode.
+  When you disable it, the features of the Unrestrict Soft mode remain enabled.
