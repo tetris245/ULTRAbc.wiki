@@ -198,6 +198,8 @@ Contrary to BCX, UBC does not hide the added backgrounds. The correct alphabetic
 
    Besides the /unrestrict soft effects, it allows to be domme and submissive at the same time, so you can act like an unbound person while being bound, and there are so many possibilities: change the item settings, bind other players, remove your bindings, etc...
 
+   It also includes a fast struggle/lockpicking feature.
+
   Notes: 
   - Removing of items protected by Devious or Heart locks in the unrestrict total mode is possible only if players use a modified version of the DOGS or AFC mod, as these locks are normally protected from cheats.
   - To prevent some abuses, a feature of the unrestrict total mode can be blocked by Uwall and allowed by Ulist: simulation that the player has always the appropriate keys 
