@@ -89,7 +89,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   (**) This lock requires Echo's items/clothes mod - see https://github.com/SugarChain-Studio/echo-clothing-ext
 
-  (***) This lock requires that players uses a modified version of the alternative DOGS mod, as it is normally protected from cheats - see https://github.com/AdyaAagni/Devious-Obligate-Great-Stuff
+  (***) This lock requires that players uses a modified version of the DOGS mod, as it is normally protected from cheats - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff
 
   Besides, only fully registered devious locks can be removed this way.
 
