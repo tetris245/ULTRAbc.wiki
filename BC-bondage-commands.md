@@ -125,7 +125,7 @@ If you don't specify the lock type or enter a wrong value, the command will use 
  
   (**) This lock requires Echo's items/clothes mod - see https://github.com/SugarChain-Studio/echo-clothing-ext
 
-  (***) This lock requires the alternative DOGS mod. Both players (source and target) need to have enabled the Devious Padlock in the DOGS menu - see https://github.com/AdyaAagni/Devious-Obligate-Great-Stuff
+  (***) This lock requires the DOGS mod. Both players (source and target) need to have enabled the Devious Padlock in the DOGS menu - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff
 
   Besides, to get a full registering of this lock, you need to use the Save button in the DOGS interface or the /setdevious command, directly after use of the /lock command.
 
@@ -200,7 +200,7 @@ The /lock command does not allow to configure these locks. If you want to config
 
   This command allows to configure all current devious locks on yourself.
 
-  This lock requires the alternative DOGS mod with the Devious Padlock enabled in the DOGS menu - see https://github.com/AdyaAagni/Devious-Obligate-Great-Stuff
+  This lock requires the DOGS mod with the Devious Padlock enabled in the DOGS menu - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff
 
   The command must be followed by three numbers for lock time and anticheat options.
       
