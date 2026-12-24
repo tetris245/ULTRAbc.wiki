@@ -196,16 +196,16 @@ The /lock command does not allow to configure these locks. If you want to config
 
 ## Setdevious command
 
-* **/setdevious** (vibe level) (lock time) (anticheat1) (anticheat2)
+* **/setdevious** (vibe level) (lock time) (anticheat)
 
   This command allows to configure all current devious locks on yourself.
 
   This lock requires the DOGS mod with the Devious Padlock enabled in the DOGS menu - see https://github.com/FurryZoi/Devious-Obligate-Great-Stuff
 
-  The command must be followed by three numbers for lock time and anticheat options.
+  The command must be followed by two numbers for lock time and anticheat option.
       
   The time is expressed in hours. The minimum is 1 hour. Use 0 for unlimited time, ? if you want a time randomly choosen by the game (between 1 and 720 hours).
 
-  For the anticheat options, use 0 ( = disabled) or 1 ( = enabled). Anticheat1 is related to commands, anticheat2 to buttons and other bypasses.
+  For the anticheat option, use 0 ( = disabled) or 1 ( = enabled). 
               
   Note: the settings will not automatically be reflected in the DOGS interface, you will see them only after a ful relog. It is recommended to make this full relog immediately after correct execution of this command to preserve the updated data.
